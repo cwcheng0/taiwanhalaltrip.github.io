@@ -3,108 +3,227 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Contact Us - Taiwan Halal Trip</title>
-    <style>
-        /* Basic Reset & Styling */
-        body {
-            font-family: 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
-            line-height: 1.6;
-            color: #333;
-            background-color: #f4f7f6;
-            margin: 0;
-            display: flex;
-            justify-content: center;
-            align-items: center;
-            min-height: 100vh;
-        }
-
-        .contact-card {
-            background: #ffffff;
-            padding: 40px;
-            border-radius: 12px;
-            box-shadow: 0 10px 25px rgba(0,0,0,0.1);
-            max-width: 500px;
-            width: 90%;
-            text-align: center;
-        }
-
-        h1 {
-            color: #2d5a27; /* A subtle Islamic/Nature green */
-            margin-bottom: 10px;
-            font-size: 2rem;
-        }
-
-        p.subtitle {
-            color: #666;
-            margin-bottom: 30px;
-        }
-
-        .info-section {
-            text-align: left;
-            border-top: 1px solid #eee;
-            padding-top: 20px;
-        }
-
-        .info-item {
-            margin-bottom: 20px;
-        }
-
-        .info-item strong {
-            display: block;
-            color: #2d5a27;
-            text-transform: uppercase;
-            font-size: 0.85rem;
-            letter-spacing: 1px;
-            margin-bottom: 5px;
-        }
-
-        .info-item p {
-            margin: 0;
-            font-size: 1.1rem;
-        }
-
-        a {
-            color: #2196F3;
-            text-decoration: none;
-        }
-
-        a:hover {
-            text-decoration: underline;
-        }
-
-        .footer {
-            margin-top: 30px;
-            font-size: 0.8rem;
-            color: #aaa;
-        }
-    </style>
+    <title>Contact Us | 聯絡我們 | Hubungi Kami - Taiwan Halal Trip</title>
+    <meta name="description" content="Contact Taiwan Halal Trip (Taiwan PoPo Travel Service Ltd.) to plan your custom Muslim-friendly tour across Taiwan.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="stylesheet" href="css/style.css">
 </head>
-<body>
+<body class="lang-en">
 
-    <div class="contact-card">
-        <h1>Contact Us</h1>
-        <p class="subtitle">Plan your perfect Halal-friendly journey across Taiwan with us.</p>
-
-        <div class="info-section">
-            <div class="info-item">
-                <strong>Email Address</strong>
-                <p><a href="mailto:mike@taiwanhalaltrip.com">mike@taiwanhalaltrip.com</a></p>
+    <!-- Top Utility Bar -->
+    <div class="topbar">
+        <div class="topbar-inner">
+            <div class="topbar-badge">
+                <i class="fa-solid fa-headset"></i>
+                <span class="en">Plan Your Muslim-Friendly Journey Across Taiwan</span>
+                <span class="zh">與我們一起規劃您的台灣穆斯林友善旅程</span>
+                <span class="id">Rencanakan Perjalanan Ramah Muslim Anda di Taiwan</span>
             </div>
-
-            <div class="info-item">
-                <strong>Company Address</strong>
-                <p>
-                    2F No. 217 Hoping E Road Sec2,<br>
-                    DaAnn District, Taipei City 106,<br>
-                    Taiwan
-                </p>
+            <div class="topbar-actions">
+                <a href="https://wa.me/886912345678" target="_blank" rel="noopener" class="topbar-wa">
+                    <i class="fa-brands fa-whatsapp"></i> WhatsApp
+                </a>
             </div>
-        </div>
-
-        <div class="footer">
-            &copy; 2026 Taiwan PoPo Travel Service Ltd.
         </div>
     </div>
 
+    <!-- Main Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-inner">
+            <a href="index.html" class="brand">
+                <div class="brand-icon"><i class="fa-solid fa-moon"></i></div>
+                <div class="brand-text">
+                    <span class="brand-title">Taiwan Halal Trip</span>
+                    <span class="brand-sub en">PoPo Travel Service Ltd.</span>
+                    <span class="brand-sub zh">波波旅行社 · 穆斯林旅遊專家</span>
+                    <span class="brand-sub id">PoPo Travel · Wisata Ramah Muslim</span>
+                </div>
+            </a>
+
+            <ul class="nav-links" id="navLinks">
+                <li><a href="index.html"><span class="en">Home</span><span class="zh">首頁</span><span class="id">Beranda</span></a></li>
+                <li><a href="sunmoonlake.html"><span class="en">Sun Moon Lake</span><span class="zh">日月潭</span><span class="id">Danau Sun Moon</span></a></li>
+                <li><a href="farm.html"><span class="en">Farm Tours</span><span class="zh">休閒農場</span><span class="id">Tur Pertanian</span></a></li>
+                <li><a href="about.html"><span class="en">About Us</span><span class="zh">關於我們</span><span class="id">Tentang Kami</span></a></li>
+                <li><a href="contact.html" class="nav-contact"><span class="en">Contact</span><span class="zh">聯絡我們</span><span class="id">Hubungi</span></a></li>
+            </ul>
+
+            <div class="nav-right">
+                <div class="lang-group" role="group" aria-label="Language switcher">
+                    <button class="lang-btn" data-lang="zh">繁中</button>
+                    <button class="lang-btn active" data-lang="en">EN</button>
+                    <button class="lang-btn" data-lang="id">ID</button>
+                </div>
+                <button class="menu-toggle" id="menuToggle" aria-label="Toggle Menu">
+                    <i class="fa-solid fa-bars"></i>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Page Hero -->
+    <header class="hero hero-subpage hero-compact">
+        <div class="hero-overlay"></div>
+        <div class="hero-content">
+            <h1>
+                <span class="en">Contact <span>Us</span></span>
+                <span class="zh">聯絡<span>我們</span></span>
+                <span class="id">Hubungi <span>Kami</span></span>
+            </h1>
+            <p class="hero-desc">
+                <span class="en">Plan your perfect Halal-friendly journey across Taiwan with us.</span>
+                <span class="zh">告訴我們您的旅遊需求，我們將為您量身打造最安心的台灣清真旅程。</span>
+                <span class="id">Rencanakan perjalanan ramah Halal sempurna Anda di seluruh Taiwan bersama kami.</span>
+            </p>
+        </div>
+    </header>
+
+    <!-- Contact Content -->
+    <section class="section">
+        <div class="container">
+            <div class="contact-grid">
+                <!-- Info Cards -->
+                <div class="contact-info">
+                    <div class="feature-card">
+                        <div class="icon-circle"><i class="fa-solid fa-envelope"></i></div>
+                        <h3>
+                            <span class="en">Email Address</span>
+                            <span class="zh">電子郵件</span>
+                            <span class="id">Alamat Email</span>
+                        </h3>
+                        <p>
+                            <a href="mailto:mike@taiwanhalaltrip.com" class="text-link">mike@taiwanhalaltrip.com</a><br>
+                            <a href="mailto:muhammad@taiwanhalaltrip.com" class="text-link">muhammad@taiwanhalaltrip.com</a>
+                        </p>
+                    </div>
+
+                    <div class="feature-card">
+                        <div class="icon-circle"><i class="fa-solid fa-location-dot"></i></div>
+                        <h3>
+                            <span class="en">Company Address</span>
+                            <span class="zh">公司地址</span>
+                            <span class="id">Alamat Perusahaan</span>
+                        </h3>
+                        <p>
+                            <span class="en">2F, No. 217, Heping E. Rd., Sec. 2,<br>Da'an District, Taipei City 106, Taiwan</span>
+                            <span class="zh">106 台北市大安區和平東路二段 217 號 2 樓</span>
+                            <span class="id">2F, No. 217, Heping E. Rd., Sec. 2,<br>Distrik Da'an, Kota Taipei 106, Taiwan</span>
+                        </p>
+                    </div>
+
+                    <div class="feature-card">
+                        <div class="icon-circle"><i class="fa-brands fa-whatsapp"></i></div>
+                        <h3>
+                            <span class="en">WhatsApp & Direct Line</span>
+                            <span class="zh">WhatsApp 與專線</span>
+                            <span class="id">WhatsApp & Telepon</span>
+                        </h3>
+                        <p>
+                            <a href="https://wa.me/886912345678" target="_blank" rel="noopener" class="text-link">+886-912-345-678</a><br>
+                            <span class="en">24/7 Taiwan Tourist Hotline: 0800-011-765</span>
+                            <span class="zh">24 小時旅遊服務熱線：0800-011-765</span>
+                            <span class="id">Hotline Wisata Taiwan 24/7: 0800-011-765</span>
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Inquiry Form -->
+                <div class="calc-card contact-form-card" style="display: block;">
+                    <span class="eyebrow">
+                        <span class="en">Send a Message</span>
+                        <span class="zh">線上洽詢表單</span>
+                        <span class="id">Kirim Pesan</span>
+                    </span>
+                    <h2 style="margin-bottom: 0.4rem;">
+                        <span class="en">Quick Trip Inquiry</span>
+                        <span class="zh">快速行程諮詢</span>
+                        <span class="id">Pertanyaan Perjalanan Cepat</span>
+                    </h2>
+                    <p style="margin-bottom: 1.5rem; color: var(--muted); font-size: 0.92rem;">
+                        <span class="en">Fill out the form below and it will open your email client ready to send to our team.</span>
+                        <span class="zh">填寫以下資訊，送出後將自動開啟您的電子郵件軟體寄送給我們。</span>
+                        <span class="id">Isi formulir di bawah ini untuk mengirim pertanyaan langsung ke tim kami melalui email.</span>
+                    </p>
+
+                    <form id="contactForm">
+                        <div class="form-row">
+                            <div class="field">
+                                <label for="cName"><span class="en">Full Name *</span><span class="zh">您的姓名 *</span><span class="id">Nama Lengkap *</span></label>
+                                <input type="text" id="cName" required>
+                            </div>
+                            <div class="field">
+                                <label for="cEmail"><span class="en">Email Address *</span><span class="zh">電子郵件 *</span><span class="id">Alamat Email *</span></label>
+                                <input type="email" id="cEmail" required>
+                            </div>
+                        </div>
+                        <div class="form-row">
+                            <div class="field">
+                                <label for="cDate"><span class="en">Preferred Travel Date</span><span class="zh">預計出發日期</span><span class="id">Perkiraan Tanggal Berangkat</span></label>
+                                <input type="date" id="cDate">
+                            </div>
+                            <div class="field">
+                                <label for="cPax"><span class="en">Group Size (Pax)</span><span class="zh">預計人數</span><span class="id">Jumlah Peserta</span></label>
+                                <input type="number" id="cPax" min="1" value="4">
+                            </div>
+                        </div>
+                        <div class="field" style="margin-bottom: 1.2rem;">
+                            <label for="cMsg"><span class="en">Message / Special Halal Requests *</span><span class="zh">行程需求／清真餐飲備註 *</span><span class="id">Pesan / Permintaan Khusus Halal *</span></label>
+                            <textarea id="cMsg" rows="4" required style="width:100%; padding:10px 12px; border:1px solid var(--border); border-radius:10px; font-family:inherit; font-size:0.92rem; background:var(--bg);"></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary btn-block">
+                            <i class="fa-solid fa-paper-plane"></i>
+                            <span class="en">Send Inquiry</span>
+                            <span class="zh">送出洽詢</span>
+                            <span class="id">Kirim Pertanyaan</span>
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container footer-grid">
+            <div>
+                <div class="brand footer-brand">
+                    <div class="brand-icon"><i class="fa-solid fa-moon"></i></div>
+                    <div class="brand-text">
+                        <span class="brand-title">Taiwan Halal Trip</span>
+                        <span class="brand-sub">Taiwan PoPo Travel Service Ltd.</span>
+                    </div>
+                </div>
+                <p class="footer-desc">
+                    <span class="en">Your trusted partner for Muslim-friendly travel across Taiwan.</span>
+                    <span class="zh">您值得信賴的台灣穆斯林友善旅遊夥伴。</span>
+                    <span class="id">Mitra terpercaya Anda untuk wisata ramah Muslim di Taiwan.</span>
+                </p>
+            </div>
+            <div>
+                <h4><span class="en">Quick Links</span><span class="zh">快速連結</span><span class="id">Tautan Cepat</span></h4>
+                <ul>
+                    <li><a href="index.html"><span class="en">Home</span><span class="zh">首頁</span><span class="id">Beranda</span></a></li>
+                    <li><a href="sunmoonlake.html"><span class="en">Sun Moon Lake</span><span class="zh">日月潭</span><span class="id">Danau Sun Moon</span></a></li>
+                    <li><a href="farm.html"><span class="en">Farm Tours</span><span class="zh">休閒農場</span><span class="id">Tur Pertanian</span></a></li>
+                    <li><a href="about.html"><span class="en">About Us</span><span class="zh">關於我們</span><span class="id">Tentang Kami</span></a></li>
+                </ul>
+            </div>
+            <div>
+                <h4><span class="en">Contact Us</span><span class="zh">聯絡資訊</span><span class="id">Hubungi Kami</span></h4>
+                <ul>
+                    <li><i class="fa-solid fa-envelope"></i> mike@taiwanhalaltrip.com</li>
+                    <li><i class="fa-brands fa-whatsapp"></i> +886-912-345-678</li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>© 2026 Taiwan PoPo Travel Service Ltd. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
 </body>
 </html>
