@@ -3,171 +3,383 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>PoPo Travel | Exclusive Taiwan Farm & Nature Tours</title>
-    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;700&display=swap" rel="stylesheet">
-    <style>
-        body { font-family: 'Inter', sans-serif; color: #333; }
-        .hero-section {
-            background: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)), url('https://images.unsplash.com/photo-1506744038136-46273834b3fb?auto=format&fit=crop&w=1920&q=80');
-            background-size: cover;
-            background-position: center;
-            color: white;
-            padding: 100px 0;
-        }
-        .farm-badge {
-            background-color: #28a745;
-            color: white;
-            font-size: 0.8rem;
-            padding: 5px 12px;
-            border-radius: 20px;
-            display: inline-block;
-            margin-bottom: 10px;
-        }
-        .muslim-friendly {
-            border: 1px solid #007bff;
-            color: #007bff;
-            font-size: 0.8rem;
-            padding: 5px 12px;
-            border-radius: 20px;
-            display: inline-block;
-            margin-bottom: 10px;
-        }
-        .card { border: none; transition: transform 0.3s; box-shadow: 0 4px 15px rgba(0,0,0,0.1); }
-        .card:hover { transform: translateY(-10px); }
-        .btn-primary { background-color: #f39c12; border: none; }
-        .btn-primary:hover { background-color: #e67e22; }
-        footer { background-color: #2c3e50; color: white; padding: 40px 0; }
-    </style>
+    <title>Taiwan Leisure Farm & Nature Tours | 台灣休閒農場穆斯林之旅 | Tur Pertanian & Alam Taiwan</title>
+    <meta name="description" content="Exclusively curated Muslim-friendly Taiwan leisure farm itineraries: Cingjing Farm, Shangrila Leisure Farm, Flying Cow Ranch, and Flower Home.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="stylesheet" href="css/style.css">
 </head>
-<body>
+<body class="lang-en">
 
-<nav class="navbar navbar-expand-lg navbar-light bg-light sticky-top">
-    <div class="container">
-        <a class="navbar-brand fw-bold" href="index.html">POPO TRAVEL</a>
-        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
-            <span class="navbar-toggler-icon"></span>
-        </button>
-        <div class="collapse navbar-collapse" id="navbarNav">
-            <ul class="navbar-nav ms-auto">
-                <li class="nav-item"><a class="nav-link" href="TaiwanFarmItinerary_202406.pdf">Itineraries</a></li>
-                <li class="nav-item"><a class="nav-link" href="about.html">About Us</a></li>
-                <li class="nav-item"><a class="nav-link btn btn-primary text-white px-4 ms-lg-3" href="contact.html">Contact Us</a></li>
+    <!-- Top Utility Bar -->
+    <div class="topbar">
+        <div class="topbar-inner">
+            <div class="topbar-badge">
+                <i class="fa-solid fa-leaf"></i>
+                <span class="en">B2B & Family Leisure Farm Tours · Muslim-Friendly Certified</span>
+                <span class="zh">台灣休閒農場深度遊程 · 同業合作與親子首選</span>
+                <span class="id">Tur Pertanian & Alam Taiwan · Khusus Ramah Muslim & B2B</span>
+            </div>
+            <div class="topbar-actions">
+                <a href="https://wa.me/886912345678" target="_blank" rel="noopener" class="topbar-wa">
+                    <i class="fa-brands fa-whatsapp"></i> WhatsApp
+                </a>
+            </div>
+        </div>
+    </div>
+
+    <!-- Main Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-inner">
+            <a href="index.html" class="brand">
+                <div class="brand-icon"><i class="fa-solid fa-moon"></i></div>
+                <div class="brand-text">
+                    <span class="brand-title">Taiwan Halal Trip</span>
+                    <span class="brand-sub en">PoPo Travel Service Ltd.</span>
+                    <span class="brand-sub zh">波波旅行社 · 穆斯林旅遊專家</span>
+                    <span class="brand-sub id">PoPo Travel · Wisata Ramah Muslim</span>
+                </div>
+            </a>
+
+            <ul class="nav-links" id="navLinks">
+                <li><a href="index.html"><span class="en">Home</span><span class="zh">首頁</span><span class="id">Beranda</span></a></li>
+                <li><a href="sunmoonlake.html"><span class="en">Sun Moon Lake</span><span class="zh">日月潭</span><span class="id">Danau Sun Moon</span></a></li>
+                <li><a href="farm.html" class="nav-active"><span class="en">Farm Tours</span><span class="zh">休閒農場</span><span class="id">Tur Pertanian</span></a></li>
+                <li><a href="about.html"><span class="en">About Us</span><span class="zh">關於我們</span><span class="id">Tentang Kami</span></a></li>
+                <li><a href="contact.html" class="nav-contact"><span class="en">Contact</span><span class="zh">聯絡我們</span><span class="id">Hubungi</span></a></li>
             </ul>
-        </div>
-    </div>
-</nav>
 
-<header class="hero-section text-center">
-    <div class="container">
-        <h1 class="display-3 fw-bold">Experience Taiwan's Hidden Beauty</h1>
-        <p class="lead mb-4">Exclusively Curated Leisure Farm Itineraries for Indonesian Travel Professionals</p>
-        <a href="https://eng.taiwan.net.tw/m1.aspx?sNo=0020308" class="btn btn-primary btn-lg px-5">Taiwan Tourism Halal Center</a>
-    </div>
-</header>
-
-<main class="container my-5" id="itineraries">
-    <div class="text-center mb-5">
-        <h2 class="fw-bold">B2B Special: Taiwan Inbound Solutions</h2>
-        <p class="text-muted">High-quality farm stays, Muslim-friendly dining, and Instagrammable spots.</p>
-    </div>
-
-    <div class="row g-4">
-        <div class="col-md-4">
-            <div class="card h-100">
-                <div class="card-body">
-                    <span class="farm-badge">Leisure Farm Stay Included</span>
-                    <span class="muslim-friendly">Muslim Friendly</span>
-                    <h5 class="card-title fw-bold">6D5N Cloudy Nature Party</h5>
-                    <p class="text-muted small">Central Taiwan & Cingjing Farm</p>
-                    <ul class="small">
-                        <li>Cingjing Farm Sheep Show</li>
-                        <li>Sun Moon Lake Scenic Cruise</li>
-                        <li>Gaomei Wetlands Sunset</li>
-                        <li>Taipei 101 Shopping</li>
-                    </ul>
-                    <p class="card-text">Perfect for family tours and nature enthusiasts seeking the "Alps of Taiwan."</p>
+            <div class="nav-right">
+                <div class="lang-group" role="group" aria-label="Language switcher">
+                    <button class="lang-btn" data-lang="zh">繁中</button>
+                    <button class="lang-btn active" data-lang="en">EN</button>
+                    <button class="lang-btn" data-lang="id">ID</button>
                 </div>
-                <div class="card-footer bg-white border-0 pb-4">
-                    <a href="TaiwanFarmItinerary_202406.pdf" class="btn btn-outline-dark w-100">Download PDF</a>
+                <button class="menu-toggle" id="menuToggle" aria-label="Toggle Menu">
+                    <i class="fa-solid fa-bars"></i>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Page Hero -->
+    <header class="hero hero-subpage" style="background-image: url('https://images.unsplash.com/photo-1500382017468-9049fed747ef?auto=format&fit=crop&w=1800&q=80');">
+        <div class="hero-overlay"></div>
+        <div class="hero-content">
+            <span class="hero-pill">
+                <i class="fa-solid fa-seedling"></i>
+                <span class="en">B2B Special · Inbound Solutions</span>
+                <span class="zh">B2B 同業專案 · 台灣休閒農場入境旅遊</span>
+                <span class="id">Spesial B2B · Solusi Inbound Taiwan</span>
+            </span>
+            <h1>
+                <span class="en">Experience Taiwan's<br><span>Hidden Farm Beauty.</span></span>
+                <span class="zh">探索台灣秘境，<br><span>穆斯林友善休閒農場之旅。</span></span>
+                <span class="id">Nikmati Keindahan<br><span>Pertanian Alam Taiwan.</span></span>
+            </h1>
+            <p class="hero-desc">
+                <span class="en">Exclusively curated leisure farm itineraries for Indonesian & international travel professionals, families, and incentive groups — complete with Halal-certified dining and prayer facilities.</span>
+                <span class="zh">專為印尼與國際旅遊同業、親子家庭及企業獎勵旅遊量身規劃的休閒農場行程，結合清真認證餐飲與祈禱空間，打造深度自然體驗。</span>
+                <span class="id">Rencana perjalanan pertanian rekreasi eksklusif untuk agen perjalanan Indonesia, keluarga, dan grup insentif — lengkap dengan kuliner bersertifikat Halal dan fasilitas salat.</span>
+            </p>
+            <div class="hero-cta">
+                <a href="#itineraries" class="btn btn-accent">
+                    <i class="fa-solid fa-compass"></i>
+                    <span class="en">View Farm Itineraries</span>
+                    <span class="zh">瀏覽農場行程</span>
+                    <span class="id">Lihat Paket Tur</span>
+                </a>
+                <a href="contact.html" class="btn btn-glass">
+                    <i class="fa-solid fa-handshake"></i>
+                    <span class="en">B2B Collaboration</span>
+                    <span class="zh">同業合作洽詢</span>
+                    <span class="id">Kolaborasi B2B</span>
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <!-- Farm Itineraries -->
+    <section class="section" id="itineraries">
+        <div class="container">
+            <div class="section-head">
+                <span class="eyebrow">
+                    <span class="en">Curated Nature & Farm Stays</span>
+                    <span class="zh">精選農場住宿與自然行程</span>
+                    <span class="id">Menginap di Pertanian & Alam Pilihan</span>
+                </span>
+                <h2>
+                    <span class="en">High-Quality Farm Stays & Halal Dining</span>
+                    <span class="zh">優質休閒農場、清真餐飲與打卡美景</span>
+                    <span class="id">Akomodasi Pertanian Berkualitas & Kuliner Halal</span>
+                </h2>
+            </div>
+
+            <div class="grid-3">
+                <!-- Tour 1 -->
+                <article class="pkg-card">
+                    <div class="pkg-img-wrap">
+                        <img src="images/cingjing.jpg" alt="Cingjing Farm" onerror="this.src='https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?auto=format&fit=crop&w=900&q=80'">
+                        <span class="dest-badge">
+                            <span class="en">6D5N · Farm Stay Included</span>
+                            <span class="zh">六天五夜 · 含農場住宿</span>
+                            <span class="id">6H5M · Termasuk Farm Stay</span>
+                        </span>
+                    </div>
+                    <div class="pkg-body-pad">
+                        <div class="pkg-top">
+                            <span class="pkg-tag">
+                                <span class="en">Muslim Friendly</span>
+                                <span class="zh">穆斯林友善</span>
+                                <span class="id">Ramah Muslim</span>
+                            </span>
+                        </div>
+                        <h3>
+                            <span class="en">Cloudy Nature Party</span>
+                            <span class="zh">雲端自然派對：清境與日月潭</span>
+                            <span class="id">Cloudy Nature Party (Cingjing)</span>
+                        </h3>
+                        <p>
+                            <span class="en">Central Taiwan & Cingjing Farm — perfect for family tours and nature enthusiasts seeking the "Alps of Taiwan."</span>
+                            <span class="zh">中台灣與清境農場深度漫遊，適合喜愛「台灣小瑞士」高山景緻的家庭與自然愛好者。</span>
+                            <span class="id">Taiwan Tengah & Peternakan Cingjing — sempurna untuk keluarga dan pecinta alam yang mencari "Alpen-nya Taiwan."</span>
+                        </p>
+                        <ul class="pkg-meta">
+                            <li><i class="fa-solid fa-check"></i> <span class="en">Cingjing Farm Sheep Show</span><span class="zh">清境農場綿羊秀</span><span class="id">Pertunjukan Domba Cingjing Farm</span></li>
+                            <li><i class="fa-solid fa-check"></i> <span class="en">Sun Moon Lake Scenic Cruise</span><span class="zh">日月潭遊湖體驗</span><span class="id">Pelayaran Danau Sun Moon</span></li>
+                            <li><i class="fa-solid fa-check"></i> <span class="en">Gaomei Wetlands Sunset</span><span class="zh">高美濕地夕陽美景</span><span class="id">Matahari Terbenam Gaomei Wetland</span></li>
+                            <li><i class="fa-solid fa-check"></i> <span class="en">Taipei 101 Shopping</span><span class="zh">台北 101 購物體驗</span><span class="id">Belanja di Taipei 101</span></li>
+                        </ul>
+                        <a href="contact.html" class="btn btn-primary btn-block">
+                            <i class="fa-solid fa-envelope"></i>
+                            <span class="en">Request Itinerary / Quote</span>
+                            <span class="zh">索取行程表與報價</span>
+                            <span class="id">Minta Itinerary / Penawaran</span>
+                        </a>
+                    </div>
+                </article>
+
+                <!-- Tour 2 -->
+                <article class="pkg-card">
+                    <div class="pkg-img-wrap">
+                        <img src="images/shangrila.jpg" alt="Shangrila Leisure Farm Yilan" onerror="this.src='https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=900&q=80'">
+                        <span class="dest-badge">
+                            <span class="en">6D5N · Incentive Specialist</span>
+                            <span class="zh">六天五夜 · 獎勵旅遊推薦</span>
+                            <span class="id">6H5M · Spesialis Insentif</span>
+                        </span>
+                    </div>
+                    <div class="pkg-body-pad">
+                        <div class="pkg-top">
+                            <span class="pkg-tag">
+                                <span class="en">Yilan & Cultural</span>
+                                <span class="zh">宜蘭與文化體驗</span>
+                                <span class="id">Yilan & Budaya</span>
+                            </span>
+                        </div>
+                        <h3>
+                            <span class="en">Lanyang Hidden Gems</span>
+                            <span class="zh">蘭陽秘境：香格里拉農場與手作</span>
+                            <span class="id">Lanyang Hidden Gems (Yilan)</span>
+                        </h3>
+                        <p>
+                            <span class="en">Yilan sustainable crafts & orchids — designed for corporate incentive groups and cultural immersion.</span>
+                            <span class="zh">宜蘭永續工藝與蘭花生態之旅，專為企業獎勵旅遊與文化深度體驗打造。</span>
+                            <span class="id">Kerajinan berkelanjutan & anggrek Yilan — dirancang untuk grup insentif perusahaan dan pengalaman budaya.</span>
+                        </p>
+                        <ul class="pkg-meta">
+                            <li><i class="fa-solid fa-check"></i> <span class="en">Shangrila Leisure Farm Stay</span><span class="zh">香格里拉休閒農場住宿</span><span class="id">Menginap di Shangrila Leisure Farm</span></li>
+                            <li><i class="fa-solid fa-check"></i> <span class="en">Traditional Arts Center DIY</span><span class="zh">國立傳統藝術中心 DIY</span><span class="id">DIY di Pusat Seni Tradisional</span></li>
+                            <li><i class="fa-solid fa-check"></i> <span class="en">Seasonal Fruit Picking</span><span class="zh">季節鮮果採摘體驗</span><span class="id">Pengalaman Memetik Buah</span></li>
+                            <li><i class="fa-solid fa-check"></i> <span class="en">Jiufen Old Street Tour</span><span class="zh">九份山城老街漫步</span><span class="id">Tur Jalan Tua Jiufen</span></li>
+                        </ul>
+                        <a href="contact.html" class="btn btn-primary btn-block">
+                            <i class="fa-solid fa-envelope"></i>
+                            <span class="en">Request Itinerary / Quote</span>
+                            <span class="zh">索取行程表與報價</span>
+                            <span class="id">Minta Itinerary / Penawaran</span>
+                        </a>
+                    </div>
+                </article>
+
+                <!-- Tour 3 -->
+                <article class="pkg-card">
+                    <div class="pkg-img-wrap">
+                        <img src="images/flyingcow.jpg" alt="Flying Cow Ranch Miaoli" onerror="this.src='https://images.unsplash.com/photo-1500595046743-cd271d694d30?auto=format&fit=crop&w=900&q=80'">
+                        <span class="dest-badge">
+                            <span class="en">7D6N · Kids Friendly</span>
+                            <span class="zh">七天六夜 · 親子推薦</span>
+                            <span class="id">7H6M · Ramah Anak</span>
+                        </span>
+                    </div>
+                    <div class="pkg-body-pad">
+                        <div class="pkg-top">
+                            <span class="pkg-tag">
+                                <span class="en">Halal Certified Dining</span>
+                                <span class="zh">清真認證餐飲</span>
+                                <span class="id">Kuliner Halal</span>
+                            </span>
+                        </div>
+                        <h3>
+                            <span class="en">Flower & Dairy Adventure</span>
+                            <span class="zh">花露與飛牛：苗栗台中慢旅</span>
+                            <span class="id">Flower & Dairy Adventure (Miaoli)</span>
+                        </h3>
+                        <p>
+                            <span class="en">Miaoli & Taichung discovery — a slow-paced adventure focused on education and farm-to-table experiences.</span>
+                            <span class="zh">苗栗與台中探索之旅，結合環境教育與產地到餐桌的慢節奏體驗。</span>
+                            <span class="id">Eksplorasi Miaoli & Taichung — petualangan santai berfokus pada edukasi dan pengalaman farm-to-table.</span>
+                        </p>
+                        <ul class="pkg-meta">
+                            <li><i class="fa-solid fa-check"></i> <span class="en">Flying Cow Ranch Interaction</span><span class="zh">飛牛牧場生態互動</span><span class="id">Interaksi di Flying Cow Ranch</span></li>
+                            <li><i class="fa-solid fa-check"></i> <span class="en">Flower Home Essential Oil Castle</span><span class="zh">花露農場精油城堡</span><span class="id">Flower Home Essential Oil Castle</span></li>
+                            <li><i class="fa-solid fa-check"></i> <span class="en">Indigo Dyeing Workshop</span><span class="zh">客家藍染手作體驗</span><span class="id">Workshop Pewarnaan Indigo</span></li>
+                            <li><i class="fa-solid fa-check"></i> <span class="en">Yangmingshan National Park</span><span class="zh">陽明山國家公園</span><span class="id">Taman Nasional Yangmingshan</span></li>
+                        </ul>
+                        <a href="contact.html" class="btn btn-primary btn-block">
+                            <i class="fa-solid fa-envelope"></i>
+                            <span class="en">Request Itinerary / Quote</span>
+                            <span class="zh">索取行程表與報價</span>
+                            <span class="id">Minta Itinerary / Penawaran</span>
+                        </a>
+                    </div>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- Why Partner -->
+    <section class="section bg-alt">
+        <div class="container">
+            <div class="section-head">
+                <span class="eyebrow">
+                    <span class="en">B2B Partnership</span>
+                    <span class="zh">同業合作優勢</span>
+                    <span class="id">Kemitraan B2B</span>
+                </span>
+                <h2>
+                    <span class="en">Why Partner with PoPo Travel?</span>
+                    <span class="zh">為什麼選擇與波波旅行社合作？</span>
+                    <span class="id">Mengapa Bermitra dengan PoPo Travel?</span>
+                </h2>
+            </div>
+
+            <div class="grid-3">
+                <div class="feature-card">
+                    <div class="icon-circle"><i class="fa-solid fa-mosque"></i></div>
+                    <h3>
+                        <span class="en">Muslim-Friendly Logistics</span>
+                        <span class="zh">穆斯林友善後勤規劃</span>
+                        <span class="id">Logistik Ramah Muslim</span>
+                    </h3>
+                    <p>
+                        <span class="en">Prayer rooms and Halal-certified meal planning seamlessly integrated into every farm stop.</span>
+                        <span class="zh">妥善安排每站祈禱室與清真認證餐點，讓穆斯林團體安心出行。</span>
+                        <span class="id">Ruang salat dan perencanaan makan bersertifikat Halal terintegrasi di setiap lokasi pertanian.</span>
+                    </p>
+                </div>
+                <div class="feature-card">
+                    <div class="icon-circle"><i class="fa-solid fa-tractor"></i></div>
+                    <h3>
+                        <span class="en">Leisure Farm Expertise</span>
+                        <span class="zh">休閒農場專業資源</span>
+                        <span class="id">Keahlian Wisata Pertanian</span>
+                    </h3>
+                    <p>
+                        <span class="en">Seamless integration of authentic farm stays into luxury, FIT, or series group tours.</span>
+                        <span class="zh">將台灣特色休閒農場無縫結合至豪華團、自由行或系列團體行程。</span>
+                        <span class="id">Integrasi sempurna antara farm stay autentik ke dalam tur mewah, FIT, maupun grup seri.</span>
+                    </p>
+                </div>
+                <div class="feature-card">
+                    <div class="icon-circle"><i class="fa-solid fa-user-tie"></i></div>
+                    <h3>
+                        <span class="en">Expert Guiding</span>
+                        <span class="zh">專業外語導覽團隊</span>
+                        <span class="id">Pemandu Berpengalaman</span>
+                    </h3>
+                    <p>
+                        <span class="en">Professional tour leaders who understand Indonesian & Islamic cultural nuances deeply.</span>
+                        <span class="zh">具備豐富經驗的領隊與導遊，深入理解印尼與伊斯蘭文化細節。</span>
+                        <span class="id">Pemimpin tur profesional yang memahami nuansa budaya Indonesia & Islam secara mendalam.</span>
+                    </p>
                 </div>
             </div>
         </div>
+    </section>
 
-        <div class="col-md-4">
-            <div class="card h-100">
-                <div class="card-body">
-                    <span class="farm-badge">Incentive Specialists</span>
-                    <h5 class="card-title fw-bold">6D5N Lanyang Hidden Gems</h5>
-                    <p class="text-muted small">Yilan Sustainable Crafts & Orchids</p>
-                    <ul class="small">
-                        <li>Shangrila Leisure Farm Stay</li>
-                        <li>Traditional Arts Center DIY</li>
-                        <li>Fruit Picking Experience</li>
-                        <li>Jiufen Old Street Tour</li>
-                    </ul>
-                    <p class="card-text">Designed for Corporate Incentive groups and cultural immersion.</p>
+    <!-- B2B CTA -->
+    <section class="section">
+        <div class="container">
+            <div class="cta-banner">
+                <div>
+                    <h2>
+                        <span class="en">Ready to Collaborate?</span>
+                        <span class="zh">準備好展開合作了嗎？</span>
+                        <span class="id">Siap Berkolaborasi?</span>
+                    </h2>
+                    <p>
+                        <span class="en">Contact our B2B team for detailed PDF itineraries, net rates, and agent resources.</span>
+                        <span class="zh">聯繫我們的 B2B 專責團隊，取得詳細 PDF 行程表與同業資源。</span>
+                        <span class="id">Hubungi tim B2B kami untuk itinerary PDF lengkap dan sumber daya agen.</span>
+                    </p>
                 </div>
-                <div class="card-footer bg-white border-0 pb-4">
-                    <a href="TaiwanFarmItinerary_202406.pdf" class="btn btn-outline-dark w-100">Download PDF</a>
+                <div class="cta-banner-actions">
+                    <a href="mailto:mike@taiwanhalaltrip.com" class="btn btn-accent">
+                        <i class="fa-solid fa-envelope"></i> mike@taiwanhalaltrip.com
+                    </a>
+                    <a href="contact.html" class="btn btn-glass">
+                        <span class="en">Contact Page</span>
+                        <span class="zh">前往聯絡頁面</span>
+                        <span class="id">Halaman Kontak</span>
+                    </a>
                 </div>
             </div>
         </div>
+    </section>
 
-        <div class="col-md-4">
-            <div class="card h-100">
-                <div class="card-body">
-                    <span class="farm-badge">Kids Friendly</span>
-                    <span class="muslim-friendly">Halal Certified Dining</span>
-                    <h5 class="card-title fw-bold">7D6N Flower & Dairy Adventure</h5>
-                    <p class="text-muted small">Miaoli & Taichung Discovery</p>
-                    <ul class="small">
-                        <li>Flying Cow Ranch Interaction</li>
-                        <li>Flower Home Essential Oil Castle</li>
-                        <li>Indigo Dyeing Workshop</li>
-                        <li>Yangmingshan National Park</li>
-                    </ul>
-                    <p class="card-text">A slow-paced adventure focused on education and farm-to-table experiences.</p>
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container footer-grid">
+            <div>
+                <div class="brand footer-brand">
+                    <div class="brand-icon"><i class="fa-solid fa-moon"></i></div>
+                    <div class="brand-text">
+                        <span class="brand-title">Taiwan Halal Trip</span>
+                        <span class="brand-sub">PoPo Travel Service Ltd.</span>
+                    </div>
                 </div>
-                <div class="card-footer bg-white border-0 pb-4">
-                    <a href="TaiwanFarmItinerary_202406.pdf" class="btn btn-outline-dark w-100">Download PDF</a>
-                </div>
+                <p class="footer-desc">
+                    <span class="en">Taipei, Taiwan | Specialized in Muslim-Friendly, Senior & Niche Nature Tourism.</span>
+                    <span class="zh">台灣台北｜專注於穆斯林友善、樂齡慢旅與自然生態休閒旅遊。</span>
+                    <span class="id">Taipei, Taiwan | Spesialis Wisata Ramah Muslim, Senior & Alam.</span>
+                </p>
             </div>
-        </div>
-    </div>
-</main>
-
-<section class="bg-light py-5" id="about">
-    <div class="container">
-        <div class="row align-items-center">
-            <div class="col-md-6">
-                <h2 class="fw-bold">Why Partner with PoPo Travel?</h2>
-                <p>We specialize in niche travel experiences that go beyond the standard tourist routes. For the Indonesian market, we prioritize:</p>
+            <div>
+                <h4><span class="en">Quick Links</span><span class="zh">快速連結</span><span class="id">Tautan Cepat</span></h4>
                 <ul>
-                    <li><strong>Muslim-Friendly Logistics:</strong> Prayer rooms and Halal-certified meal planning.</li>
-                    <li><strong>Leisure Farm Expertise:</strong> Seamless integration of farm stays into luxury or series group tours.</li>
-                    <li><strong>Expert Guiding:</strong> Professional leaders who understand cultural nuances.</li>
+                    <li><a href="index.html"><span class="en">Home</span><span class="zh">首頁</span><span class="id">Beranda</span></a></li>
+                    <li><a href="sunmoonlake.html"><span class="en">Sun Moon Lake</span><span class="zh">日月潭</span><span class="id">Danau Sun Moon</span></a></li>
+                    <li><a href="farm.html"><span class="en">Farm Tours</span><span class="zh">休閒農場</span><span class="id">Tur Pertanian</span></a></li>
+                    <li><a href="about.html"><span class="en">About Us</span><span class="zh">關於我們</span><span class="id">Tentang Kami</span></a></li>
                 </ul>
             </div>
-            <div class="col-md-6 text-center">
-                <div class="p-4 bg-white shadow-sm rounded">
-                    <h4 class="fw-bold">Ready to Collaborate?</h4>
-                    <p>Contact our B2B team for detailed itineraries and agent resources.</p>
-                    <p class="mb-0"><strong>Email:</strong> mike@taiwanhalaltrip.com</p>
-                    <p><strong>Website:</strong> www.taiwanhalaltrip.com</p>
-                </div>
+            <div>
+                <h4><span class="en">Contact Us</span><span class="zh">聯絡資訊</span><span class="id">Hubungi Kami</span></h4>
+                <ul>
+                    <li><i class="fa-solid fa-envelope"></i> mike@taiwanhalaltrip.com</li>
+                    <li><i class="fa-solid fa-globe"></i> www.taiwanhalaltrip.com</li>
+                    <li><i class="fa-brands fa-whatsapp"></i> +886-912-345-678</li>
+                </ul>
             </div>
         </div>
-    </div>
-</section>
+        <div class="footer-bottom">
+            <p>© 2026 PoPo Travel Service Ltd. All rights reserved.</p>
+        </div>
+    </footer>
 
-<footer class="text-center">
-    <div class="container">
-        <p class="mb-0">&copy; 2026 PoPo Travel Service Ltd.</p>
-        <p class="small text-muted">Taipei, Taiwan | Specialized in Senior & Niche Nature Tourism</p>
-    </div>
-</footer>
-
-<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="js/main.js"></script>
 </body>
 </html>
