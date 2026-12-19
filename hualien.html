@@ -1,0 +1,1091 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hualien Muslim-Friendly Tour | 花蓮縱谷穆斯林友善二日遊 | Tur Ramah Muslim Hualien - Taiwan Halal Trip</title>
+    <meta name="description" content="Explore Hualien's East Rift Valley with confidence. 2-Day Muslim-friendly tour featuring Dongfeng Organic Farm, Luoshan Organic Village, Ruisui Hot Springs, Bunun heritage, Halal dining, prayer facilities, and private transfers by Taiwan Halal Trip.">
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700&family=Plus+Jakarta+Sans:wght@400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <style>
+        :root {
+            --primary: #0f5c4d;      /* 深翠綠：呼應花東縱谷稻浪與伊斯蘭美學 */
+            --primary-light: #167a67;
+            --accent: #c99738;       /* 暖金色：提升質感 */
+            --bg: #f8faf9;
+            --card-bg: #ffffff;
+            --text: #1e293b;
+            --text-muted: #64748b;
+            --border: #e2e8f0;
+        }
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            font-family: 'Plus Jakarta Sans', 'Noto Sans TC', sans-serif;
+            background-color: var(--bg);
+            color: var(--text);
+            line-height: 1.7;
+        }
+
+        /* Language toggle rules (3 languages: en, zh, id) */
+        body.lang-en .zh, body.lang-en .id { display: none !important; }
+        body.lang-zh .en, body.lang-zh .id { display: none !important; }
+        body.lang-id .en, body.lang-id .zh { display: none !important; }
+
+        /* Navbar */
+        nav {
+            background: rgba(255, 255, 255, 0.95);
+            backdrop-filter: blur(8px);
+            position: sticky;
+            top: 0;
+            z-index: 100;
+            border-bottom: 1px solid var(--border);
+            padding: 0.9rem 5%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 10px;
+        }
+
+        .brand {
+            font-weight: 700;
+            font-size: 1.2rem;
+            color: var(--primary);
+            text-decoration: none;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+
+        .nav-actions {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+        }
+
+        .nav-link {
+            color: var(--primary);
+            text-decoration: none;
+            font-weight: 600;
+            font-size: 0.9rem;
+            padding: 6px 12px;
+            border-radius: 20px;
+            transition: background 0.2s, color 0.2s;
+        }
+
+        .nav-link:hover {
+            background: rgba(15, 92, 77, 0.08);
+        }
+
+        .lang-group {
+            display: inline-flex;
+            background: var(--bg);
+            border: 1px solid var(--border);
+            border-radius: 24px;
+            padding: 3px;
+            gap: 2px;
+        }
+
+        .lang-btn {
+            background: transparent;
+            border: none;
+            color: var(--text-muted);
+            padding: 5px 12px;
+            border-radius: 20px;
+            cursor: pointer;
+            font-weight: 600;
+            font-size: 0.82rem;
+            transition: all 0.2s;
+            font-family: inherit;
+        }
+
+        .lang-btn:hover {
+            color: var(--primary);
+        }
+
+        .lang-btn.active {
+            background: var(--primary);
+            color: #fff;
+            box-shadow: 0 2px 6px rgba(15, 92, 77, 0.2);
+        }
+
+        /* Hero Section */
+        .hero {
+            background: linear-gradient(rgba(15, 92, 77, 0.72), rgba(10, 48, 40, 0.82)),
+                        url('https://images.unsplash.com/photo-1501785888041-af3ef285b470?auto=format&fit=crop&w=1600&q=80') center/cover no-repeat;
+            color: #fff;
+            text-align: center;
+            padding: 5.5rem 5% 4.5rem;
+        }
+
+        .badge {
+            display: inline-block;
+            background: rgba(201, 151, 56, 0.9);
+            color: #fff;
+            padding: 5px 16px;
+            border-radius: 20px;
+            font-size: 0.85rem;
+            font-weight: 600;
+            margin-bottom: 1.2rem;
+            letter-spacing: 0.5px;
+        }
+
+        .hero h1 {
+            font-size: clamp(1.9rem, 4vw, 3rem);
+            font-weight: 700;
+            margin-bottom: 1rem;
+            line-height: 1.25;
+        }
+
+        .hero p {
+            max-width: 740px;
+            margin: 0 auto 2rem;
+            font-size: 1.05rem;
+            opacity: 0.95;
+        }
+
+        .btn-cta {
+            display: inline-block;
+            background: var(--accent);
+            color: #fff;
+            padding: 12px 28px;
+            border-radius: 30px;
+            text-decoration: none;
+            font-weight: 600;
+            transition: transform 0.2s, background 0.2s;
+        }
+
+        .btn-cta:hover {
+            background: #b5842a;
+            transform: translateY(-2px);
+        }
+
+        /* Container */
+        .container {
+            max-width: 1100px;
+            margin: 0 auto;
+            padding: 3.5rem 5%;
+        }
+
+        .section-title {
+            text-align: center;
+            margin-bottom: 2.5rem;
+        }
+
+        .section-title h2 {
+            font-size: 1.85rem;
+            color: var(--primary);
+            margin-bottom: 0.5rem;
+        }
+
+        .section-title p {
+            color: var(--text-muted);
+        }
+
+        /* Highlights Grid */
+        .grid-3 {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 1.5rem;
+            margin-bottom: 2rem;
+        }
+
+        .card {
+            background: var(--card-bg);
+            border: 1px solid var(--border);
+            border-radius: 14px;
+            padding: 1.8rem;
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.03);
+        }
+
+        .card i {
+            font-size: 1.8rem;
+            color: var(--primary);
+            margin-bottom: 1rem;
+        }
+
+        .card h3 {
+            font-size: 1.2rem;
+            margin-bottom: 0.6rem;
+            color: var(--text);
+        }
+
+        .card p {
+            font-size: 0.95rem;
+            color: var(--text-muted);
+        }
+
+        /* Itinerary Timeline */
+        .day-label {
+            display: inline-block;
+            background: var(--primary);
+            color: #fff;
+            font-size: 0.85rem;
+            font-weight: 700;
+            padding: 4px 14px;
+            border-radius: 20px;
+            margin-bottom: 1.2rem;
+            letter-spacing: 0.5px;
+        }
+
+        .itinerary-box {
+            background: var(--card-bg);
+            border: 1px solid var(--border);
+            border-radius: 16px;
+            padding: 2.2rem;
+            box-shadow: 0 4px 16px rgba(0, 0, 0, 0.04);
+            margin-bottom: 2rem;
+        }
+
+        .timeline-item {
+            display: flex;
+            gap: 1.5rem;
+            padding-bottom: 1.6rem;
+            border-left: 2px solid var(--primary-light);
+            padding-left: 1.5rem;
+            position: relative;
+            margin-left: 0.5rem;
+        }
+
+        .timeline-item:last-child {
+            border-left-color: transparent;
+            padding-bottom: 0;
+        }
+
+        .timeline-item::before {
+            content: '';
+            position: absolute;
+            left: -7px;
+            top: 4px;
+            width: 12px;
+            height: 12px;
+            border-radius: 50%;
+            background: var(--accent);
+            border: 2px solid #fff;
+        }
+
+        .time {
+            min-width: 110px;
+            font-weight: 700;
+            color: var(--primary);
+            font-size: 0.95rem;
+        }
+
+        .content h4 {
+            font-size: 1.1rem;
+            margin-bottom: 0.3rem;
+        }
+
+        .content p {
+            font-size: 0.95rem;
+            color: var(--text-muted);
+        }
+
+        .tag-halal {
+            display: inline-block;
+            background: #e6f4f1;
+            color: var(--primary);
+            font-size: 0.78rem;
+            font-weight: 600;
+            padding: 2px 10px;
+            border-radius: 12px;
+            margin-top: 6px;
+        }
+
+        /* Dining & Hotels Grid */
+        .place-card {
+            background: var(--card-bg);
+            border: 1px solid var(--border);
+            border-radius: 14px;
+            padding: 1.5rem;
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.03);
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+        }
+
+        .place-header {
+            margin-bottom: 0.8rem;
+        }
+
+        .place-type {
+            display: inline-block;
+            font-size: 0.75rem;
+            font-weight: 700;
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+            color: var(--accent);
+            margin-bottom: 0.3rem;
+        }
+
+        .place-card h3 {
+            font-size: 1.15rem;
+            color: var(--primary);
+            margin-bottom: 0.4rem;
+        }
+
+        .place-card p {
+            font-size: 0.92rem;
+            color: var(--text-muted);
+            margin-bottom: 0.8rem;
+        }
+
+        .place-meta {
+            font-size: 0.85rem;
+            color: var(--text);
+            border-top: 1px dashed var(--border);
+            padding-top: 0.7rem;
+        }
+
+        .place-meta div {
+            margin-bottom: 0.25rem;
+        }
+
+        .place-meta i {
+            color: var(--primary);
+            width: 18px;
+        }
+
+        .note-box {
+            background: #f1f5f9;
+            border-left: 4px solid var(--accent);
+            padding: 1rem 1.2rem;
+            border-radius: 8px;
+            font-size: 0.88rem;
+            color: var(--text-muted);
+            margin-top: 1.2rem;
+        }
+
+        /* Prayer & Dining Section */
+        .info-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 1.5rem;
+        }
+
+        .info-list {
+            list-style: none;
+            margin-top: 1rem;
+        }
+
+        .info-list li {
+            padding: 0.65rem 0;
+            border-bottom: 1px dashed var(--border);
+            font-size: 0.95rem;
+        }
+
+        .info-list li:last-child {
+            border-bottom: none;
+        }
+
+        /* Footer CTA */
+        .cta-section {
+            background: var(--primary);
+            color: #fff;
+            text-align: center;
+            padding: 3.5rem 5%;
+            margin-top: 2rem;
+        }
+
+        .cta-section h2 {
+            font-size: 1.8rem;
+            margin-bottom: 0.8rem;
+        }
+
+        .cta-section p {
+            opacity: 0.9;
+            max-width: 600px;
+            margin: 0 auto 1.8rem;
+        }
+
+        footer {
+            background: #0b3b31;
+            color: rgba(255, 255, 255, 0.75);
+            text-align: center;
+            padding: 1.5rem 5%;
+            font-size: 0.85rem;
+        }
+
+        footer a {
+            color: #fff;
+            text-decoration: none;
+        }
+
+        @media (max-width: 640px) {
+            .timeline-item {
+                flex-direction: column;
+                gap: 0.3rem;
+            }
+            .hero {
+                padding: 4rem 5% 3.5rem;
+            }
+        }
+    </style>
+</head>
+<body class="lang-en">
+
+    <!-- Navigation -->
+    <nav>
+        <a href="https://taiwanhalaltrip.com" class="brand">
+            <i class="fa-solid fa-moon"></i>
+            <span>Taiwan Halal Trip</span>
+        </a>
+        <div class="nav-actions">
+            <a href="contact.html" class="nav-link">
+                <span class="en">Contact Us</span>
+                <span class="zh">聯絡我們</span>
+                <span class="id">Hubungi Kami</span>
+            </a>
+            <div class="lang-group" role="group" aria-label="Language switcher">
+                <button class="lang-btn" id="btn-zh" onclick="setLanguage('zh')">繁中</button>
+                <button class="lang-btn active" id="btn-en" onclick="setLanguage('en')">EN</button>
+                <button class="lang-btn" id="btn-id" onclick="setLanguage('id')">ID</button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero -->
+    <header class="hero">
+        <span class="badge">
+            <span class="en"><i class="fa-solid fa-check-circle"></i> 100% Muslim-Friendly East Rift Valley Tour</span>
+            <span class="zh"><i class="fa-solid fa-check-circle"></i> 100% 穆斯林友善花蓮縱谷慢旅</span>
+            <span class="id"><i class="fa-solid fa-check-circle"></i> 100% Tur Lembah East Rift Ramah Muslim</span>
+        </span>
+        <h1>
+            <span class="en">Hualien Golden Axis<br>Organic &amp; Heritage Tour</span>
+            <span class="zh">花蓮黃金軸帶二日遊<br>稻浪、有機村與部落慢旅</span>
+            <span class="id">Tur Poros Emas Hualien<br>Desa Organik &amp; Budaya Lokal</span>
+        </h1>
+        <p>
+            <span class="en">Journey through Hualien's breathtaking East Rift Valley — experience Dongfeng Organic Farm's circular agriculture, Luoshan mud-volcano tofu DIY, Ruisui hot springs, and Bunun indigenous heritage with Halal-friendly dining and private transfers.</span>
+            <span class="zh">深入花東縱谷海岸山脈腳下！探訪玉里「東豐拾穗農場」有機循環農業、羅山有機村泥火山鹽滷豆腐 DIY、瑞穗溫泉與卓溪布農部落文化，搭配穆斯林友善餐飲、祈禱空間與專車接送。</span>
+            <span class="id">Jelajahi keindahan Lembah East Rift di Hualien — rasakan pertanian organik sirkular di Dongfeng Organic Farm, pembuatan tahu lumpur vulkanik di Desa Luoshan, pemandian air panas Ruisui, dan warisan budaya suku Bunun bersama kuliner ramah Halal.</span>
+        </p>
+        <a href="#inquiry" class="btn-cta">
+            <span class="en">Customize This Tour</span>
+            <span class="zh">客製化預約洽詢</span>
+            <span class="id">Sesuaikan Tur Ini</span>
+        </a>
+    </header>
+
+    <!-- Why This Tour -->
+    <section class="container">
+        <div class="section-title">
+            <h2>
+                <span class="en">Why Travel Hualien With Us</span>
+                <span class="zh">花蓮縱谷行程特色與保障</span>
+                <span class="id">Keunggulan Tur Hualien Kami</span>
+            </h2>
+            <p>
+                <span class="en">Curated rural farm experiences designed with comfort, nature, and Muslim needs in mind.</span>
+                <span class="zh">串聯花東縱谷特色有機農場、在地人文與穆斯林友善貼心安排。</span>
+                <span class="id">Pengalaman wisata pertanian pedesaan pilihan yang dirancang nyaman dengan memperhatikan kebutuhan wisatawan Muslim.</span>
+            </p>
+        </div>
+
+        <div class="grid-3">
+            <div class="card">
+                <i class="fa-solid fa-seedling"></i>
+                <h3>
+                    <span class="en">Organic Circular Farming</span>
+                    <span class="zh">有機循環農業體驗</span>
+                    <span class="id">Pertanian Organik Sirkular</span>
+                </h3>
+                <p>
+                    <span class="en">Visit Dongfeng Organic Farm in Yuli to learn zero-waste organic rice, wheat, soybean, and pomelo cultivation with hands-on grain workshops.</span>
+                    <span class="zh">走訪玉里「東豐拾穗農場」，認識零廢棄農牧循環農業，體驗有機穀物手作與稻田導覽。</span>
+                    <span class="id">Kunjungi Dongfeng Organic Farm di Yuli untuk mempelajari budidaya padi, gandum, kedelai, dan jeruk bali organik tanpa limbah.</span>
+                </p>
+            </div>
+            <div class="card">
+                <i class="fa-solid fa-mountain-sun"></i>
+                <h3>
+                    <span class="en">Volcano Tofu &amp; Hot Springs</span>
+                    <span class="zh">泥火山豆腐 × 瑞穗溫泉</span>
+                    <span class="id">Tahu Vulkanik &amp; Air Panas</span>
+                </h3>
+                <p>
+                    <span class="en">Craft fresh tofu using natural mud-volcano brine in Luoshan Organic Village and soak in Ruisui's famous mineral-rich hot springs.</span>
+                    <span class="zh">在羅山有機村體驗天然泥火山鹽滷手工豆腐，夜宿瑞穗享受珍貴的黃金溫泉。</span>
+                    <span class="id">Buat tahu segar menggunakan air garam lumpur vulkanik alami di Desa Organik Luoshan dan berendam di pemandian air panas mineral Ruisui.</span>
+                </p>
+            </div>
+            <div class="card">
+                <i class="fa-solid fa-utensils"></i>
+                <h3>
+                    <span class="en">Organic &amp; Halal-Friendly Meals</span>
+                    <span class="zh">有機蔬食與清真友善餐飲</span>
+                    <span class="id">Kuliner Organik &amp; Ramah Halal</span>
+                </h3>
+                <p>
+                    <span class="en">Farm-to-table organic vegetarian, fresh local seafood, and custom zero-pork / zero-alcohol menus verified before every departure.</span>
+                    <span class="zh">安排產地直送有機蔬食、在地海鮮與客製無豬肉無酒精餐點，讓您在縱谷也能安心用餐。</span>
+                    <span class="id">Sajian vegetarian organik langsung dari kebun, makanan laut segar lokal, dan menu khusus tanpa babi/alkohol yang diverifikasi sebelum keberangkatan.</span>
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Suggested 2-Day Itinerary -->
+    <section class="container" style="padding-top: 0;">
+        <div class="section-title">
+            <h2>
+                <span class="en">Sample 2-Day / 1-Night Itinerary</span>
+                <span class="zh">花蓮黃金軸帶兩天一夜範例</span>
+                <span class="id">Contoh Itinerary 2 Hari / 1 Malam</span>
+            </h2>
+            <p>
+                <span class="en">Flexible departure from Hualien Station or Taipei (train + private van) for 6–20 guests or private families.</span>
+                <span class="zh">可由花蓮火車站或台北出發，適合家庭小團與 6–20 人企業包團。</span>
+                <span class="id">Keberangkatan fleksibel dari Stasiun Hualien atau Taipei (kereta + mobil pribadi) untuk keluarga maupun rombongan 6–20 orang.</span>
+            </p>
+        </div>
+
+        <!-- DAY 1 -->
+        <div class="itinerary-box">
+            <span class="day-label">
+                <span class="en">DAY 1 · Dongfeng Organic Farm &amp; Ruisui Hot Springs</span>
+                <span class="zh">DAY 1 · 東豐拾穗循環農業、穀物手作與瑞穗溫泉</span>
+                <span class="id">HARI 1 · Dongfeng Organic Farm &amp; Air Panas Ruisui</span>
+            </span>
+
+            <div class="timeline-item">
+                <div class="time">09:00</div>
+                <div class="content">
+                    <h4>
+                        <span class="en">Pickup from Hualien HSR/Train Station or Hotel</span>
+                        <span class="zh">花蓮車站或市區飯店專車出發</span>
+                        <span class="id">Penjemputan di Stasiun Kereta Hualien atau Hotel</span>
+                    </h4>
+                    <p>
+                        <span class="en">Meet your private driver-guide and drive south along the scenic East Rift Valley flanked by the Central and Coastal mountain ranges.</span>
+                        <span class="zh">專車沿著花東縱谷南下，欣賞中央山脈與海岸山脈夾峙的壯麗稻田景致。</span>
+                        <span class="id">Bertemu sopir-pemandu pribadi Anda dan melaju ke selatan menyusuri Lembah East Rift yang dikelilingi pegunungan megah.</span>
+                    </p>
+                </div>
+            </div>
+
+            <div class="timeline-item">
+                <div class="time">10:30 - 12:30</div>
+                <div class="content">
+                    <h4>
+                        <span class="en">Dongfeng Organic Farm · Circular Agriculture Tour</span>
+                        <span class="zh">玉里東豐拾穗農場（有機導覽與手作 DIY）</span>
+                        <span class="id">Dongfeng Organic Farm · Tur Pertanian Sirkular</span>
+                    </h4>
+                    <p>
+                        <span class="en">Explore Taiwan's pioneer zero-waste organic farm cultivating rice, wheat, soybeans, and pomelos, followed by a hands-on grain workshop.</span>
+                        <span class="zh">深入玉里有機生態聚落，認識零廢棄堆肥與有機稻麥培育，並體驗有趣的穀物手作活動。</span>
+                        <span class="id">Jelajahi pelopor pertanian organik tanpa limbah di Taiwan yang menanam padi, gandum, kedelai, dan jeruk bali, dilanjutkan lokakarya biji-bijian.</span>
+                    </p>
+                </div>
+            </div>
+
+            <div class="timeline-item">
+                <div class="time">12:30 - 14:00</div>
+                <div class="content">
+                    <h4>
+                        <span class="en">Organic Farm-to-Table Lunch &amp; Dhuhr Prayer</span>
+                        <span class="zh">農場有機友善午餐 ＆ 晌禮休憩</span>
+                        <span class="id">Makan Siang Organik di Kebun &amp; Salat Zuhur</span>
+                    </h4>
+                    <p>
+                        <span class="en">Enjoy a wholesome vegetarian/Halal-friendly organic lunch crafted from fresh farm harvests (zero pork, zero alcohol).</span>
+                        <span class="zh">享用產地直送的有機蔬食／清真友善午餐（無豬肉、無酒精），並於農場安靜空間進行祈禱休憩。</span>
+                        <span class="id">Nikmati makan siang organik vegetarian/ramah Halal dari hasil panen kebun segar (bebas babi, bebas alkohol) beserta waktu istirahat salat.</span>
+                    </p>
+                    <span class="tag-halal">
+                        <span class="en"><i class="fa-solid fa-leaf"></i> Organic Vegetarian / Halal-Friendly Lunch</span>
+                        <span class="zh"><i class="fa-solid fa-leaf"></i> 有機蔬食／清真友善午餐</span>
+                        <span class="id"><i class="fa-solid fa-leaf"></i> Makan Siang Vegetarian Organik / Ramah Halal</span>
+                    </span>
+                </div>
+            </div>
+
+            <div class="timeline-item">
+                <div class="time">14:30 - 16:30</div>
+                <div class="content">
+                    <h4>
+                        <span class="en">East Rift Valley Scenic Walk &amp; Tea Break</span>
+                        <span class="zh">縱谷田園漫步與在地品茗</span>
+                        <span class="id">Jalan Santai Lembah East Rift &amp; Istirahat Teh</span>
+                    </h4>
+                    <p>
+                        <span class="en">Stop at panoramic rice-paddy viewpoints and savor fragrant organic honey-scented black tea (Miyun Xiang) grown in the valley.</span>
+                        <span class="zh">漫步於絕美稻浪觀景步道，品嚐花蓮縱谷聞名的天然「蜜香紅茶」。</span>
+                        <span class="id">Berhenti di titik pandang sawah yang memukau dan cicipi teh hitam beraroma madu (Miyun Xiang) khas Hualien.</span>
+                    </p>
+                </div>
+            </div>
+
+            <div class="timeline-item">
+                <div class="time">17:00 - 20:30</div>
+                <div class="content">
+                    <h4>
+                        <span class="en">Check-in at Ruisui Hot Spring Hotel</span>
+                        <span class="zh">入住瑞穗溫泉飯店 ＆ 放鬆泡湯</span>
+                        <span class="id">Check-in di Hotel Pemandian Air Panas Ruisui</span>
+                    </h4>
+                    <p>
+                        <span class="en">Enjoy a relaxing evening in Ruisui's iron-rich golden hot spring waters with private in-room bath options and Muslim-friendly dinner.</span>
+                        <span class="zh">享受清真友善晚餐，並於房內專屬溫泉浴池放鬆身心，洗去旅途疲憊。</span>
+                        <span class="id">Nikmati malam yang menenangkan di pemandian air panas keemasan khas Ruisui dengan opsi bak mandi pribadi di kamar dan makan malam ramah Muslim.</span>
+                    </p>
+                </div>
+            </div>
+        </div>
+
+        <!-- DAY 2 -->
+        <div class="itinerary-box">
+            <span class="day-label">
+                <span class="en">DAY 2 · Luoshan Organic Village &amp; Bunun Heritage</span>
+                <span class="zh">DAY 2 · 羅山有機村泥火山豆腐 ＆ 卓溪布農部落文化</span>
+                <span class="id">HARI 2 · Desa Organik Luoshan &amp; Budaya Suku Bunun</span>
+            </span>
+
+            <div class="timeline-item">
+                <div class="time">09:30 - 11:30</div>
+                <div class="content">
+                    <h4>
+                        <span class="en">Luoshan Organic Village · Mud-Volcano Tofu DIY</span>
+                        <span class="zh">羅山有機村（泥火山鹽滷手工豆腐 DIY）</span>
+                        <span class="id">Desa Organik Luoshan · DIY Tahu Lumpur Vulkanik</span>
+                    </h4>
+                    <p>
+                        <span class="en">Grind organic soybeans by hand and coagulate fresh tofu using rare natural mud-volcano brine water—a 100% plant-based Halal-friendly culinary experience.</span>
+                        <span class="zh">親手研磨有機黃豆並以天然泥火山鹽滷點製豆腐，體驗 100% 純植物性、穆斯林最安心的特色手作。</span>
+                        <span class="id">Giling kedelai organik secara manual dan buat tahu segar menggunakan air garam lumpur vulkanik alami—100% nabati dan ramah Halal.</span>
+                    </p>
+                </div>
+            </div>
+
+            <div class="timeline-item">
+                <div class="time">12:00 - 13:30</div>
+                <div class="content">
+                    <h4>
+                        <span class="en">Halal-Friendly Lunch &amp; Dhuhr Prayer</span>
+                        <span class="zh">在地友善蔬食／海鮮午餐 ＆ 祈禱休憩</span>
+                        <span class="id">Makan Siang Ramah Halal &amp; Waktu Salat Zuhur</span>
+                    </h4>
+                    <p>
+                        <span class="en">Savor freshly prepared mountain vegetables, homemade tofu dishes, and organic rice (zero pork/alcohol).</span>
+                        <span class="zh">品嚐新鮮山產蔬食、手作豆腐料理與縱谷有機米飯（無豬肉、無酒精）。</span>
+                        <span class="id">Nikmati sayuran pegunungan segar, hidangan tahu buatan sendiri, dan nasi organik (tanpa babi/alkohol).</span>
+                    </p>
+                </div>
+            </div>
+
+            <div class="timeline-item">
+                <div class="time">14:00 - 15:45</div>
+                <div class="content">
+                    <h4>
+                        <span class="en">Zhuoxi Bunun Indigenous Culture Experience</span>
+                        <span class="zh">卓溪布農族部落文化導覽</span>
+                        <span class="id">Pengalaman Budaya Suku Asli Bunun di Zhuoxi</span>
+                    </h4>
+                    <p>
+                        <span class="en">Learn about Taiwan's indigenous Bunun community heritage, traditional mountain wisdom, and harmonious coexistence with nature.</span>
+                        <span class="zh">認識台灣原住民族布農族的山林智慧、歷史故事與永續生態文化。</span>
+                        <span class="id">Pelajari warisan suku asli Bunun di Taiwan, kearifan lokal pegunungan, dan harmoni kehidupan bersama alam.</span>
+                    </p>
+                </div>
+            </div>
+
+            <div class="timeline-item">
+                <div class="time">16:00 - 17:30</div>
+                <div class="content">
+                    <h4>
+                        <span class="en">Return Transfer to Hualien Station</span>
+                        <span class="zh">專車返回花蓮火車站</span>
+                        <span class="id">Pengantaran Kembali ke Stasiun Kereta Hualien</span>
+                    </h4>
+                    <p>
+                        <span class="en">Comfortable drop-off at Hualien Station for your express train back to Taipei, or continue to your Hualien city hotel.</span>
+                        <span class="zh">舒適專車送您返回花蓮火車站搭車返北，或接送至花蓮市區飯店。</span>
+                        <span class="id">Pengantaran nyaman ke Stasiun Hualien untuk kereta kembali ke Taipei, atau langsung menuju hotel Anda di kota Hualien.</span>
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Muslim-Friendly Dining -->
+    <section class="container" style="padding-top: 0;">
+        <div class="section-title">
+            <h2>
+                <span class="en">Muslim-Friendly Restaurants in Hualien</span>
+                <span class="zh">花蓮穆斯林友善餐廳推薦</span>
+                <span class="id">Rekomendasi Restoran Ramah Muslim di Hualien</span>
+            </h2>
+            <p>
+                <span class="en">Verified Halal-friendly dining options across Hualien City, Ruisui, and Yuli.</span>
+                <span class="zh">精選花蓮市區、瑞穗與玉里周邊適合穆斯林旅客的安心餐飲選擇。</span>
+                <span class="id">Pilihan restoran ramah Halal terverifikasi di sekitar Kota Hualien, Ruisui, dan Yuli.</span>
+            </p>
+        </div>
+
+        <div class="grid-3">
+            <div class="place-card">
+                <div>
+                    <div class="place-header">
+                        <span class="place-type">
+                            <span class="en">Organic Farm Dining</span>
+                            <span class="zh">有機農場餐桌</span>
+                            <span class="id">Kuliner Kebun Organik</span>
+                        </span>
+                        <h3>
+                            <span class="en">Dongfeng Organic Farm Dining</span>
+                            <span class="zh">東豐拾穗農場（有機友善餐）</span>
+                            <span class="id">Dongfeng Organic Farm Dining</span>
+                        </h3>
+                    </div>
+                    <p>
+                        <span class="en">Freshly harvested organic rice, soybean dishes, and seasonal vegetables prepared with zero pork, zero lard, and zero alcohol upon advance booking.</span>
+                        <span class="zh">提前預約即可享用產地直送的有機蔬食、豆類與在地旬味餐點（無豬肉、無酒精）。</span>
+                        <span class="id">Nasi organik segar, olahan kedelai, dan sayuran musiman yang dimasak tanpa babi, minyak babi, dan alkohol dengan reservasi sebelumnya.</span>
+                    </p>
+                </div>
+                <div class="place-meta">
+                    <div><i class="fa-solid fa-location-dot"></i>
+                        <span class="en">Yuli Township, Hualien County</span>
+                        <span class="zh">花蓮縣玉里鎮東豐里</span>
+                        <span class="id">Distrik Yuli, Kabupaten Hualien</span>
+                    </div>
+                    <div><i class="fa-solid fa-leaf"></i>
+                        <span class="en">Organic Vegetarian / Plant-Based</span>
+                        <span class="zh">有機蔬食 / 植物性料理</span>
+                        <span class="id">Vegetarian Organik / Nabati</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="place-card">
+                <div>
+                    <div class="place-header">
+                        <span class="place-type">
+                            <span class="en">Halal-Friendly · Resort Dining</span>
+                            <span class="zh">星級飯店 · 預約友善餐</span>
+                            <span class="id">Restoran Resor · Ramah Halal</span>
+                        </span>
+                        <h3>
+                            <span class="en">Grand Cosmos Resort Ruisui</span>
+                            <span class="zh">瑞穗天合國際觀光酒店</span>
+                            <span class="id">Grand Cosmos Resort Ruisui</span>
+                        </h3>
+                    </div>
+                    <p>
+                        <span class="en">Luxury hot spring resort in Ruisui able to prepare dedicated Muslim-friendly set menus (seafood/vegetarian) with prior notice.</span>
+                        <span class="zh">瑞穗頂級溫泉度假村，提前預約可客製無豬肉、無酒精的穆斯林友善海鮮／蔬食套餐。</span>
+                        <span class="id">Resor pemandian air panas mewah di Ruisui yang dapat menyiapkan set menu ramah Muslim (seafood/vegetarian) dengan pemberitahuan sebelumnya.</span>
+                    </p>
+                </div>
+                <div class="place-meta">
+                    <div><i class="fa-solid fa-location-dot"></i>
+                        <span class="en">No. 368, Sec. 2, Wenquan Rd., Ruisui</span>
+                        <span class="zh">花蓮縣瑞穗鄉溫泉路二段368號</span>
+                        <span class="id">No. 368, Sek. 2, Jl. Wenquan, Ruisui</span>
+                    </div>
+                    <div><i class="fa-solid fa-utensils"></i>
+                        <span class="en">Set Menu / Seafood / Vegetarian</span>
+                        <span class="zh">友善套餐 / 海鮮 / 蔬食</span>
+                        <span class="id">Set Menu / Seafood / Vegetarian</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="place-card">
+                <div>
+                    <div class="place-header">
+                        <span class="place-type">
+                            <span class="en">City Dining · Indonesian / Halal</span>
+                            <span class="zh">市區餐飲 · 清真與蔬食</span>
+                            <span class="id">Kota Hualien · Indonesia / Halal</span>
+                        </span>
+                        <h3>
+                            <span class="en">Hualien City Halal &amp; Vegetarian Eateries</span>
+                            <span class="zh">花蓮市區清真／印尼風味與蔬食餐廳</span>
+                            <span class="id">Restoran Halal &amp; Vegetarian Kota Hualien</span>
+                        </h3>
+                    </div>
+                    <p>
+                        <span class="en">Curated Halal-friendly Indonesian eateries, Muslim-friendly vegetarian buffets, and fresh Pacific seafood restaurants in downtown Hualien.</span>
+                        <span class="zh">精選花蓮市區受歡迎的清真友善印尼料理、蔬食餐廳與太平洋現撈海鮮。</span>
+                        <span class="id">Pilihan restoran Indonesia ramah Halal, prasmanan vegetarian ramah Muslim, serta hidangan laut segar Pasifik di pusat kota Hualien.</span>
+                    </p>
+                </div>
+                <div class="place-meta">
+                    <div><i class="fa-solid fa-location-dot"></i>
+                        <span class="en">Downtown Hualien City</span>
+                        <span class="zh">花蓮市區商圈</span>
+                        <span class="id">Pusat Kota Hualien</span>
+                    </div>
+                    <div><i class="fa-solid fa-shield-heart"></i>
+                        <span class="en">Confirmed Prior to Tour</span>
+                        <span class="zh">出發前皆再次確認認證與供餐</span>
+                        <span class="id">Dikonfirmasi Sebelum Tur</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="note-box">
+            <span class="en"><i class="fa-solid fa-circle-info"></i> <strong>Dining Note:</strong> Because Halal certification statuses in Taiwan are renewed annually, our tour team confirms each restaurant's latest preparation standards (separate cookware, zero pork/alcohol) prior to your arrival.</span>
+            <span class="zh"><i class="fa-solid fa-circle-info"></i> <strong>用餐提醒：</strong>台灣各餐廳之清真友善認證需每年續審，我們於行程出發前皆會再次與餐廳確認最新供餐標準（無豬肉、無酒精與廚具分開等細節）。</span>
+            <span class="id"><i class="fa-solid fa-circle-info"></i> <strong>Catatan Kuliner:</strong> Karena status sertifikasi Halal di Taiwan diperbarui setiap tahun, tim tur kami selalu mengonfirmasi ulang standar persiapan terbaru setiap restoran (alat masak terpisah, bebas babi/alkohol) sebelum kedatangan Anda.</span>
+        </div>
+    </section>
+
+    <!-- Muslim-Friendly Accommodation -->
+    <section class="container" style="padding-top: 0;">
+        <div class="section-title">
+            <h2>
+                <span class="en">Muslim-Friendly Hotels in Hualien</span>
+                <span class="zh">花蓮穆斯林友善住宿推薦</span>
+                <span class="id">Hotel Ramah Muslim di Hualien</span>
+            </h2>
+            <p>
+                <span class="en">Comfortable stays with Qibla directions, prayer mats, and private hot spring options.</span>
+                <span class="zh">嚴選備有禮拜朝向指標、禮拜毯及獨立湯池選項的優質旅宿。</span>
+                <span class="id">Penginapan nyaman dilengkapi penunjuk arah kiblat, sajadah, dan opsi pemandian air panas pribadi.</span>
+            </p>
+        </div>
+
+        <div class="grid-3">
+            <div class="place-card">
+                <div>
+                    <div class="place-header">
+                        <span class="place-type">
+                            <span class="en">5-Star Hot Spring Resort · Ruisui</span>
+                            <span class="zh">五星級溫泉度假酒店 · 瑞穗</span>
+                            <span class="id">Resor Air Panas Bintang 5 · Ruisui</span>
+                        </span>
+                        <h3>
+                            <span class="en">Grand Cosmos Resort Ruisui</span>
+                            <span class="zh">瑞穗天合國際觀光酒店</span>
+                            <span class="id">Grand Cosmos Resort Ruisui</span>
+                        </h3>
+                    </div>
+                    <p>
+                        <span class="en">Castellated luxury hot spring resort in the East Rift Valley featuring private in-room mineral baths and attentive family-friendly service.</span>
+                        <span class="zh">花東縱谷指標性歐風溫泉城堡，每間客房皆有獨立溫泉湯池，隱私度高且適合家庭。</span>
+                        <span class="id">Resor air panas mewah bergaya kastil di Lembah East Rift dengan bak mandi air panas pribadi di setiap kamar.</span>
+                    </p>
+                </div>
+                <div class="place-meta">
+                    <div><i class="fa-solid fa-star"></i>
+                        <span class="en">Luxury · Private In-Room Bath</span>
+                        <span class="zh">奢華度假 · 房內獨立溫泉</span>
+                        <span class="id">Mewah · Pemandian Pribadi di Kamar</span>
+                    </div>
+                    <div><i class="fa-solid fa-compass"></i>
+                        <span class="en">Qibla &amp; Prayer Mat on Request</span>
+                        <span class="zh">可預約提供禮拜朝向與禮拜毯</span>
+                        <span class="id">Arah Kiblat &amp; Sajadah Sesuai Permintaan</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="place-card">
+                <div>
+                    <div class="place-header">
+                        <span class="place-type">
+                            <span class="en">City Hotel · Hualien Downtown</span>
+                            <span class="zh">市區精品飯店 · 花蓮市</span>
+                            <span class="id">Hotel Kota · Pusat Kota Hualien</span>
+                        </span>
+                        <h3>
+                            <span class="en">Chateau de Chine Hotel Hualien</span>
+                            <span class="zh">翰品酒店 花蓮</span>
+                            <span class="id">Chateau de Chine Hotel Hualien</span>
+                        </h3>
+                    </div>
+                    <p>
+                        <span class="en">Well-located eco-friendly hotel in Hualien City offering comfortable family rooms, warm hospitality, and customizable Muslim-friendly breakfast options.</span>
+                        <span class="zh">交通便利且深受家庭喜愛，提前通知即可配合提供穆斯林友善早餐與禮拜備品。</span>
+                        <span class="id">Hotel ramah lingkungan berlokasi strategis di Kota Hualien dengan kamar keluarga nyaman serta opsi sarapan ramah Muslim.</span>
+                    </p>
+                </div>
+                <div class="place-meta">
+                    <div><i class="fa-solid fa-location-dot"></i>
+                        <span class="en">Yongxing Rd., Hualien City</span>
+                        <span class="zh">花蓮市永興路</span>
+                        <span class="id">Jl. Yongxing, Kota Hualien</span>
+                    </div>
+                    <div><i class="fa-solid fa-bed"></i>
+                        <span class="en">Family-Friendly · Great Location</span>
+                        <span class="zh">親子友善 · 交通便利</span>
+                        <span class="id">Ramah Keluarga · Lokasi Strategis</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="place-card">
+                <div>
+                    <div class="place-header">
+                        <span class="place-type">
+                            <span class="en">Boutique Hotel · Near Station</span>
+                            <span class="zh">質感旅館 · 近車站</span>
+                            <span class="id">Hotel Butik · Dekat Stasiun</span>
+                        </span>
+                        <h3>
+                            <span class="en">Lakeshore Hotel Hualien</span>
+                            <span class="zh">煙波大飯店 花蓮館</span>
+                            <span class="id">Lakeshore Hotel Hualien</span>
+                        </h3>
+                    </div>
+                    <p>
+                        <span class="en">Overlooking the Pacific Ocean and Hualien Harbor, providing spacious rooms, clean facilities, and convenient access to city Halal dining.</span>
+                        <span class="zh">面向壯闊太平洋與花蓮港，環境舒適整潔，前往市區友善餐廳與車站皆相當便利。</span>
+                        <span class="id">Menghadap Samudra Pasifik dan Pelabuhan Hualien, menawarkan kamar luas dan akses mudah ke restoran Halal di pusat kota.</span>
+                    </p>
+                </div>
+                <div class="place-meta">
+                    <div><i class="fa-solid fa-location-dot"></i>
+                        <span class="en">Zhongmei Rd., Hualien City</span>
+                        <span class="zh">花蓮市中美路</span>
+                        <span class="id">Jl. Zhongmei, Kota Hualien</span>
+                    </div>
+                    <div><i class="fa-solid fa-water"></i>
+                        <span class="en">Ocean View · Clean &amp; Modern</span>
+                        <span class="zh">海景房型 · 現代舒適</span>
+                        <span class="id">Pemandangan Laut · Bersih &amp; Modern</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Prayer & Included Reference -->
+    <section class="container" style="padding-top: 0;">
+        <div class="info-grid">
+            <div class="card">
+                <h3>
+                    <i class="fa-solid fa-mosque" style="font-size:1.3rem; margin-right:6px;"></i>
+                    <span class="en">Prayer Facilities in Hualien</span>
+                    <span class="zh">花蓮周邊祈禱室資訊</span>
+                    <span class="id">Fasilitas Salat di Hualien</span>
+                </h3>
+                <ul class="info-list">
+                    <li>
+                        <strong class="en">Hualien Railway Station</strong>
+                        <strong class="zh">花蓮火車站</strong>
+                        <strong class="id">Stasiun Kereta Hualien</strong><br>
+                        <span class="en">Convenient starting point with accessible nursing/quiet spaces and clean washrooms.</span>
+                        <span class="zh">行程起終點站，備有潔淨洗手間與安靜休憩空間。</span>
+                        <span class="id">Titik keberangkatan yang nyaman dengan ruang tenang dan toilet bersih.</span>
+                    </li>
+                    <li>
+                        <strong class="en">East Rift Valley Visitor Center / Ruisui</strong>
+                        <strong class="zh">花東縱谷國家風景區遊客中心</strong>
+                        <strong class="id">Pusat Pengunjung Lembah East Rift / Ruisui</strong><br>
+                        <span class="en">Dedicated Muslim prayer room with Wudu washing facilities and Qibla direction.</span>
+                        <span class="zh">設有穆斯林祈禱室、淨下設施與禮拜朝向指標。</span>
+                        <span class="id">Ruang salat Muslim khusus dilengkapi fasilitas wudu dan penunjuk arah kiblat.</span>
+                    </li>
+                    <li>
+                        <strong class="en">Taroko / Hualien Harbor Community</strong>
+                        <strong class="zh">花蓮港區與社區禮拜空間</strong>
+                        <strong class="id">Komunitas Salat Pelabuhan Hualien</strong><br>
+                        <span class="en">Our guide can coordinate stops at local Muslim prayer rooms as needed.</span>
+                        <span class="zh">導遊可依禮拜時間彈性安排前往鄰近祈禱室。</span>
+                        <span class="id">Pemandu kami siap mengatur waktu berhenti di ruang salat terdekat sesuai jadwal salat Anda.</span>
+                    </li>
+                </ul>
+            </div>
+
+            <div class="card">
+                <h3>
+                    <i class="fa-solid fa-shield-heart" style="font-size:1.3rem; margin-right:6px;"></i>
+                    <span class="en">What’s Included / Customizable</span>
+                    <span class="zh">行程包含與可客製項目</span>
+                    <span class="id">Termasuk dalam Paket / Dapat Disesuaikan</span>
+                </h3>
+                <ul class="info-list">
+                    <li>
+                        <span class="en"><i class="fa-solid fa-check" style="color:var(--primary);"></i> Private air-conditioned vehicle &amp; fuel/tolls</span>
+                        <span class="zh"><i class="fa-solid fa-check" style="color:var(--primary);"></i> 專屬空調旅遊車（含油資、過路費與停車費）</span>
+                        <span class="id"><i class="fa-solid fa-check" style="color:var(--primary);"></i> Kendaraan pribadi ber-AC termasuk bahan bakar &amp; tol</span>
+                    </li>
+                    <li>
+                        <span class="en"><i class="fa-solid fa-check" style="color:var(--primary);"></i> Licensed English / Indonesian-speaking guide</span>
+                        <span class="zh"><i class="fa-solid fa-check" style="color:var(--primary);"></i> 執業英語／印尼語導遊隨行解說</span>
+                        <span class="id"><i class="fa-solid fa-check" style="color:var(--primary);"></i> Pemandu berlisensi berbahasa Inggris / Indonesia</span>
+                    </li>
+                    <li>
+                        <span class="en"><i class="fa-solid fa-check" style="color:var(--primary);"></i> Organic farm tours &amp; Mud-Volcano Tofu DIY</span>
+                        <span class="zh"><i class="fa-solid fa-check" style="color:var(--primary);"></i> 有機農場導覽與泥火山鹽滷豆腐 DIY</span>
+                        <span class="id"><i class="fa-solid fa-check" style="color:var(--primary);"></i> Tur kebun organik &amp; DIY Tahu Lumpur Vulkanik</span>
+                    </li>
+                    <li>
+                        <span class="en"><i class="fa-solid fa-check" style="color:var(--primary);"></i> Customizable with Taipei round-trip train tickets</span>
+                        <span class="zh"><i class="fa-solid fa-check" style="color:var(--primary);"></i> 可代訂台北－花蓮來回台鐵車票與客製天數</span>
+                        <span class="id"><i class="fa-solid fa-check" style="color:var(--primary);"></i> Dapat dilengkapi tiket kereta pulang-pergi Taipei–Hualien</span>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <!-- Call to Action -->
+    <section class="cta-section" id="inquiry">
+        <h2>
+            <span class="en">Plan Your Hualien Muslim-Friendly Trip Today</span>
+            <span class="zh">立即規劃您的花蓮縱谷穆斯林友善旅程</span>
+            <span class="id">Rencanakan Perjalanan Ramah Muslim Hualien Anda Hari Ini</span>
+        </h2>
+        <p>
+            <span class="en">Tell us your travel dates, group size, and pickup city. We will reply with a tailored itinerary and transparent quote.</span>
+            <span class="zh">告訴我們您的出發日期、人數與出發城市，我們將為您提供專屬行程規劃與透明報價。</span>
+            <span class="id">Beri tahu kami tanggal perjalanan, jumlah peserta, dan kota penjemputan Anda. Kami akan membalas dengan itinerary khusus dan penawaran harga transparan.</span>
+        </p>
+        <a href="contact.html" class="btn-cta">
+            <i class="fa-solid fa-envelope"></i>
+            <span class="en"> Send Inquiry</span>
+            <span class="zh"> 前往聯絡洽詢</span>
+            <span class="id"> Kirim Pertanyaan</span>
+        </a>
+    </section>
+
+    <footer>
+        <p>© 2026 <a href="https://taiwanhalaltrip.com">Taiwan Halal Trip (taiwanhalaltrip.com)</a>.
+            <span class="en">All Rights Reserved.</span>
+            <span class="zh">版權所有。</span>
+            <span class="id">Hak Cipta Dilindungi.</span>
+            &nbsp;|&nbsp;
+            <a href="contact.html">
+                <span class="en">Contact Us</span>
+                <span class="zh">聯絡我們</span>
+                <span class="id">Hubungi Kami</span>
+            </a>
+        </p>
+    </footer>
+
+    <script>
+        function setLanguage(lang) {
+            const body = document.body;
+            body.classList.remove('lang-en', 'lang-zh', 'lang-id');
+            body.classList.add('lang-' + lang);
+
+            if (lang === 'zh') {
+                document.documentElement.lang = 'zh-Hant';
+            } else if (lang === 'id') {
+                document.documentElement.lang = 'id';
+            } else {
+                document.documentElement.lang = 'en';
+            }
+
+            document.querySelectorAll('.lang-btn').forEach(btn => {
+                btn.classList.remove('active');
+            });
+            const activeBtn = document.getElementById('btn-' + lang);
+            if (activeBtn) activeBtn.classList.add('active');
+        }
+    </script>
+</body>
+</html>

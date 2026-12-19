@@ -1,0 +1,1128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Yilan Muslim-Friendly Tour | 宜蘭穆斯林友善二日遊 | Tur Ramah Muslim Yilan - Taiwan Halal Trip</title>
+    <meta name="description" content="Explore Yilan with confidence. 2-Day Muslim-friendly tour featuring natural indigo dyeing, Lingzhi tea DIY, Jiaoxi hot springs, Taiyangpi springs, Halal-friendly dining, prayer rooms, and private transfers by Taiwan Halal Trip.">
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700&family=Plus+Jakarta+Sans:wght@400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <style>
+        :root {
+            --primary: #0f5c4d;      /* 深翠綠：呼應蘭陽山海與伊斯蘭美學 */
+            --primary-light: #167a67;
+            --accent: #c99738;       /* 暖金色：提升質感 */
+            --bg: #f8faf9;
+            --card-bg: #ffffff;
+            --text: #1e293b;
+            --text-muted: #64748b;
+            --border: #e2e8f0;
+        }
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            font-family: 'Plus Jakarta Sans', 'Noto Sans TC', sans-serif;
+            background-color: var(--bg);
+            color: var(--text);
+            line-height: 1.7;
+        }
+
+        /* Language toggle rules (3 languages: en, zh, id) */
+        body.lang-en .zh, body.lang-en .id { display: none !important; }
+        body.lang-zh .en, body.lang-zh .id { display: none !important; }
+        body.lang-id .en, body.lang-id .zh { display: none !important; }
+
+        /* Navbar */
+        nav {
+            background: rgba(255, 255, 255, 0.95);
+            backdrop-filter: blur(8px);
+            position: sticky;
+            top: 0;
+            z-index: 100;
+            border-bottom: 1px solid var(--border);
+            padding: 0.9rem 5%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 10px;
+        }
+
+        .brand {
+            font-weight: 700;
+            font-size: 1.2rem;
+            color: var(--primary);
+            text-decoration: none;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+
+        .nav-actions {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+        }
+
+        .nav-link {
+            color: var(--primary);
+            text-decoration: none;
+            font-weight: 600;
+            font-size: 0.9rem;
+            padding: 6px 12px;
+            border-radius: 20px;
+            transition: background 0.2s, color 0.2s;
+        }
+
+        .nav-link:hover {
+            background: rgba(15, 92, 77, 0.08);
+        }
+
+        .lang-group {
+            display: inline-flex;
+            background: var(--bg);
+            border: 1px solid var(--border);
+            border-radius: 24px;
+            padding: 3px;
+            gap: 2px;
+        }
+
+        .lang-btn {
+            background: transparent;
+            border: none;
+            color: var(--text-muted);
+            padding: 5px 12px;
+            border-radius: 20px;
+            cursor: pointer;
+            font-weight: 600;
+            font-size: 0.82rem;
+            transition: all 0.2s;
+            font-family: inherit;
+        }
+
+        .lang-btn:hover {
+            color: var(--primary);
+        }
+
+        .lang-btn.active {
+            background: var(--primary);
+            color: #fff;
+            box-shadow: 0 2px 6px rgba(15, 92, 77, 0.2);
+        }
+
+        /* Hero Section */
+        .hero {
+            background: linear-gradient(rgba(15, 92, 77, 0.72), rgba(10, 48, 40, 0.82)),
+                        url('https://images.unsplash.com/photo-1508873535684-277a3cbcc4e8?auto=format&fit=crop&w=1600&q=80') center/cover no-repeat;
+            color: #fff;
+            text-align: center;
+            padding: 5.5rem 5% 4.5rem;
+        }
+
+        .badge {
+            display: inline-block;
+            background: rgba(201, 151, 56, 0.9);
+            color: #fff;
+            padding: 5px 16px;
+            border-radius: 20px;
+            font-size: 0.85rem;
+            font-weight: 600;
+            margin-bottom: 1.2rem;
+            letter-spacing: 0.5px;
+        }
+
+        .hero h1 {
+            font-size: clamp(1.9rem, 4vw, 3rem);
+            font-weight: 700;
+            margin-bottom: 1rem;
+            line-height: 1.25;
+        }
+
+        .hero p {
+            max-width: 740px;
+            margin: 0 auto 2rem;
+            font-size: 1.05rem;
+            opacity: 0.95;
+        }
+
+        .btn-cta {
+            display: inline-block;
+            background: var(--accent);
+            color: #fff;
+            padding: 12px 28px;
+            border-radius: 30px;
+            text-decoration: none;
+            font-weight: 600;
+            transition: transform 0.2s, background 0.2s;
+        }
+
+        .btn-cta:hover {
+            background: #b5842a;
+            transform: translateY(-2px);
+        }
+
+        /* Container */
+        .container {
+            max-width: 1100px;
+            margin: 0 auto;
+            padding: 3.5rem 5%;
+        }
+
+        .section-title {
+            text-align: center;
+            margin-bottom: 2.5rem;
+        }
+
+        .section-title h2 {
+            font-size: 1.85rem;
+            color: var(--primary);
+            margin-bottom: 0.5rem;
+        }
+
+        .section-title p {
+            color: var(--text-muted);
+        }
+
+        /* Highlights Grid */
+        .grid-3 {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 1.5rem;
+            margin-bottom: 2rem;
+        }
+
+        .card {
+            background: var(--card-bg);
+            border: 1px solid var(--border);
+            border-radius: 14px;
+            padding: 1.8rem;
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.03);
+        }
+
+        .card i {
+            font-size: 1.8rem;
+            color: var(--primary);
+            margin-bottom: 1rem;
+        }
+
+        .card h3 {
+            font-size: 1.2rem;
+            margin-bottom: 0.6rem;
+            color: var(--text);
+        }
+
+        .card p {
+            font-size: 0.95rem;
+            color: var(--text-muted);
+        }
+
+        /* Itinerary Timeline */
+        .day-label {
+            display: inline-block;
+            background: var(--primary);
+            color: #fff;
+            font-size: 0.85rem;
+            font-weight: 700;
+            padding: 4px 14px;
+            border-radius: 20px;
+            margin-bottom: 1.2rem;
+            letter-spacing: 0.5px;
+        }
+
+        .itinerary-box {
+            background: var(--card-bg);
+            border: 1px solid var(--border);
+            border-radius: 16px;
+            padding: 2.2rem;
+            box-shadow: 0 4px 16px rgba(0, 0, 0, 0.04);
+            margin-bottom: 2rem;
+        }
+
+        .timeline-item {
+            display: flex;
+            gap: 1.5rem;
+            padding-bottom: 1.6rem;
+            border-left: 2px solid var(--primary-light);
+            padding-left: 1.5rem;
+            position: relative;
+            margin-left: 0.5rem;
+        }
+
+        .timeline-item:last-child {
+            border-left-color: transparent;
+            padding-bottom: 0;
+        }
+
+        .timeline-item::before {
+            content: '';
+            position: absolute;
+            left: -7px;
+            top: 4px;
+            width: 12px;
+            height: 12px;
+            border-radius: 50%;
+            background: var(--accent);
+            border: 2px solid #fff;
+        }
+
+        .time {
+            min-width: 110px;
+            font-weight: 700;
+            color: var(--primary);
+            font-size: 0.95rem;
+        }
+
+        .content h4 {
+            font-size: 1.1rem;
+            margin-bottom: 0.3rem;
+        }
+
+        .content p {
+            font-size: 0.95rem;
+            color: var(--text-muted);
+        }
+
+        .tag-halal {
+            display: inline-block;
+            background: #e6f4f1;
+            color: var(--primary);
+            font-size: 0.78rem;
+            font-weight: 600;
+            padding: 2px 10px;
+            border-radius: 12px;
+            margin-top: 6px;
+        }
+
+        /* Dining & Hotels Grid */
+        .place-card {
+            background: var(--card-bg);
+            border: 1px solid var(--border);
+            border-radius: 14px;
+            padding: 1.5rem;
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.03);
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+        }
+
+        .place-header {
+            margin-bottom: 0.8rem;
+        }
+
+        .place-type {
+            display: inline-block;
+            font-size: 0.75rem;
+            font-weight: 700;
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+            color: var(--accent);
+            margin-bottom: 0.3rem;
+        }
+
+        .place-card h3 {
+            font-size: 1.15rem;
+            color: var(--primary);
+            margin-bottom: 0.4rem;
+        }
+
+        .place-card p {
+            font-size: 0.92rem;
+            color: var(--text-muted);
+            margin-bottom: 0.8rem;
+        }
+
+        .place-meta {
+            font-size: 0.85rem;
+            color: var(--text);
+            border-top: 1px dashed var(--border);
+            padding-top: 0.7rem;
+        }
+
+        .place-meta div {
+            margin-bottom: 0.25rem;
+        }
+
+        .place-meta i {
+            color: var(--primary);
+            width: 18px;
+        }
+
+        .note-box {
+            background: #f1f5f9;
+            border-left: 4px solid var(--accent);
+            padding: 1rem 1.2rem;
+            border-radius: 8px;
+            font-size: 0.88rem;
+            color: var(--text-muted);
+            margin-top: 1.2rem;
+        }
+
+        /* Prayer & Dining Section */
+        .info-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 1.5rem;
+        }
+
+        .info-list {
+            list-style: none;
+            margin-top: 1rem;
+        }
+
+        .info-list li {
+            padding: 0.65rem 0;
+            border-bottom: 1px dashed var(--border);
+            font-size: 0.95rem;
+        }
+
+        .info-list li:last-child {
+            border-bottom: none;
+        }
+
+        /* Footer CTA */
+        .cta-section {
+            background: var(--primary);
+            color: #fff;
+            text-align: center;
+            padding: 3.5rem 5%;
+            margin-top: 2rem;
+        }
+
+        .cta-section h2 {
+            font-size: 1.8rem;
+            margin-bottom: 0.8rem;
+        }
+
+        .cta-section p {
+            opacity: 0.9;
+            max-width: 600px;
+            margin: 0 auto 1.8rem;
+        }
+
+        footer {
+            background: #0b3b31;
+            color: rgba(255, 255, 255, 0.75);
+            text-align: center;
+            padding: 1.5rem 5%;
+            font-size: 0.85rem;
+        }
+
+        footer a {
+            color: #fff;
+            text-decoration: none;
+        }
+
+        @media (max-width: 640px) {
+            .timeline-item {
+                flex-direction: column;
+                gap: 0.3rem;
+            }
+            .hero {
+                padding: 4rem 5% 3.5rem;
+            }
+        }
+    </style>
+</head>
+<body class="lang-en">
+
+    <!-- Navigation -->
+    <nav>
+        <a href="https://taiwanhalaltrip.com" class="brand">
+            <i class="fa-solid fa-moon"></i>
+            <span>Taiwan Halal Trip</span>
+        </a>
+        <div class="nav-actions">
+            <a href="contact.html" class="nav-link">
+                <span class="en">Contact Us</span>
+                <span class="zh">聯絡我們</span>
+                <span class="id">Hubungi Kami</span>
+            </a>
+            <div class="lang-group" role="group" aria-label="Language switcher">
+                <button class="lang-btn" id="btn-zh" onclick="setLanguage('zh')">繁中</button>
+                <button class="lang-btn active" id="btn-en" onclick="setLanguage('en')">EN</button>
+                <button class="lang-btn" id="btn-id" onclick="setLanguage('id')">ID</button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero -->
+    <header class="hero">
+        <span class="badge">
+            <span class="en"><i class="fa-solid fa-check-circle"></i> 100% Muslim-Friendly 2-Day Slow Travel</span>
+            <span class="zh"><i class="fa-solid fa-check-circle"></i> 100% 穆斯林友善二日慢旅</span>
+            <span class="id"><i class="fa-solid fa-check-circle"></i> 100% Wisata Lambat Ramah Muslim 2 Hari</span>
+        </span>
+        <h1>
+            <span class="en">Yilan Waterscapes, Crafts<br>&amp; Hot Springs Tour</span>
+            <span class="zh">宜蘭綠意水鄉 × 匠心手作<br>× 礁溪名湯二日遊</span>
+            <span class="id">Tur Pemandangan Air, Kerajinan<br>&amp; Pemandian Air Panas Yilan</span>
+        </h1>
+        <p>
+            <span class="en">Step across the Lanyang Plain with total peace of mind — experience natural indigo dyeing in Dongshan, organic Lingzhi tea DIY, historic Yilan Old Town, private Jiaoxi hot springs, red "Iron Ox" farm carts, and curated Halal-friendly dining.</span>
+            <span class="zh">走進蘭陽平原的溫柔風景！體驗冬山天然植物藍染、宜蘭老城故事館、員山靈芝養生茶包 DIY、礁溪碳酸氫鈉美人湯、紅色鐵牛力阿卡湧泉農遊，搭配穆斯林友善無豬肉無酒精餐飲與專車接送。</span>
+            <span class="id">Jelajahi Dataran Lanyang dengan tenang — nikmati pengalaman pewarnaan indigo alami di Dongshan, DIY teh herbal Lingzhi organik, kota tua bersejarah Yilan, pemandian air panas Jiaoxi, gerobak pertanian "Kerbau Besi" merah, serta kuliner ramah Halal pilihan.</span>
+        </p>
+        <a href="#inquiry" class="btn-cta">
+            <span class="en">Customize This Tour</span>
+            <span class="zh">客製化預約洽詢</span>
+            <span class="id">Sesuaikan Tur Ini</span>
+        </a>
+    </header>
+
+    <!-- Why This Tour -->
+    <section class="container">
+        <div class="section-title">
+            <h2>
+                <span class="en">Four Core Travel Themes</span>
+                <span class="zh">旅程四大核心亮點</span>
+                <span class="id">Empat Tema Utama Perjalanan</span>
+            </h2>
+            <p>
+                <span class="en">Blending local craftsmanship, hydrological ecology, soothing hot springs, and Muslim-friendly hospitality.</span>
+                <span class="zh">結合在地匠人工藝、水文生態、慢活名湯與穆斯林安心服務。</span>
+                <span class="id">Memadukan kerajinan lokal, ekologi air, pemandian air panas yang menenangkan, dan layanan ramah Muslim.</span>
+            </p>
+        </div>
+
+        <div class="grid-3">
+            <div class="card">
+                <i class="fa-solid fa-palette"></i>
+                <h3>
+                    <span class="en">4 Artisanal Workshops</span>
+                    <span class="zh">4 場匠心手作體驗</span>
+                    <span class="id">4 Lokakarya Kerajinan</span>
+                </h3>
+                <p>
+                    <span class="en">Tie-dye cotton with natural indigo, blend organic Lingzhi wellness tea, craft botanical leaf prints, and hand-cure sweet-and-sour kumquats.</span>
+                    <span class="zh">親手體驗冬山植物藍染隨行杯套、調配松杉靈芝養生茶包、拓印自然花葉與蜜漬金桔蜜餞 DIY。</span>
+                    <span class="id">Celup kain katun dengan indigo alami, racik teh herbal Lingzhi organik, buat cetakan daun botani, dan olah manisan kumquat buatan tangan.</span>
+                </p>
+            </div>
+            <div class="card">
+                <i class="fa-solid fa-hot-tub-person"></i>
+                <h3>
+                    <span class="en">Natural Springs &amp; Spa</span>
+                    <span class="zh">天然湧泉 × 礁溪美人湯</span>
+                    <span class="id">Mata Air Alami &amp; Spa</span>
+                </h3>
+                <p>
+                    <span class="en">Cruise rural lanes on the red "Iron Ox" cart to pristine Taiyangpi springs and unwind in private in-room mineral hot spring baths in Jiaoxi.</span>
+                    <span class="zh">搭乘員山內城紅色「鐵牛力阿卡」探訪太陽埤湧泉，夜宿礁溪享受房內專屬碳酸氫鈉溫泉湯池。</span>
+                    <span class="id">Susuri jalan desa dengan gerobak merah "Kerbau Besi" menuju mata air jernih Taiyangpi dan bersantai di pemandian air panas pribadi di kamar hotel di Jiaoxi.</span>
+                </p>
+            </div>
+            <div class="card">
+                <i class="fa-solid fa-utensils"></i>
+                <h3>
+                    <span class="en">Halal-Friendly Dining</span>
+                    <span class="zh">清真認證與友善餐飲</span>
+                    <span class="id">Kuliner Ramah Halal</span>
+                </h3>
+                <p>
+                    <span class="en">Traditional Lanyang seafood, vegetable dishes, and custom Harvest Rice meals prepared with zero pork, zero lard, and zero alcohol.</span>
+                    <span class="zh">精選宜蘭清真友善餐廳與在地風味餐（無豬肉、無豬油、無酒精），搭配祈禱時間與休憩空間安排。</span>
+                    <span class="id">Hidangan laut khas Lanyang, sayuran segar, dan menu nasi panen kustom yang disiapkan tanpa daging babi, minyak babi, maupun alkohol.</span>
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Suggested 2-Day Itinerary -->
+    <section class="container" style="padding-top: 0;">
+        <div class="section-title">
+            <h2>
+                <span class="en">Sample 2-Day / 1-Night Itinerary</span>
+                <span class="zh">經典兩天一夜行程範例</span>
+                <span class="id">Contoh Itinerary 2 Hari / 1 Malam</span>
+            </h2>
+            <p>
+                <span class="en">Private departure from Taipei with licensed English / Indonesian-speaking guide.</span>
+                <span class="zh">台北專車出發，全程搭配執業英語／印尼語導遊與舒適節奏。</span>
+                <span class="id">Keberangkatan pribadi dari Taipei bersama pemandu berlisensi berbahasa Inggris / Indonesia.</span>
+            </p>
+        </div>
+
+        <!-- DAY 1 -->
+        <div class="itinerary-box">
+            <span class="day-label">
+                <span class="en">DAY 1 · Crafts, Old Town &amp; Jiaoxi Hot Springs</span>
+                <span class="zh">DAY 1 · 藍染工藝、文化老城、靈芝飄香與礁溪溫泉宿</span>
+                <span class="id">HARI 1 · Kerajinan, Kota Tua &amp; Pemandian Air Panas Jiaoxi</span>
+            </span>
+
+            <div class="timeline-item">
+                <div class="time">08:00</div>
+                <div class="content">
+                    <h4>
+                        <span class="en">Private Pickup from Taipei Hotel</span>
+                        <span class="zh">台北飯店專車出發</span>
+                        <span class="id">Penjemputan Pribadi dari Hotel Taipei</span>
+                    </h4>
+                    <p>
+                        <span class="en">Enjoy a smooth 1-hour drive through the Hsuehshan Tunnel into the lush Lanyang Plain.</span>
+                        <span class="zh">專車經雪山隧道前往宜蘭，約 1 小時抵達綠意盎然的蘭陽平原。</span>
+                        <span class="id">Nikmati perjalanan nyaman selama 1 jam melalui Terowongan Hsuehshan menuju Dataran Lanyang yang hijau.</span>
+                    </p>
+                </div>
+            </div>
+
+            <div class="timeline-item">
+                <div class="time">09:50 - 11:40</div>
+                <div class="content">
+                    <h4>
+                        <span class="en">Fucheng Color Studio · Natural Indigo Dyeing</span>
+                        <span class="zh">福成玩染工坊（天然植物藍染 DIY）</span>
+                        <span class="id">Fucheng Color Studio · Pewarnaan Indigo Alami</span>
+                    </h4>
+                    <p>
+                        <span class="en">Learn traditional shibori resist-dyeing from local master artisans and dip-dye your own cotton drink sleeve in deep botanical indigo vats.</span>
+                        <span class="zh">在冬山福成社區跟著工藝師學習絞染技法，親手完成獨一無二的天然植物藍染隨行杯套。</span>
+                        <span class="id">Pelajari teknik celup ikat shibori tradisional dari pengrajin lokal dan buat sarung botol katun berwarna biru indigo alami buatan Anda sendiri.</span>
+                    </p>
+                </div>
+            </div>
+
+            <div class="timeline-item">
+                <div class="time">11:50 - 13:30</div>
+                <div class="content">
+                    <h4>
+                        <span class="en">Muslim-Friendly Lanyang Lunch &amp; Dhuhr Prayer</span>
+                        <span class="zh">清真友善蘭陽風味午宴 ＆ 晌禮休憩</span>
+                        <span class="id">Makan Siang Khas Lanyang Ramah Muslim &amp; Salat Zuhur</span>
+                    </h4>
+                    <p>
+                        <span class="en">Savor fresh seafood, stir-fried noodles, and free-range chicken (Halal-friendly, zero pork/lard/alcohol). Scheduled prayer break included.</span>
+                        <span class="zh">享用無豬肉、無豬油、無酒精的在地蘭陽風味料理（海鮮／蔬食／友善合菜），並安排祈禱休憩時間。</span>
+                        <span class="id">Nikmati hidangan laut segar, mi goreng khas, dan ayam kampung (ramah Halal, tanpa babi/minyak babi/alkohol) beserta waktu istirahat salat.</span>
+                    </p>
+                    <span class="tag-halal">
+                        <span class="en"><i class="fa-solid fa-utensils"></i> Muslim-Friendly Lunch &amp; Prayer Break</span>
+                        <span class="zh"><i class="fa-solid fa-utensils"></i> 清真友善餐點與祈禱休憩</span>
+                        <span class="id"><i class="fa-solid fa-utensils"></i> Makan Siang Ramah Muslim &amp; Waktu Salat</span>
+                    </span>
+                </div>
+            </div>
+
+            <div class="timeline-item">
+                <div class="time">14:00 - 15:40</div>
+                <div class="content">
+                    <h4>
+                        <span class="en">Yilan Story Museum &amp; Juan I-Jong Story House</span>
+                        <span class="zh">宜蘭人故事館 ＆ 阮義忠台灣故事館</span>
+                        <span class="id">Museum Kisah Yilan &amp; Rumah Kisah Juan I-Jong</span>
+                    </h4>
+                    <p>
+                        <span class="en">Explore the former 1959 Yilan County Council Hall, admire emotive black-and-white photography, stroll Japanese koi pond corridors, and view antique pastry molds.</span>
+                        <span class="zh">走進舊縣議會建築，欣賞攝影大師紀實影像、日式庭園錦鯉池與珍貴的傳統木刻糕餅模具收藏。</span>
+                        <span class="id">Jelajahi bekas Gedung Dewan Kabupaten Yilan tahun 1959, nikmati fotografi dokumenter hitam-putih, koridor kolam koi bergaya Jepang, dan koleksi cetakan kue antik.</span>
+                    </p>
+                </div>
+            </div>
+
+            <div class="timeline-item">
+                <div class="time">16:00 - 17:00</div>
+                <div class="content">
+                    <h4>
+                        <span class="en">Zhulin Songshan Lingzhi Mushroom Farm</span>
+                        <span class="zh">竹林松杉靈芝農場（養生茶包 DIY）</span>
+                        <span class="id">Peternakan Jamur Lingzhi Zhulin Songshan</span>
+                    </h4>
+                    <p>
+                        <span class="en">Tour climate-controlled organic Lingzhi greenhouses and craft your own herbal wellness tea bags with sliced red Lingzhi, jujubes, and goji berries.</span>
+                        <span class="zh">參觀有機相思木培育溫室，親手秤裝切片靈芝、紅棗與枸杞，製作專屬漢方養生茶包。</span>
+                        <span class="id">Kunjungi rumah kaca budidaya Lingzhi organik dan racik kantong teh herbal kesehatan Anda sendiri dari irisan Lingzhi merah, kurma merah, dan goji berry.</span>
+                    </p>
+                </div>
+            </div>
+
+            <div class="timeline-item">
+                <div class="time">17:15 - 21:30</div>
+                <div class="content">
+                    <h4>
+                        <span class="en">Just Sleep Jiaoxi &amp; Evening Hot Springs</span>
+                        <span class="zh">入住礁溪捷絲旅 ＆ 溫泉湯池舒活</span>
+                        <span class="id">Check-in Just Sleep Jiaoxi &amp; Pemandian Air Panas</span>
+                    </h4>
+                    <p>
+                        <span class="en">Check into your boutique hot spring hotel. Enjoy a Muslim-friendly dinner, then unwind in your private oversized stone mineral bath and stroll Jiaoxi Hot Spring Park.</span>
+                        <span class="zh">享用清真友善晚餐後，回房享受超大原石雙人碳酸氫鈉美人湯，亦可漫步礁溪溫泉公園。</span>
+                        <span class="id">Check-in di hotel pemandian air panas butik. Nikmati makan malam ramah Muslim, lalu bersantai di bak mandi batu mineral pribadi di kamar Anda.</span>
+                    </p>
+                    <span class="tag-halal">
+                        <span class="en"><i class="fa-solid fa-mosque"></i> Private In-Room Bath (Modesty-Friendly)</span>
+                        <span class="zh"><i class="fa-solid fa-mosque"></i> 獨立房內溫泉湯池（隱私度高）</span>
+                        <span class="id"><i class="fa-solid fa-mosque"></i> Pemandian Pribadi di Kamar</span>
+                    </span>
+                </div>
+            </div>
+        </div>
+
+        <!-- DAY 2 -->
+        <div class="itinerary-box">
+            <span class="day-label">
+                <span class="en">DAY 2 · Aiyu Orchard, Iron Ox Carts &amp; Kumquat DIY</span>
+                <span class="zh">DAY 2 · 紅九愛玉、鐵牛湧泉、割稻飯與金桔蜜餞</span>
+                <span class="id">HARI 2 · Kebun Aiyu, Gerobak Kerbau Besi &amp; DIY Kumquat</span>
+            </span>
+
+            <div class="timeline-item">
+                <div class="time">09:30 - 11:00</div>
+                <div class="content">
+                    <h4>
+                        <span class="en">Fengsheng Aiyu Leisure Orchard</span>
+                        <span class="zh">豐盛愛玉休閒果園（手洗愛玉 DIY）</span>
+                        <span class="id">Kebun Aiyu Fengsheng (DIY Jeli Aiyu)</span>
+                    </h4>
+                    <p>
+                        <span class="en">Walk beneath climbing native Red-Nine Aiyu fig trellises in Yuanshan and hand-wash refreshing Aiyu jelly using pure mineral spring water.</span>
+                        <span class="zh">認識員山在地無毒「紅九愛玉」生態，親手以礦物質湧泉搓洗出晶瑩剔透的天然愛玉凍。</span>
+                        <span class="id">Pelajari ekosistem buah ara Aiyu asli di Yuanshan dan cuci langsung jeli Aiyu segar menggunakan air mata air pegunungan murni.</span>
+                    </p>
+                </div>
+            </div>
+
+            <div class="timeline-item">
+                <div class="time">11:15 - 12:30</div>
+                <div class="content">
+                    <h4>
+                        <span class="en">Red "Iron Ox" Farm Cart &amp; Taiyangpi Springs</span>
+                        <span class="zh">員山內城紅色鐵牛力阿卡 ＆ 太陽埤湧泉</span>
+                        <span class="id">Gerobak "Kerbau Besi" Merah &amp; Mata Air Taiyangpi</span>
+                    </h4>
+                    <p>
+                        <span class="en">Hop aboard the iconic red Iron Ox Li-a-ka carts through scenic rice paddies to visit the crystal-clear emerald waters of Taiyangpi natural springs.</span>
+                        <span class="zh">坐上古樸熱鬧的紅色鐵牛力阿卡穿梭田間，迎風造訪澄淨透綠的太陽埤天然湧泉。</span>
+                        <span class="id">Naiki gerobak pertanian ikonik "Kerbau Besi" melewati sawah yang indah menuju mata air alami Taiyangpi yang jernih.</span>
+                    </p>
+                </div>
+            </div>
+
+            <div class="timeline-item">
+                <div class="time">12:30 - 14:00</div>
+                <div class="content">
+                    <h4>
+                        <span class="en">Muslim-Friendly Harvest Rice Lunch &amp; Prayer</span>
+                        <span class="zh">清真友善古早味農村午餐 ＆ 祈禱休憩</span>
+                        <span class="id">Makan Siang Nasi Panen Ramah Muslim &amp; Waktu Salat</span>
+                    </h4>
+                    <p>
+                        <span class="en">Enjoy a customized Halal-friendly countryside meal (no pork/alcohol) featuring seasonal vegetables, lake fish, or vegetarian dishes.</span>
+                        <span class="zh">客製無豬肉、無酒精的農村風味午餐（提供海鮮／蔬食選擇），並安排安靜的祈禱休憩時間。</span>
+                        <span class="id">Nikmati santapan pedesaan ramah Halal (tanpa babi/alkohol) dengan sayuran musiman, ikan segar, atau menu vegetarian.</span>
+                    </p>
+                </div>
+            </div>
+
+            <div class="timeline-item">
+                <div class="time">14:30 - 16:30</div>
+                <div class="content">
+                    <h4>
+                        <span class="en">Botanical Leaf Print &amp; Candied Kumquat DIY</span>
+                        <span class="zh">水車湖畔植物拓印 ＆ 手工金桔蜜餞 DIY</span>
+                        <span class="id">Cetak Daun Botani &amp; DIY Manisan Kumquat</span>
+                    </h4>
+                    <p>
+                        <span class="en">Hammer fresh leaves onto fabric beside the waterwheel and hand-cure sweet-and-sour candied kumquats to take home as souvenirs.</span>
+                        <span class="zh">在湖畔敲拓自然花葉紋理，並親手醃漬酸甜回甘的宜蘭金桔蜜餞，帶著滿滿回憶返回台北。</span>
+                        <span class="id">Buat cetakan daun alami di tepi kincir air dan olah manisan kumquat asam-manis khas Yilan untuk dibawa pulang sebagai oleh-oleh.</span>
+                    </p>
+                </div>
+            </div>
+
+            <div class="timeline-item">
+                <div class="time">16:45 - 18:00</div>
+                <div class="content">
+                    <h4>
+                        <span class="en">Return Transfer to Taipei</span>
+                        <span class="zh">專車返回台北飯店或車站</span>
+                        <span class="id">Perjalanan Kembali ke Taipei</span>
+                    </h4>
+                    <p>
+                        <span class="en">Relax on the private drive back to your hotel or Taipei Main Station.</span>
+                        <span class="zh">搭乘舒適專車平安返回台北指定飯店或車站。</span>
+                        <span class="id">Bersantai dalam perjalanan pulang ke hotel Anda atau Stasiun Utama Taipei.</span>
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Muslim-Friendly Dining -->
+    <section class="container" style="padding-top: 0;">
+        <div class="section-title">
+            <h2>
+                <span class="en">Muslim-Friendly Restaurants in Yilan</span>
+                <span class="zh">宜蘭穆斯林友善餐廳推薦</span>
+                <span class="id">Rekomendasi Restoran Ramah Muslim di Yilan</span>
+            </h2>
+            <p>
+                <span class="en">Curated Halal-friendly dining options across Jiaoxi, Yilan City, and Luodong.</span>
+                <span class="zh">精選礁溪、宜蘭市與羅東周邊適合穆斯林旅客的清真友善餐廳。</span>
+                <span class="id">Pilihan restoran ramah Halal terbaik di sekitar Jiaoxi, Kota Yilan, dan Luodong.</span>
+            </p>
+        </div>
+
+        <div class="grid-3">
+            <div class="place-card">
+                <div>
+                    <div class="place-header">
+                        <span class="place-type">
+                            <span class="en">Halal-Certified · Resort Dining</span>
+                            <span class="zh">清真友善 · 度假村餐飲</span>
+                            <span class="id">Ramah Halal · Restoran Resor</span>
+                        </span>
+                        <h3>
+                            <span class="en">Shangrila Leisure Farm (Halal Dining)</span>
+                            <span class="zh">香格里拉休閒農場（穆斯林友善餐飲）</span>
+                            <span class="id">Shangrila Leisure Farm (Kuliner Halal)</span>
+                        </h3>
+                    </div>
+                    <p>
+                        <span class="en">Well-known farm resort in Dongshan offering dedicated Halal-friendly menus, prayer room facilities, and scenic hillside views.</span>
+                        <span class="zh">位於冬山鄉山麓，提供預約制清真友善套餐與合菜，並設有乾淨的穆斯林祈禱空間。</span>
+                        <span class="id">Resor pertanian terkenal di Dongshan yang menyediakan menu khusus ramah Halal, ruang salat, dan pemandangan perbukitan yang indah.</span>
+                    </p>
+                </div>
+                <div class="place-meta">
+                    <div><i class="fa-solid fa-location-dot"></i>
+                        <span class="en">Dongshan Township, Yilan County</span>
+                        <span class="zh">宜蘭縣冬山鄉大進村</span>
+                        <span class="id">Distrik Dongshan, Kabupaten Yilan</span>
+                    </div>
+                    <div><i class="fa-solid fa-utensils"></i>
+                        <span class="en">Taiwanese Farm Cuisine (Zero Pork/Alcohol)</span>
+                        <span class="zh">無豬肉、無酒精台式風味餐</span>
+                        <span class="id">Masakan Pertanian Taiwan (Tanpa Babi/Alkohol)</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="place-card">
+                <div>
+                    <div class="place-header">
+                        <span class="place-type">
+                            <span class="en">Hotel Dining · Advance Booking</span>
+                            <span class="zh">飯店餐飲 · 建議預約</span>
+                            <span class="id">Restoran Hotel · Perlu Reservasi</span>
+                        </span>
+                        <h3>
+                            <span class="en">Evergreen Resort Hotel Jiaoxi</span>
+                            <span class="zh">長榮鳳凰酒店（礁溪）</span>
+                            <span class="id">Evergreen Resort Hotel Jiaoxi</span>
+                        </h3>
+                    </div>
+                    <p>
+                        <span class="en">Premier hot spring hotel in Jiaoxi offering customizable Muslim-friendly dining options upon prior reservation.</span>
+                        <span class="zh">礁溪知名五星溫泉酒店，提前預約即可安排無豬肉、無酒精的穆斯林友善餐點。</span>
+                        <span class="id">Hotel pemandian air panas ternama di Jiaoxi yang menawarkan pilihan hidangan ramah Muslim dengan reservasi sebelumnya.</span>
+                    </p>
+                </div>
+                <div class="place-meta">
+                    <div><i class="fa-solid fa-location-dot"></i>
+                        <span class="en">No. 77, Jiankang Rd., Jiaoxi Township</span>
+                        <span class="zh">宜蘭縣礁溪鄉健康路77號</span>
+                        <span class="id">No. 77, Jl. Jiankang, Distrik Jiaoxi</span>
+                    </div>
+                    <div><i class="fa-solid fa-utensils"></i>
+                        <span class="en">Set Menu / Seafood / Vegetarian</span>
+                        <span class="zh">友善套餐 / 海鮮 / 蔬食</span>
+                        <span class="id">Set Menu / Seafood / Vegetarian</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="place-card">
+                <div>
+                    <div class="place-header">
+                        <span class="place-type">
+                            <span class="en">Local Seafood &amp; Vegetarian</span>
+                            <span class="zh">在地海鮮 · 蔬食料理</span>
+                            <span class="id">Seafood Lokal &amp; Vegetarian</span>
+                        </span>
+                        <h3>
+                            <span class="en">Nanfang'ao Fresh Seafood &amp; Yilan Vegetarian</span>
+                            <span class="zh">南方澳友善海鮮 ＆ 宜蘭在地蔬食餐廳</span>
+                            <span class="id">Seafood Segar Nanfang'ao &amp; Vegetarian Yilan</span>
+                        </h3>
+                    </div>
+                    <p>
+                        <span class="en">Selected local restaurants in Suao/Yilan preparing freshly caught seafood and seasonal vegetables without lard, pork, or rice wine.</span>
+                        <span class="zh">精選配合度高的在地海鮮與蔬食餐廳，可客製無豬油、無米酒與獨立鍋具料理。</span>
+                        <span class="id">Restoran lokal pilihan di Suao/Yilan yang mengolah hasil laut segar dan sayuran musiman tanpa minyak babi, daging babi, atau arak masak.</span>
+                    </p>
+                </div>
+                <div class="place-meta">
+                    <div><i class="fa-solid fa-location-dot"></i>
+                        <span class="en">Yilan City / Suao / Dongshan</span>
+                        <span class="zh">宜蘭市 / 蘇澳 / 冬山</span>
+                        <span class="id">Kota Yilan / Suao / Dongshan</span>
+                    </div>
+                    <div><i class="fa-solid fa-shield-heart"></i>
+                        <span class="en">Verified Before Every Tour</span>
+                        <span class="zh">出團前皆再次確認供餐標準</span>
+                        <span class="id">Diverifikasi Sebelum Setiap Tur</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="note-box">
+            <span class="en"><i class="fa-solid fa-circle-info"></i> <strong>Dining Note:</strong> Because Halal certification statuses in Taiwan are renewed annually, our tour team confirms each restaurant's latest preparation standards (separate cookware, zero pork/alcohol) prior to your arrival.</span>
+            <span class="zh"><i class="fa-solid fa-circle-info"></i> <strong>用餐提醒：</strong>台灣各餐廳之清真友善認證需每年續審，我們於行程出發前皆會再次與餐廳確認最新供餐標準（無豬肉、無酒精與廚具分開等細節）。</span>
+            <span class="id"><i class="fa-solid fa-circle-info"></i> <strong>Catatan Kuliner:</strong> Karena status sertifikasi Halal di Taiwan diperbarui setiap tahun, tim tur kami selalu mengonfirmasi ulang standar persiapan terbaru setiap restoran (alat masak terpisah, bebas babi/alkohol) sebelum kedatangan Anda.</span>
+        </div>
+    </section>
+
+    <!-- Muslim-Friendly Accommodation -->
+    <section class="container" style="padding-top: 0;">
+        <div class="section-title">
+            <h2>
+                <span class="en">Muslim-Friendly Hotels in Yilan</span>
+                <span class="zh">宜蘭穆斯林友善住宿推薦</span>
+                <span class="id">Hotel Ramah Muslim di Yilan</span>
+            </h2>
+            <p>
+                <span class="en">Private hot spring baths, Qibla directions, and prayer mats available upon request.</span>
+                <span class="zh">嚴選具獨立房內溫泉湯池、可預約禮拜朝向與禮拜毯之優質旅宿。</span>
+                <span class="id">Pemandian air panas pribadi di kamar, penunjuk arah kiblat, dan sajadah tersedia sesuai permintaan.</span>
+            </p>
+        </div>
+
+        <div class="grid-3">
+            <div class="place-card">
+                <div>
+                    <div class="place-header">
+                        <span class="place-type">
+                            <span class="en">Boutique Hot Spring Hotel</span>
+                            <span class="zh">精品溫泉旅館</span>
+                            <span class="id">Hotel Pemandian Air Panas Butik</span>
+                        </span>
+                        <h3>
+                            <span class="en">Just Sleep Jiaoxi</span>
+                            <span class="zh">捷絲旅 宜蘭礁溪館</span>
+                            <span class="id">Just Sleep Jiaoxi</span>
+                        </h3>
+                    </div>
+                    <p>
+                        <span class="en">Features oversized private in-room stone hot spring baths ideal for Muslim families seeking privacy, comfort, and central Jiaoxi access.</span>
+                        <span class="zh">每間客房皆配置超大雙人原石磨石子溫泉湯池，隱私極佳，且鄰近礁溪商圈。</span>
+                        <span class="id">Dilengkapi bak mandi air panas batu pribadi berukuran besar di dalam kamar, sangat ideal bagi keluarga Muslim yang mengutamakan privasi dan kenyamanan di pusat Jiaoxi.</span>
+                    </p>
+                </div>
+                <div class="place-meta">
+                    <div><i class="fa-solid fa-location-dot"></i>
+                        <span class="en">Deyang Rd., Jiaoxi Township</span>
+                        <span class="zh">宜蘭縣礁溪鄉德陽路</span>
+                        <span class="id">Jl. Deyang, Distrik Jiaoxi</span>
+                    </div>
+                    <div><i class="fa-solid fa-hot-tub-person"></i>
+                        <span class="en">Private In-Room Hot Spring Bath</span>
+                        <span class="zh">房內專屬碳酸氫鈉泉</span>
+                        <span class="id">Air Panas Pribadi di Kamar</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="place-card">
+                <div>
+                    <div class="place-header">
+                        <span class="place-type">
+                            <span class="en">5-Star Luxury Resort</span>
+                            <span class="zh">五星級溫泉度假酒店</span>
+                            <span class="id">Resor Bintang 5 Mewah</span>
+                        </span>
+                        <h3>
+                            <span class="en">Evergreen Resort Hotel Jiaoxi</span>
+                            <span class="zh">長榮鳳凰酒店（礁溪）</span>
+                            <span class="id">Evergreen Resort Hotel Jiaoxi</span>
+                        </h3>
+                    </div>
+                    <p>
+                        <span class="en">Renowned luxury resort with spacious family rooms, private hot spring tubs, and attentive Muslim-friendly dining arrangements on request.</span>
+                        <span class="zh">空間寬敞、設施完善，提供房內溫泉浴池與可預約之穆斯林友善餐飲及禮拜備品。</span>
+                        <span class="id">Resor mewah ternama dengan kamar keluarga yang luas, bak air panas pribadi, serta layanan makanan ramah Muslim sesuai permintaan.</span>
+                    </p>
+                </div>
+                <div class="place-meta">
+                    <div><i class="fa-solid fa-star"></i>
+                        <span class="en">Luxury · Family-Friendly</span>
+                        <span class="zh">奢華度假 · 親子友善</span>
+                        <span class="id">Mewah · Ramah Keluarga</span>
+                    </div>
+                    <div><i class="fa-solid fa-compass"></i>
+                        <span class="en">Qibla &amp; Prayer Mat on Request</span>
+                        <span class="zh">可預約提供禮拜朝向與禮拜毯</span>
+                        <span class="id">Arah Kiblat &amp; Sajadah Sesuai Permintaan</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="place-card">
+                <div>
+                    <div class="place-header">
+                        <span class="place-type">
+                            <span class="en">Muslim-Friendly Farm Stay</span>
+                            <span class="zh">穆斯林友善休閒農場</span>
+                            <span class="id">Penginapan Kebun Ramah Muslim</span>
+                        </span>
+                        <h3>
+                            <span class="en">Shangrila Leisure Farm</span>
+                            <span class="zh">香格里拉休閒農場</span>
+                            <span class="id">Shangrila Leisure Farm</span>
+                        </h3>
+                    </div>
+                    <p>
+                        <span class="en">Peaceful mountain farm retreat recognized for welcoming Muslim travelers with prayer facilities, Qibla markers, and Halal-friendly meals.</span>
+                        <span class="zh">環境清幽的山林農場旅宿，長年接待東南亞穆斯林旅客，備有祈禱空間與友善餐飲。</span>
+                        <span class="id">Penginapan pegunungan yang tenang dan dikenal ramah bagi wisatawan Muslim dengan fasilitas salat, penunjuk kiblat, serta hidangan ramah Halal.</span>
+                    </p>
+                </div>
+                <div class="place-meta">
+                    <div><i class="fa-solid fa-location-dot"></i>
+                        <span class="en">Dongshan Township, Yilan</span>
+                        <span class="zh">宜蘭縣冬山鄉</span>
+                        <span class="id">Distrik Dongshan, Yilan</span>
+                    </div>
+                    <div><i class="fa-solid fa-mosque"></i>
+                        <span class="en">Prayer Space &amp; Halal Dining</span>
+                        <span class="zh">設有祈禱空間與友善餐飲</span>
+                        <span class="id">Ruang Salat &amp; Kuliner Halal</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Prayer & Included Reference -->
+    <section class="container" style="padding-top: 0;">
+        <div class="info-grid">
+            <div class="card">
+                <h3>
+                    <i class="fa-solid fa-mosque" style="font-size:1.3rem; margin-right:6px;"></i>
+                    <span class="en">Prayer Facilities in Yilan</span>
+                    <span class="zh">宜蘭周邊祈禱空間資訊</span>
+                    <span class="id">Fasilitas Salat di Yilan</span>
+                </h3>
+                <ul class="info-list">
+                    <li>
+                        <strong class="en">Yilan Railway Station / Jiaoxi Visitor Center</strong>
+                        <strong class="zh">宜蘭火車站 ／ 礁溪遊客中心</strong>
+                        <strong class="id">Stasiun Kereta Yilan / Pusat Pengunjung Jiaoxi</strong><br>
+                        <span class="en">Quiet prayer spaces and clean washrooms can be arranged along our route.</span>
+                        <span class="zh">沿途可配合行程安排安靜的祈禱與潔淨休憩空間。</span>
+                        <span class="id">Ruang salat yang tenang dan toilet bersih dapat diakses di sepanjang rute perjalanan.</span>
+                    </li>
+                    <li>
+                        <strong class="en">Shangrila Leisure Farm</strong>
+                        <strong class="zh">香格里拉休閒農場</strong>
+                        <strong class="id">Shangrila Leisure Farm</strong><br>
+                        <span class="en">Equipped with prayer mats and Qibla direction for dining or staying guests.</span>
+                        <span class="zh">備有禮拜毯與禮拜朝向指標，方便旅客禮拜。</span>
+                        <span class="id">Dilengkapi sajadah dan penunjuk arah kiblat bagi tamu yang makan atau menginap.</span>
+                    </li>
+                    <li>
+                        <strong class="en">Suao / Nanfang'ao Area</strong>
+                        <strong class="zh">蘇澳 ／ 南方澳地區</strong>
+                        <strong class="id">Area Suao / Nanfang'ao</strong><br>
+                        <span class="en">Community prayer room available at Yilan's Nanfang'ao fishing port mosque community.</span>
+                        <span class="zh">鄰近海港聚落亦有穆斯林禮拜空間可洽詢使用。</span>
+                        <span class="id">Tersedia ruang salat komunitas di kawasan pelabuhan Nanfang'ao, Yilan.</span>
+                    </li>
+                </ul>
+            </div>
+
+            <div class="card">
+                <h3>
+                    <i class="fa-solid fa-shield-heart" style="font-size:1.3rem; margin-right:6px;"></i>
+                    <span class="en">What’s Included / Customizable</span>
+                    <span class="zh">行程包含與可客製項目</span>
+                    <span class="id">Termasuk dalam Paket / Dapat Disesuaikan</span>
+                </h3>
+                <ul class="info-list">
+                    <li>
+                        <span class="en"><i class="fa-solid fa-check" style="color:var(--primary);"></i> Private air-conditioned vehicle &amp; fuel/tolls</span>
+                        <span class="zh"><i class="fa-solid fa-check" style="color:var(--primary);"></i> 專屬空調旅遊車（含油資、過路費與停車費）</span>
+                        <span class="id"><i class="fa-solid fa-check" style="color:var(--primary);"></i> Kendaraan pribadi ber-AC termasuk bahan bakar &amp; tol</span>
+                    </li>
+                    <li>
+                        <span class="en"><i class="fa-solid fa-check" style="color:var(--primary);"></i> Licensed English / Indonesian-speaking guide</span>
+                        <span class="zh"><i class="fa-solid fa-check" style="color:var(--primary);"></i> 執業英語／印尼語導遊隨行解說</span>
+                        <span class="id"><i class="fa-solid fa-check" style="color:var(--primary);"></i> Pemandu berlisensi berbahasa Inggris / Indonesia</span>
+                    </li>
+                    <li>
+                        <span class="en"><i class="fa-solid fa-check" style="color:var(--primary);"></i> 4 DIY workshops &amp; Iron Ox cart ride</span>
+                        <span class="zh"><i class="fa-solid fa-check" style="color:var(--primary);"></i> 4 項手作體驗與紅色鐵牛力阿卡搭乘</span>
+                        <span class="id"><i class="fa-solid fa-check" style="color:var(--primary);"></i> 4 lokakarya DIY &amp; naik gerobak Kerbau Besi</span>
+                    </li>
+                    <li>
+                        <span class="en"><i class="fa-solid fa-check" style="color:var(--primary);"></i> Customizable as 1-Day or 2-Day/1-Night tour</span>
+                        <span class="zh"><i class="fa-solid fa-check" style="color:var(--primary);"></i> 可依需求彈性客製一日遊或兩天一夜</span>
+                        <span class="id"><i class="fa-solid fa-check" style="color:var(--primary);"></i> Dapat disesuaikan menjadi tur 1 hari atau 2 hari/1 malam</span>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <!-- Call to Action -->
+    <section class="cta-section" id="inquiry">
+        <h2>
+            <span class="en">Plan Your Yilan Muslim-Friendly Trip Today</span>
+            <span class="zh">立即規劃您的宜蘭穆斯林友善旅程</span>
+            <span class="id">Rencanakan Perjalanan Ramah Muslim Yilan Anda Hari Ini</span>
+        </h2>
+        <p>
+            <span class="en">Tell us your travel dates, group size, and pickup city. We will reply with a tailored itinerary and transparent quote.</span>
+            <span class="zh">告訴我們您的出發日期、人數與出發城市，我們將為您提供專屬行程規劃與透明報價。</span>
+            <span class="id">Beri tahu kami tanggal perjalanan, jumlah peserta, dan kota penjemputan Anda. Kami akan membalas dengan itinerary khusus dan penawaran harga transparan.</span>
+        </p>
+        <a href="contact.html" class="btn-cta">
+            <i class="fa-solid fa-envelope"></i>
+            <span class="en"> Send Inquiry</span>
+            <span class="zh"> 前往聯絡洽詢</span>
+            <span class="id"> Kirim Pertanyaan</span>
+        </a>
+    </section>
+
+    <footer>
+        <p>© 2026 <a href="https://taiwanhalaltrip.com">Taiwan Halal Trip (taiwanhalaltrip.com)</a>.
+            <span class="en">All Rights Reserved.</span>
+            <span class="zh">版權所有。</span>
+            <span class="id">Hak Cipta Dilindungi.</span>
+            &nbsp;|&nbsp;
+            <a href="contact.html">
+                <span class="en">Contact Us</span>
+                <span class="zh">聯絡我們</span>
+                <span class="id">Hubungi Kami</span>
+            </a>
+        </p>
+    </footer>
+
+    <script>
+        function setLanguage(lang) {
+            const body = document.body;
+            body.classList.remove('lang-en', 'lang-zh', 'lang-id');
+            body.classList.add('lang-' + lang);
+
+            if (lang === 'zh') {
+                document.documentElement.lang = 'zh-Hant';
+            } else if (lang === 'id') {
+                document.documentElement.lang = 'id';
+            } else {
+                document.documentElement.lang = 'en';
+            }
+
+            document.querySelectorAll('.lang-btn').forEach(btn => {
+                btn.classList.remove('active');
+            });
+            const activeBtn = document.getElementById('btn-' + lang);
+            if (activeBtn) activeBtn.classList.add('active');
+        }
+    </script>
+</body>
+</html>
