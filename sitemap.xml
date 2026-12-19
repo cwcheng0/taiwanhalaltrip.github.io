@@ -2,11 +2,23 @@
 <sitemapindex xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
 <sitemap>
 <loc>https://www.taiwanhaltrip.com</loc>
-<lastmod>2026-10-16T03:14:07+30:00</lastmod>
+<lastmod>2026-12-19T03:14:07+30:00</lastmod>
 </sitemap>
 <sitemap>
 <loc>https://www.taiwanhaltrip.com/about.html</loc>
 <lastmod>2026-10-16T03:12:07+30:00</lastmod>
+</sitemap>
+<sitemap>
+<loc>https://www.taiwanhaltrip.com/yilan.html</loc>
+<lastmod>2026-12-19T03:12:07+30:00</lastmod>
+</sitemap>
+<sitemap>
+<loc>https://www.taiwanhaltrip.com/hualien.html</loc>
+<lastmod>2026-12-19T03:12:07+30:00</lastmod>
+</sitemap>
+<sitemap>
+<loc>https://www.taiwanhaltrip.com/sunmoonlake.html</loc>
+<lastmod>2026-12-19T03:12:07+30:00</lastmod>
 </sitemap>
 <sitemap>
 <loc>https://www.taiwanhaltrip.com/contact.html</loc>
