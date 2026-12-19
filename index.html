@@ -62,7 +62,6 @@
         <a href="#packages" data-i18n="navPackages">旅遊套裝</a>
         <a href="#directory" data-i18n="navDirectory">清真寺與美食</a>
         <a href="#gallery" data-i18n="navGallery">實景相簿</a>
-        <a href="#estimator" data-i18n="navEstimator">費用試算</a>
         <a href="#faqs" data-i18n="navFaqs">常見問題</a>
       </nav>
 
@@ -92,7 +91,6 @@
         <a href="#packages" data-i18n="navPackages">旅遊套裝</a>
         <a href="#directory" data-i18n="navDirectory">清真寺與美食</a>
         <a href="#gallery" data-i18n="navGallery">實景相簿</a>
-        <a href="#estimator" data-i18n="navEstimator">費用試算</a>
         <a href="#faqs" data-i18n="navFaqs">常見問題</a>
         <button type="button" class="btn btn-primary" data-open-booking="">
           <span data-i18n="headerCta">客製行程諮詢</span>
@@ -146,10 +144,8 @@
               <span data-i18n="heroCtaPrimary">瀏覽清真行程</span>
               <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7"/></svg>
             </a>
-            <a href="#estimator" class="btn btn-glass btn-lg">
-              <span data-i18n="heroCtaSecondary">線上費用試算</span>
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M9 7h6m0 10v-3m-3 3h.01M9 17h.01M9 14h.01M12 14h.01M15 11h.01M12 11h.01M9 11h.01M7 21h10a2 2 0 002-2V5a2 2 0 00-2-2H7a2 2 0 00-2 2v14a2 2 0 002 2z"/></svg>
-            </a>
+
+
           </div>
         </div>
 
@@ -718,87 +714,10 @@
       </div>
     </section>
 
-    <!-- INTERACTIVE PRICE ESTIMATOR -->
-    <section id="estimator" class="section section-tint">
-      <div class="container">
-        <div class="estimator-card lattice-pattern reveal">
-          <div class="estimator-inner">
-            <div class="estimator-head">
-              <span class="eyebrow eyebrow-gold" data-i18n="estBadge">即時線上試算</span>
-              <h2 data-i18n="estTitle">客製行程費用試算器</h2>
-              <p data-i18n="estDesc">調整同行人數、天數與住宿等級，立即掌握參考預算並透過 WhatsApp 諮詢。</p>
-            </div>
+\
 
-            <div class="estimator-grid">
-              <div>
-                <div class="field-label">
-                  <label for="est-adults" data-i18n="estAdults">成人（12 歲以上）</label>
-                  <span class="field-value" id="est-adults-val">4</span>
-                </div>
-                <input type="range" id="est-adults" class="range-input" min="1" max="15" value="4">
-              </div>
 
-              <div>
-                <div class="field-label">
-                  <label for="est-children" data-i18n="estChildren">兒童（2-11 歲）</label>
-                  <span class="field-value" id="est-children-val">1</span>
-                </div>
-                <input type="range" id="est-children" class="range-input" min="0" max="10" value="1">
-              </div>
 
-              <div>
-                <div class="field-label">
-                  <label for="est-days" data-i18n="estDays">旅遊天數</label>
-                  <span class="field-value" id="est-days-val">5 天</span>
-                </div>
-                <input type="range" id="est-days" class="range-input" min="3" max="12" value="5">
-              </div>
-
-              <div>
-                <div class="field-label">
-                  <label for="est-hotel" data-i18n="estHotel">住宿飯店等級</label>
-                </div>
-                <select id="est-hotel" class="est-select">
-                  <option value="3star" data-i18n="estHotel3">3★ 精品穆斯林友善飯店</option>
-                  <option value="4star" selected data-i18n="estHotel4">4★ 精選清真認證星級飯店</option>
-                  <option value="5star" data-i18n="estHotel5">5★ 頂級湖景／都會度假村</option>
-                </select>
-              </div>
-
-              <div class="vehicle-col">
-                <div class="field-label"><span data-i18n="estVehicle">私人包車車型偏好</span></div>
-                <div class="vehicle-grid">
-                  <button type="button" class="vehicle-btn" data-vehicle="sedan">
-                    <strong data-i18n="vehSedan">舒適轎車（1-3 人）</strong>
-                    <span data-i18n="vehSedanSub">輕旅行首選</span>
-                  </button>
-                  <button type="button" class="vehicle-btn active" data-vehicle="van">
-                    <strong data-i18n="vehVan">9 人座商務車（4-8 人）</strong>
-                    <span data-i18n="vehVanSub">最受歡迎</span>
-                  </button>
-                  <button type="button" class="vehicle-btn" data-vehicle="vip">
-                    <strong data-i18n="vehVip">VIP Alphard / 豪華中巴</strong>
-                    <span data-i18n="vehVipSub">尊榮旅程</span>
-                  </button>
-                </div>
-              </div>
-            </div>
-
-            <div class="estimator-result">
-              <div>
-                <div class="est-caption" data-i18n="estTotalLabel">預估總費用（含食宿交通參考）：</div>
-                <div class="est-total" id="est-total-price">$3,495 USD</div>
-                <div class="est-sub" id="est-per-pax-price"></div>
-              </div>
-              <button type="button" class="btn btn-gold btn-lg" id="est-wa-btn">
-                <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M.057 24l1.687-6.163c-1.041-1.804-1.588-3.849-1.587-5.946.003-6.556 5.338-11.891 11.893-11.891 3.181.001 6.167 1.24 8.413 3.488 2.245 2.248 3.481 5.236 3.48 8.414-.003 6.557-5.338 11.892-11.893 11.892-1.99-.001-3.951-.5-5.688-1.448l-6.305 1.654zm6.597-3.807c1.676.995 3.276 1.591 5.392 1.592 5.448 0 9.886-4.434 9.889-9.885.002-5.462-4.415-9.89-9.881-9.892-5.452 0-9.887 4.434-9.889 9.884-.001 2.225.651 3.891 1.746 5.634l-.999 3.648 3.742-.981z"/></svg>
-                <span data-i18n="estWaBtn">透過 WhatsApp 詢問此方案</span>
-              </button>
-            </div>
-          </div>
-        </div>
-      </div>
-    </section>
 
     <!-- WHY TAIWAN -->
     <section id="why-taiwan" class="section section-white">
@@ -895,7 +814,6 @@
             <li><a href="#packages" data-i18n="navPackages">旅遊套裝</a></li>
             <li><a href="#directory" data-i18n="navDirectory">清真寺與美食</a></li>
             <li><a href="#gallery" data-i18n="navGallery">實景相簿</a></li>
-            <li><a href="#estimator" data-i18n="navEstimator">費用試算</a></li>
             <li><a href="#faqs" data-i18n="navFaqs">常見問題</a></li>
           </ul>
         </div>
