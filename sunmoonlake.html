@@ -1,0 +1,1010 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sun Moon Lake Muslim-Friendly Tour | 日月潭穆斯林友善遊程 | Tur Ramah Muslim Danau Sun Moon - Taiwan Halal Trip</title>
+    <meta name="description" content="Explore Sun Moon Lake with confidence. Private Muslim-friendly tours with Halal dining, Muslim-friendly hotels, prayer rooms (Wudu facilities), and licensed English / Indonesian-speaking guides by Taiwan Halal Trip.">
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700&family=Plus+Jakarta+Sans:wght@400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <style>
+        :root {
+            --primary: #0f5c4d;      /* 深翠綠：呼應日月潭湖水與伊斯蘭美學 */
+            --primary-light: #167a67;
+            --accent: #c99738;       /* 暖金色：提升質感 */
+            --bg: #f8faf9;
+            --card-bg: #ffffff;
+            --text: #1e293b;
+            --text-muted: #64748b;
+            --border: #e2e8f0;
+        }
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            font-family: 'Plus Jakarta Sans', 'Noto Sans TC', sans-serif;
+            background-color: var(--bg);
+            color: var(--text);
+            line-height: 1.7;
+        }
+
+        /* Language toggle rules (3 languages: en, zh, id) */
+        body.lang-en .zh, body.lang-en .id { display: none !important; }
+        body.lang-zh .en, body.lang-zh .id { display: none !important; }
+        body.lang-id .en, body.lang-id .zh { display: none !important; }
+
+        /* Navbar */
+        nav {
+            background: rgba(255, 255, 255, 0.95);
+            backdrop-filter: blur(8px);
+            position: sticky;
+            top: 0;
+            z-index: 100;
+            border-bottom: 1px solid var(--border);
+            padding: 0.9rem 5%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 10px;
+        }
+
+        .brand {
+            font-weight: 700;
+            font-size: 1.2rem;
+            color: var(--primary);
+            text-decoration: none;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+
+        .nav-actions {
+            display: flex;
+            align-items: center;
+            gap: 6px;
+        }
+
+        .lang-group {
+            display: inline-flex;
+            background: var(--bg);
+            border: 1px solid var(--border);
+            border-radius: 24px;
+            padding: 3px;
+            gap: 2px;
+        }
+
+        .lang-btn {
+            background: transparent;
+            border: none;
+            color: var(--text-muted);
+            padding: 5px 12px;
+            border-radius: 20px;
+            cursor: pointer;
+            font-weight: 600;
+            font-size: 0.82rem;
+            transition: all 0.2s;
+            font-family: inherit;
+        }
+
+        .lang-btn:hover {
+            color: var(--primary);
+        }
+
+        .lang-btn.active {
+            background: var(--primary);
+            color: #fff;
+            box-shadow: 0 2px 6px rgba(15, 92, 77, 0.2);
+        }
+
+        /* Hero Section */
+        .hero {
+            background: linear-gradient(rgba(15, 92, 77, 0.72), rgba(10, 48, 40, 0.82)),
+                        url('https://images.unsplash.com/photo-1583212292454-1fe6229603b7?auto=format&fit=crop&w=1600&q=80') center/cover no-repeat;
+            color: #fff;
+            text-align: center;
+            padding: 5.5rem 5% 4.5rem;
+        }
+
+        .badge {
+            display: inline-block;
+            background: rgba(201, 151, 56, 0.9);
+            color: #fff;
+            padding: 5px 16px;
+            border-radius: 20px;
+            font-size: 0.85rem;
+            font-weight: 600;
+            margin-bottom: 1.2rem;
+            letter-spacing: 0.5px;
+        }
+
+        .hero h1 {
+            font-size: clamp(1.9rem, 4vw, 3rem);
+            font-weight: 700;
+            margin-bottom: 1rem;
+            line-height: 1.25;
+        }
+
+        .hero p {
+            max-width: 720px;
+            margin: 0 auto 2rem;
+            font-size: 1.05rem;
+            opacity: 0.95;
+        }
+
+        .btn-cta {
+            display: inline-block;
+            background: var(--accent);
+            color: #fff;
+            padding: 12px 28px;
+            border-radius: 30px;
+            text-decoration: none;
+            font-weight: 600;
+            transition: transform 0.2s, background 0.2s;
+        }
+
+        .btn-cta:hover {
+            background: #b5842a;
+            transform: translateY(-2px);
+        }
+
+        /* Container */
+        .container {
+            max-width: 1100px;
+            margin: 0 auto;
+            padding: 3.5rem 5%;
+        }
+
+        .section-title {
+            text-align: center;
+            margin-bottom: 2.5rem;
+        }
+
+        .section-title h2 {
+            font-size: 1.85rem;
+            color: var(--primary);
+            margin-bottom: 0.5rem;
+        }
+
+        .section-title p {
+            color: var(--text-muted);
+        }
+
+        /* Highlights Grid */
+        .grid-3 {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 1.5rem;
+            margin-bottom: 2rem;
+        }
+
+        .card {
+            background: var(--card-bg);
+            border: 1px solid var(--border);
+            border-radius: 14px;
+            padding: 1.8rem;
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.03);
+        }
+
+        .card i {
+            font-size: 1.8rem;
+            color: var(--primary);
+            margin-bottom: 1rem;
+        }
+
+        .card h3 {
+            font-size: 1.2rem;
+            margin-bottom: 0.6rem;
+            color: var(--text);
+        }
+
+        .card p {
+            font-size: 0.95rem;
+            color: var(--text-muted);
+        }
+
+        /* Itinerary Timeline */
+        .itinerary-box {
+            background: var(--card-bg);
+            border: 1px solid var(--border);
+            border-radius: 16px;
+            padding: 2.2rem;
+            box-shadow: 0 4px 16px rgba(0, 0, 0, 0.04);
+        }
+
+        .timeline-item {
+            display: flex;
+            gap: 1.5rem;
+            padding-bottom: 1.6rem;
+            border-left: 2px solid var(--primary-light);
+            padding-left: 1.5rem;
+            position: relative;
+            margin-left: 0.5rem;
+        }
+
+        .timeline-item:last-child {
+            border-left-color: transparent;
+            padding-bottom: 0;
+        }
+
+        .timeline-item::before {
+            content: '';
+            position: absolute;
+            left: -7px;
+            top: 4px;
+            width: 12px;
+            height: 12px;
+            border-radius: 50%;
+            background: var(--accent);
+            border: 2px solid #fff;
+        }
+
+        .time {
+            min-width: 100px;
+            font-weight: 700;
+            color: var(--primary);
+            font-size: 0.95rem;
+        }
+
+        .content h4 {
+            font-size: 1.1rem;
+            margin-bottom: 0.3rem;
+        }
+
+        .content p {
+            font-size: 0.95rem;
+            color: var(--text-muted);
+        }
+
+        .tag-halal {
+            display: inline-block;
+            background: #e6f4f1;
+            color: var(--primary);
+            font-size: 0.78rem;
+            font-weight: 600;
+            padding: 2px 10px;
+            border-radius: 12px;
+            margin-top: 6px;
+        }
+
+        /* Dining & Hotels Grid */
+        .place-card {
+            background: var(--card-bg);
+            border: 1px solid var(--border);
+            border-radius: 14px;
+            padding: 1.5rem;
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.03);
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+        }
+
+        .place-header {
+            margin-bottom: 0.8rem;
+        }
+
+        .place-type {
+            display: inline-block;
+            font-size: 0.75rem;
+            font-weight: 700;
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+            color: var(--accent);
+            margin-bottom: 0.3rem;
+        }
+
+        .place-card h3 {
+            font-size: 1.15rem;
+            color: var(--primary);
+            margin-bottom: 0.4rem;
+        }
+
+        .place-card p {
+            font-size: 0.92rem;
+            color: var(--text-muted);
+            margin-bottom: 0.8rem;
+        }
+
+        .place-meta {
+            font-size: 0.85rem;
+            color: var(--text);
+            border-top: 1px dashed var(--border);
+            padding-top: 0.7rem;
+        }
+
+        .place-meta div {
+            margin-bottom: 0.25rem;
+        }
+
+        .place-meta i {
+            color: var(--primary);
+            width: 18px;
+        }
+
+        .note-box {
+            background: #f1f5f9;
+            border-left: 4px solid var(--accent);
+            padding: 1rem 1.2rem;
+            border-radius: 8px;
+            font-size: 0.88rem;
+            color: var(--text-muted);
+            margin-top: 1.2rem;
+        }
+
+        /* Prayer & Dining Section */
+        .info-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 1.5rem;
+        }
+
+        .info-list {
+            list-style: none;
+            margin-top: 1rem;
+        }
+
+        .info-list li {
+            padding: 0.65rem 0;
+            border-bottom: 1px dashed var(--border);
+            font-size: 0.95rem;
+        }
+
+        .info-list li:last-child {
+            border-bottom: none;
+        }
+
+        /* Footer CTA */
+        .cta-section {
+            background: var(--primary);
+            color: #fff;
+            text-align: center;
+            padding: 3.5rem 5%;
+            margin-top: 2rem;
+        }
+
+        .cta-section h2 {
+            font-size: 1.8rem;
+            margin-bottom: 0.8rem;
+        }
+
+        .cta-section p {
+            opacity: 0.9;
+            max-width: 600px;
+            margin: 0 auto 1.8rem;
+        }
+
+        footer {
+            background: #0b3b31;
+            color: rgba(255, 255, 255, 0.75);
+            text-align: center;
+            padding: 1.5rem 5%;
+            font-size: 0.85rem;
+        }
+
+        footer a {
+            color: #fff;
+            text-decoration: none;
+        }
+
+        @media (max-width: 640px) {
+            .timeline-item {
+                flex-direction: column;
+                gap: 0.3rem;
+            }
+            .hero {
+                padding: 4rem 5% 3.5rem;
+            }
+        }
+    </style>
+</head>
+<body class="lang-en">
+
+    <!-- Navigation -->
+    <nav>
+        <a href="https://taiwanhalaltrip.com" class="brand">
+            <i class="fa-solid fa-moon"></i>
+            <span>Taiwan Halal Trip</span>
+        </a>
+        <div class="nav-actions">
+            <div class="lang-group" role="group" aria-label="Language switcher">
+                <button class="lang-btn" id="btn-zh" onclick="setLanguage('zh')">繁中</button>
+                <button class="lang-btn active" id="btn-en" onclick="setLanguage('en')">EN</button>
+                <button class="lang-btn" id="btn-id" onclick="setLanguage('id')">ID</button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero -->
+    <header class="hero">
+        <span class="badge">
+            <span class="en"><i class="fa-solid fa-check-circle"></i> 100% Muslim-Friendly Experience</span>
+            <span class="zh"><i class="fa-solid fa-check-circle"></i> 100% 穆斯林友善安心旅程</span>
+            <span class="id"><i class="fa-solid fa-check-circle"></i> 100% Pengalaman Ramah Muslim</span>
+        </span>
+        <h1>
+            <span class="en">Sun Moon Lake<br>Muslim-Friendly Tour</span>
+            <span class="zh">日月潭<br>穆斯林友善深度遊程</span>
+            <span class="id">Tur Ramah Muslim<br>Danau Sun Moon</span>
+        </h1>
+        <p>
+            <span class="en">Discover Taiwan’s largest alpine lake with total peace of mind — featuring Halal-certified dining, clean prayer rooms with Wudu facilities, scenic lake cruises, and private comfortable transfers.</span>
+            <span class="zh">輕鬆暢遊台灣最美的山中湖泊！我們為您規劃清真友善餐飲、備有淨下設施的祈禱室、日月潭遊湖與纜車體驗，搭配專車與專業英文導遊，讓您旅程安心又盡興。</span>
+            <span class="id">Jelajahi danau pegunungan terbesar di Taiwan dengan tenang dan nyaman — dilengkapi kuliner bersertifikat Halal, ruang salat bersih dengan fasilitas wudu, pelayaran danau yang indah, serta transportasi pribadi yang nyaman.</span>
+        </p>
+        <a href="#inquiry" class="btn-cta">
+            <span class="en">Customize This Tour</span>
+            <span class="zh">客製化預約洽詢</span>
+            <span class="id">Sesuaikan Tur Ini</span>
+        </a>
+    </header>
+
+    <!-- Why This Tour -->
+    <section class="container">
+        <div class="section-title">
+            <h2>
+                <span class="en">Why Travel With Us</span>
+                <span class="zh">遊程特色與穆斯林保障</span>
+                <span class="id">Mengapa Memilih Kami</span>
+            </h2>
+            <p>
+                <span class="en">Thoughtfully paced for families, couples, and Muslim travelers.</span>
+                <span class="zh">專為穆斯林旅客、家庭與小團量身打造的舒適節奏。</span>
+                <span class="id">Dirancang dengan ritme nyaman untuk keluarga, pasangan, dan wisatawan Muslim.</span>
+            </p>
+        </div>
+
+        <div class="grid-3">
+            <div class="card">
+                <i class="fa-solid fa-utensils"></i>
+                <h3>
+                    <span class="en">Halal & Seafood Dining</span>
+                    <span class="zh">清真認證與友善餐飲</span>
+                    <span class="id">Kuliner Halal & Seafood</span>
+                </h3>
+                <p>
+                    <span class="en">Verified Muslim-friendly restaurants and lakefront eateries — zero pork, zero lard, and zero alcohol in every curated stop.</span>
+                    <span class="zh">嚴選日月潭周邊清真友善餐廳與在地風味料理，全程無豬肉、無豬油、無酒精，用餐安心無負擔。</span>
+                    <span class="id">Restoran ramah Muslim dan tempat makan tepi danau terverifikasi — bebas daging babi, bebas minyak babi, dan bebas alkohol di setiap perhentian pilihan.</span>
+                </p>
+            </div>
+            <div class="card">
+                <i class="fa-solid fa-person-praying"></i>
+                <h3>
+                    <span class="en">Prayer Rooms & Wudu</span>
+                    <span class="zh">祈禱室與淨下設施</span>
+                    <span class="id">Ruang Salat & Wudu</span>
+                </h3>
+                <p>
+                    <span class="en">Scheduled breaks near Xiangshan Visitor Center and Ita Thao Visitor Center, both equipped with Muslim prayer rooms and washing facilities.</span>
+                    <span class="zh">行程貼心安排於向山遊客中心與伊達邵遊客中心休憩，兩處皆設有乾淨的穆斯林祈禱室與淨下（Wudu）空間。</span>
+                    <span class="id">Waktu istirahat terjadwal di dekat Pusat Pengunjung Xiangshan dan Pusat Pengunjung Ita Thao, keduanya dilengkapi ruang salat Muslim dan fasilitas wudu.</span>
+                </p>
+            </div>
+            <div class="card">
+                <i class="fa-solid fa-van-shuttle"></i>
+                <h3>
+                    <span class="en">Private Vehicle & Guide</span>
+                    <span class="zh">專車接送與專業導覽</span>
+                    <span class="id">Kendaraan Pribadi & Pemandu</span>
+                </h3>
+                <p>
+                    <span class="en">Flexible departure from Taichung or Taipei in a clean private vehicle with a licensed English / Indonesian-speaking tour guide.</span>
+                    <span class="zh">可從台中高鐵站或台北出發，全程舒適專車接送，並搭配具備豐富經驗的執業外語導遊隨行解說。</span>
+                    <span class="id">Keberangkatan fleksibel dari Taichung atau Taipei dengan kendaraan pribadi yang bersih serta pemandu wisata berlisensi berbahasa Inggris / Indonesia.</span>
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Suggested 1-Day Itinerary -->
+    <section class="container" style="padding-top: 0;">
+        <div class="section-title">
+            <h2>
+                <span class="en">Sample 1-Day Itinerary</span>
+                <span class="zh">經典一日遊行程範例</span>
+                <span class="id">Contoh Itinerary 1 Hari</span>
+            </h2>
+            <p>
+                <span class="en">Can easily be extended to a relaxing 2-day / 1-night lakefront stay.</span>
+                <span class="zh">亦可輕鬆延伸為「兩天一夜」湖畔慢旅，搭配穆斯林友善住宿。</span>
+                <span class="id">Dapat dengan mudah diperpanjang menjadi paket menginap santai 2 hari / 1 malam di tepi danau.</span>
+            </p>
+        </div>
+
+        <div class="itinerary-box">
+            <div class="timeline-item">
+                <div class="time">08:30</div>
+                <div class="content">
+                    <h4>
+                        <span class="en">Pickup from Taichung HSR or Hotel</span>
+                        <span class="zh">台中高鐵站或市區飯店出發</span>
+                        <span class="id">Penjemputan di Stasiun HSR Taichung atau Hotel</span>
+                    </h4>
+                    <p>
+                        <span class="en">Meet your private driver-guide and enjoy a scenic 1-hour drive into the mountains of Nantou.</span>
+                        <span class="zh">專車迎接出發，沿途欣賞南投山景，約 1 小時車程抵達日月潭。</span>
+                        <span class="id">Bertemu dengan sopir-pemandu pribadi Anda dan nikmati perjalanan indah selama 1 jam menuju pegunungan Nantou.</span>
+                    </p>
+                </div>
+            </div>
+
+            <div class="timeline-item">
+                <div class="time">09:45</div>
+                <div class="content">
+                    <h4>
+                        <span class="en">Xiangshan Visitor Center & Lakeside Cycling</span>
+                        <span class="zh">向山遊客中心 ＆ 全球最美水上自行車道</span>
+                        <span class="id">Pusat Pengunjung Xiangshan & Bersepeda Tepi Danau</span>
+                    </h4>
+                    <p>
+                        <span class="en">Admire the minimalist architecture overlooking the water. Enjoy a gentle lakeside bike ride (e-bikes available) or a relaxing photo walk.</span>
+                        <span class="zh">欣賞清水模建築與湖景交織的美景，體驗平緩好騎的水上自行車道（可選電動輔助車）或悠閒散步拍照。</span>
+                        <span class="id">Kagumi arsitektur minimalis menghadap danau. Nikmati bersepeda santai di tepi danau (tersedia sepeda listrik) atau jalan-jalan berfoto.</span>
+                    </p>
+                    <span class="tag-halal">
+                        <span class="en"><i class="fa-solid fa-mosque"></i> Prayer Room & Wudu Available</span>
+                        <span class="zh"><i class="fa-solid fa-mosque"></i> 設有穆斯林祈禱室與淨下設施</span>
+                        <span class="id"><i class="fa-solid fa-mosque"></i> Tersedia Ruang Salat & Wudu</span>
+                    </span>
+                </div>
+            </div>
+
+            <div class="timeline-item">
+                <div class="time">11:30</div>
+                <div class="content">
+                    <h4>
+                        <span class="en">Scenic Lake Cruise to Ita Thao Pier</span>
+                        <span class="zh">搭乘日月潭遊湖船前往伊達邵碼頭</span>
+                        <span class="id">Pelayaran Danau menuju Dermaga Ita Thao</span>
+                    </h4>
+                    <p>
+                        <span class="en">Board a boat at Shuishe Pier and glide across the emerald waters to Ita Thao, home to the indigenous Thao community.</span>
+                        <span class="zh">從水社碼頭搭船，在翡翠色湖面上飽覽山水風光，抵達充滿邵族文化的伊達邵碼頭。</span>
+                        <span class="id">Naik perahu di Dermaga Shuishe dan melintasi air zamrud menuju Ita Thao, pusat budaya suku asli Thao.</span>
+                    </p>
+                </div>
+            </div>
+
+            <div class="timeline-item">
+                <div class="time">12:15</div>
+                <div class="content">
+                    <h4>
+                        <span class="en">Halal-Friendly Lunch & Dhuhr Prayer</span>
+                        <span class="zh">清真友善午餐 ＆ 晌禮（Dhuhr）休憩</span>
+                        <span class="id">Makan Siang Ramah Halal & Salat Zuhur</span>
+                    </h4>
+                    <p>
+                        <span class="en">Savor fresh local dishes (Halal-certified set menu or Muslim-friendly vegetarian/seafood options). Prayer break at Ita Thao Visitor Center.</span>
+                        <span class="zh">享用當地特色料理（清真友善風味餐／海鮮或蔬食料理），並於伊達邵遊客中心進行祈禱休憩。</span>
+                        <span class="id">Nikmati hidangan lokal segar (set menu bersertifikat Halal atau pilihan seafood/vegetarian ramah Muslim). Istirahat salat di Pusat Pengunjung Ita Thao.</span>
+                    </p>
+                    <span class="tag-halal">
+                        <span class="en"><i class="fa-solid fa-utensils"></i> Muslim-Friendly Lunch</span>
+                        <span class="zh"><i class="fa-solid fa-utensils"></i> 清真友善餐點安排</span>
+                        <span class="id"><i class="fa-solid fa-utensils"></i> Makan Siang Ramah Muslim</span>
+                    </span>
+                </div>
+            </div>
+
+            <div class="timeline-item">
+                <div class="time">14:00</div>
+                <div class="content">
+                    <h4>
+                        <span class="en">Sun Moon Lake Ropeway & Panoramic Views</span>
+                        <span class="zh">日月潭纜車高空鳥瞰湖景</span>
+                        <span class="id">Kereta Gantung Danau Sun Moon & Panorama Indah</span>
+                    </h4>
+                    <p>
+                        <span class="en">Soar above the lush mountain ridges on the gondola for breathtaking bird's-eye views of the lake (crystal cabins optional).</span>
+                        <span class="zh">搭乘高空纜車俯瞰日月潭全景與翠綠山巒，天氣好時可選乘透明底部水晶車廂。</span>
+                        <span class="id">Melayang di atas punggung bukit hijau dengan gondola untuk menikmati pemandangan danau dari ketinggian (tersedia opsi kabin kristal).</span>
+                    </p>
+                </div>
+            </div>
+
+            <div class="timeline-item">
+                <div class="time">15:30</div>
+                <div class="content">
+                    <h4>
+                        <span class="en">Assam Black Tea Farm Tasting (Optional)</span>
+                        <span class="zh">日月潭紅茶文化體驗與品茗（可選）</span>
+                        <span class="id">Cicip Teh Hitam Assam di Kebun Teh (Opsional)</span>
+                    </h4>
+                    <p>
+                        <span class="en">Learn how Taiwan’s famous Ruby 18 (Hong Yu) black tea is crafted and enjoy a relaxing cup overlooking the tea gardens.</span>
+                        <span class="zh">走訪在地茶廠或老茶園，認識著名的台茶18號（紅玉）紅茶製程，在茶香中悠閒品茗。</span>
+                        <span class="id">Pelajari proses pembuatan teh hitam Ruby 18 (Hong Yu) yang terkenal di Taiwan sambil menikmati secangkir teh hangat dengan pemandangan kebun teh.</span>
+                    </p>
+                </div>
+            </div>
+
+            <div class="timeline-item">
+                <div class="time">17:30</div>
+                <div class="content">
+                    <h4>
+                        <span class="en">Return Transfer to Taichung or Taipei</span>
+                        <span class="zh">專車返回台中或台北</span>
+                        <span class="id">Perjalanan Kembali ke Taichung atau Taipei</span>
+                    </h4>
+                    <p>
+                        <span class="en">Drop-off at your hotel or HSR station. Optional evening stop at a night market with Muslim-friendly snacks.</span>
+                        <span class="zh">舒適專車送您返回飯店或高鐵站，亦可依需求順遊台中夜市品嚐友善小吃。</span>
+                        <span class="id">Pengantaran kembali ke hotel atau stasiun HSR Anda. Tersedia opsi singgah sore di pasar malam dengan jajanan ramah Muslim.</span>
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Muslim-Friendly Dining -->
+    <section class="container" style="padding-top: 0;">
+        <div class="section-title">
+            <h2>
+                <span class="en">Nearby Muslim-Friendly Restaurants</span>
+                <span class="zh">周邊穆斯林友善餐廳推薦</span>
+                <span class="id">Rekomendasi Restoran Ramah Muslim Terdekat</span>
+            </h2>
+            <p>
+                <span class="en">Curated Halal-friendly dining spots around Sun Moon Lake & Yuchi Township.</span>
+                <span class="zh">精選日月潭與魚池鄉周邊適合穆斯林旅客的餐飲選擇。</span>
+                <span class="id">Pilihan tempat makan ramah Halal terbaik di sekitar Danau Sun Moon & Distrik Yuchi.</span>
+            </p>
+        </div>
+
+        <div class="grid-3">
+            <div class="place-card">
+                <div>
+                    <div class="place-header">
+                        <span class="place-type">
+                            <span class="en">Hotel Dining · Advance Booking</span>
+                            <span class="zh">飯店餐飲 · 建議預約</span>
+                            <span class="id">Restoran Hotel · Perlu Reservasi</span>
+                        </span>
+                        <h3>
+                            <span class="en">Fleur de Chine Hotel (Muslim-Friendly Dining)</span>
+                            <span class="zh">雲品溫泉酒店（穆斯林友善餐飲）</span>
+                            <span class="id">Fleur de Chine Hotel (Kuliner Ramah Muslim)</span>
+                        </h3>
+                    </div>
+                    <p>
+                        <span class="en">Offers dedicated Muslim-friendly menu options and buffet selections upon prior reservation, overlooking the lake.</span>
+                        <span class="zh">座落於日月潭北岸，提前預約即可提供無豬肉、無酒精的穆斯林友善套餐與餐點服務。</span>
+                        <span class="id">Menyediakan pilihan menu khusus ramah Muslim dan prasmanan dengan reservasi sebelumnya, lengkap dengan pemandangan danau.</span>
+                    </p>
+                </div>
+                <div class="place-meta">
+                    <div><i class="fa-solid fa-location-dot"></i>
+                        <span class="en">No. 23, Zhongzheng Rd., Yuchi Township</span>
+                        <span class="zh">南投縣魚池鄉中正路23號</span>
+                        <span class="id">No. 23, Jl. Zhongzheng, Distrik Yuchi</span>
+                    </div>
+                    <div><i class="fa-solid fa-utensils"></i>
+                        <span class="en">Set Menu / Seafood / Vegetarian</span>
+                        <span class="zh">友善套餐 / 海鮮 / 蔬食</span>
+                        <span class="id">Set Menu / Seafood / Vegetarian</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="place-card">
+                <div>
+                    <div class="place-header">
+                        <span class="place-type">
+                            <span class="en">Local Specialty · Tea & Cuisine</span>
+                            <span class="zh">在地風味 · 茶香料理</span>
+                            <span class="id">Kuliner Lokal · Teh & Hidangan Khas</span>
+                        </span>
+                        <h3>
+                            <span class="en">Ita Thao Local Seafood & Vegetarian Eateries</span>
+                            <span class="zh">伊達邵商圈友善海鮮／蔬食餐廳</span>
+                            <span class="id">Restoran Seafood & Vegetarian Lokal Ita Thao</span>
+                        </h3>
+                    </div>
+                    <p>
+                        <span class="en">Selected local restaurants near Ita Thao Pier offering freshly cooked lake fish, mountain vegetables, and Assam black tea dishes (no pork/lard/alcohol).</span>
+                        <span class="zh">精選伊達邵碼頭周邊配合度高的在地餐廳，可客製無豬肉、無豬油、無酒精的潭魚、山產與紅茶風味餐。</span>
+                        <span class="id">Restoran lokal pilihan dekat Dermaga Ita Thao yang menyajikan ikan danau segar, sayuran pegunungan, serta hidangan teh hitam Assam (bebas babi/minyak babi/alkohol).</span>
+                    </p>
+                </div>
+                <div class="place-meta">
+                    <div><i class="fa-solid fa-location-dot"></i>
+                        <span class="en">Ita Thao Shopping Street, Sun Moon Lake</span>
+                        <span class="zh">日月潭伊達邵商圈</span>
+                        <span class="id">Kawasan Perbelanjaan Ita Thao, Danau Sun Moon</span>
+                    </div>
+                    <div><i class="fa-solid fa-mosque"></i>
+                        <span class="en">Near Ita Thao Visitor Center Prayer Room</span>
+                        <span class="zh">鄰近伊達邵遊客中心祈禱室</span>
+                        <span class="id">Dekat Ruang Salat Pusat Pengunjung Ita Thao</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="place-card">
+                <div>
+                    <div class="place-header">
+                        <span class="place-type">
+                            <span class="en">Lakefront Café & Light Bites</span>
+                            <span class="zh">湖畔輕食 · 茶點休憩</span>
+                            <span class="id">Kafe Tepi Danau & Camilan Ringan</span>
+                        </span>
+                        <h3>
+                            <span class="en">Xiangshan / Shuishe Vegetarian & Tea Cafés</span>
+                            <span class="zh">向山／水社周邊蔬食與紅茶茶屋</span>
+                            <span class="id">Kafe Teh & Vegetarian Xiangshan / Shuishe</span>
+                        </h3>
+                    </div>
+                    <p>
+                        <span class="en">Relaxing stops serving pure Taiwan Ruby 18 (Assam) black tea, pastries without lard or gelatin, and light vegetarian meals.</span>
+                        <span class="zh">適合午後休憩，提供道地日月潭紅玉紅茶、無動物性油脂輕食與蔬食餐點。</span>
+                        <span class="id">Tempat istirahat santai yang menyajikan teh hitam murni Taiwan Ruby 18 (Assam), kue kering tanpa lemak babi atau gelatin, dan makanan ringan vegetarian.</span>
+                    </p>
+                </div>
+                <div class="place-meta">
+                    <div><i class="fa-solid fa-location-dot"></i>
+                        <span class="en">Shuishe Pier / Xiangshan Area</span>
+                        <span class="zh">水社碼頭 / 向山遊客中心周邊</span>
+                        <span class="id">Dermaga Shuishe / Area Xiangshan</span>
+                    </div>
+                    <div><i class="fa-solid fa-mug-hot"></i>
+                        <span class="en">Black Tea Tasting & Light Meals</span>
+                        <span class="zh">紅茶品茗與輕食</span>
+                        <span class="id">Cicip Teh Hitam & Makanan Ringan</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="note-box">
+            <span class="en"><i class="fa-solid fa-circle-info"></i> <strong>Dining Note:</strong> Because Halal certification statuses in Taiwan are renewed annually, our tour team confirms each restaurant's latest preparation standards (separate cookware, zero pork/alcohol) prior to your arrival.</span>
+            <span class="zh"><i class="fa-solid fa-circle-info"></i> <strong>用餐提醒：</strong>台灣各餐廳之清真友善認證需每年續審，我們於行程出發前皆會再次與餐廳確認最新供餐標準（無豬肉、無酒精與廚具分開等細節）。</span>
+            <span class="id"><i class="fa-solid fa-circle-info"></i> <strong>Catatan Kuliner:</strong> Karena status sertifikasi Halal di Taiwan diperbarui setiap tahun, tim tur kami selalu mengonfirmasi ulang standar persiapan terbaru setiap restoran (alat masak terpisah, bebas babi/alkohol) sebelum kedatangan Anda.</span>
+        </div>
+    </section>
+
+    <!-- Muslim-Friendly Accommodation -->
+    <section class="container" style="padding-top: 0;">
+        <div class="section-title">
+            <h2>
+                <span class="en">Muslim-Friendly Accommodation</span>
+                <span class="zh">周邊穆斯林友善旅館推薦</span>
+                <span class="id">Akomodasi Ramah Muslim</span>
+            </h2>
+            <p>
+                <span class="en">Comfortable stays offering Qibla directions, prayer mats, and friendly dining options.</span>
+                <span class="zh">嚴選備有禮拜朝向指標、禮拜毯及友善餐飲服務的優質湖畔住宿。</span>
+                <span class="id">Penginapan nyaman yang menyediakan penunjuk arah kiblat, sajadah, dan pilihan kuliner ramah Muslim.</span>
+            </p>
+        </div>
+
+        <div class="grid-3">
+            <div class="place-card">
+                <div>
+                    <div class="place-header">
+                        <span class="place-type">
+                            <span class="en">5-Star Luxury Hot Spring Resort</span>
+                            <span class="zh">五星級溫泉度假酒店</span>
+                            <span class="id">Resor Pemandian Air Panas Bintang 5</span>
+                        </span>
+                        <h3>
+                            <span class="en">Fleur de Chine Hotel Sun Moon Lake</span>
+                            <span class="zh">雲品溫泉酒店 日月潭</span>
+                            <span class="id">Fleur de Chine Hotel Sun Moon Lake</span>
+                        </h3>
+                    </div>
+                    <p>
+                        <span class="en">Premier lakefront hot spring resort known for warm hospitality, scenic balcony rooms, and dedicated Muslim-friendly services upon request.</span>
+                        <span class="zh">日月潭指標性五星級溫泉酒店，擁有絕美湖景陽台，並可依旅客需求提供穆斯林友善住宿與餐飲安排。</span>
+                        <span class="id">Resor air panas mewah di tepi danau yang terkenal dengan keramahan, kamar dengan balkon indah, serta layanan ramah Muslim sesuai permintaan.</span>
+                    </p>
+                </div>
+                <div class="place-meta">
+                    <div><i class="fa-solid fa-star"></i>
+                        <span class="en">Luxury · Family-Friendly</span>
+                        <span class="zh">奢華度假 · 親子友善</span>
+                        <span class="id">Mewah · Ramah Keluarga</span>
+                    </div>
+                    <div><i class="fa-solid fa-compass"></i>
+                        <span class="en">Qibla & Prayer Mat on Request</span>
+                        <span class="zh">可預約提供禮拜朝向與禮拜毯</span>
+                        <span class="id">Arah Kiblat & Sajadah Sesuai Permintaan</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="place-card">
+                <div>
+                    <div class="place-header">
+                        <span class="place-type">
+                            <span class="en">Upscale Lakeside Hotel</span>
+                            <span class="zh">湖畔景觀飯店</span>
+                            <span class="id">Hotel Tepi Danau Kelas Atas</span>
+                        </span>
+                        <h3>
+                            <span class="en">The Richforest Hotel – Sun Moon Lake</span>
+                            <span class="zh">力麗哲園飯店（日潭館／月潭館）</span>
+                            <span class="id">The Richforest Hotel – Sun Moon Lake</span>
+                        </h3>
+                    </div>
+                    <p>
+                        <span class="en">Well-located in the Ita Thao area, close to the pier, ropeway, and Ita Thao Visitor Center prayer room. Great value for families and groups.</span>
+                        <span class="zh">位於伊達邵碼頭旁，步行即可抵達纜車站與伊達邵遊客中心祈禱室，交通便利，深受家庭與小團喜愛。</span>
+                        <span class="id">Berlokasi strategis di area Ita Thao, dekat dermaga, kereta gantung, dan ruang salat Pusat Pengunjung Ita Thao. Sangat ideal untuk keluarga dan rombongan.</span>
+                    </p>
+                </div>
+                <div class="place-meta">
+                    <div><i class="fa-solid fa-location-dot"></i>
+                        <span class="en">Ita Thao Pier Area</span>
+                        <span class="zh">伊達邵碼頭生活圈</span>
+                        <span class="id">Area Dermaga Ita Thao</span>
+                    </div>
+                    <div><i class="fa-solid fa-bed"></i>
+                        <span class="en">Comfortable · Great Location</span>
+                        <span class="zh">舒適湖景 · 機能極佳</span>
+                        <span class="id">Nyaman · Lokasi Strategis</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="place-card">
+                <div>
+                    <div class="place-header">
+                        <span class="place-type">
+                            <span class="en">Boutique Hotel · Shuishe</span>
+                            <span class="zh">精品湖景旅館 · 水社</span>
+                            <span class="id">Hotel Butik · Shuishe</span>
+                        </span>
+                        <h3>
+                            <span class="en">Lealea Garden Hotels / Sun Moon Lake Hotel</span>
+                            <span class="zh">日月潭大飯店</span>
+                            <span class="id">Lealea Garden Hotels / Sun Moon Lake Hotel</span>
+                        </h3>
+                    </div>
+                    <p>
+                        <span class="en">Quiet lakefront retreat right along the cycling path, offering spacious rooms and easy access to Xiangshan Visitor Center's Muslim prayer room.</span>
+                        <span class="zh">緊鄰全球最美水上自行車道，環境清幽，前往向山遊客中心祈禱室與水社碼頭皆相當便利。</span>
+                        <span class="id">Penginapan tepi danau yang tenang tepat di sepanjang jalur sepeda, dengan kamar luas dan akses mudah ke ruang salat Muslim di Pusat Pengunjung Xiangshan.</span>
+                    </p>
+                </div>
+                <div class="place-meta">
+                    <div><i class="fa-solid fa-location-dot"></i>
+                        <span class="en">South Bank / Near Bike Path</span>
+                        <span class="zh">南岸 / 緊鄰水上自行車道</span>
+                        <span class="id">Tepi Selatan / Dekat Jalur Sepeda</span>
+                    </div>
+                    <div><i class="fa-solid fa-bicycle"></i>
+                        <span class="en">Free Bike Rental & Lake Views</span>
+                        <span class="zh">湖景房型與自行車租借</span>
+                        <span class="id">Sewa Sepeda Gratis & Pemandangan Danau</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Prayer & Dining Reference -->
+    <section class="container" style="padding-top: 0;">
+        <div class="info-grid">
+            <div class="card">
+                <h3>
+                    <i class="fa-solid fa-mosque" style="font-size:1.3rem; margin-right:6px;"></i>
+                    <span class="en">Prayer Facilities at Sun Moon Lake</span>
+                    <span class="zh">日月潭周邊祈禱室資訊</span>
+                    <span class="id">Fasilitas Salat di Danau Sun Moon</span>
+                </h3>
+                <ul class="info-list">
+                    <li>
+                        <strong class="en">Xiangshan Visitor Center</strong>
+                        <strong class="zh">向山遊客中心</strong>
+                        <strong class="id">Pusat Pengunjung Xiangshan</strong><br>
+                        <span class="en">Dedicated Muslim prayer room with Wudu area, Qibla direction, and prayer mats.</span>
+                        <span class="zh">設有獨立穆斯林祈禱室、淨下設施、禮拜朝向指標與禮拜毯。</span>
+                        <span class="id">Ruang salat Muslim khusus dengan area wudu, penunjuk arah kiblat, dan sajadah.</span>
+                    </li>
+                    <li>
+                        <strong class="en">Ita Thao Visitor Center</strong>
+                        <strong class="zh">伊達邵遊客中心</strong>
+                        <strong class="id">Pusat Pengunjung Ita Thao</strong><br>
+                        <span class="en">Conveniently located by the pier with prayer room and washing facilities.</span>
+                        <span class="zh">鄰近伊達邵碼頭與老街，備有祈禱室與潔淨設施。</span>
+                        <span class="id">Berlokasi strategis di dekat dermaga, dilengkapi ruang salat dan fasilitas bersuci.</span>
+                    </li>
+                    <li>
+                        <strong class="en">Sun Moon Lake Ropeway Station</strong>
+                        <strong class="zh">日月潭纜車站</strong>
+                        <strong class="id">Stasiun Kereta Gantung Danau Sun Moon</strong><br>
+                        <span class="en">Friendly staff can guide guests to quiet prayer spaces upon request.</span>
+                        <span class="zh">可洽詢現場服務人員指引安靜的祈禱與休憩空間。</span>
+                        <span class="id">Staf yang ramah dapat mengarahkan tamu ke ruang salat yang tenang sesuai permintaan.</span>
+                    </li>
+                </ul>
+            </div>
+
+            <div class="card">
+                <h3>
+                    <i class="fa-solid fa-shield-heart" style="font-size:1.3rem; margin-right:6px;"></i>
+                    <span class="en">What’s Included / Customizable</span>
+                    <span class="zh">行程包含與可客製項目</span>
+                    <span class="id">Termasuk dalam Paket / Dapat Disesuaikan</span>
+                </h3>
+                <ul class="info-list">
+                    <li>
+                        <span class="en"><i class="fa-solid fa-check" style="color:var(--primary);"></i> Private air-conditioned vehicle & fuel/tolls</span>
+                        <span class="zh"><i class="fa-solid fa-check" style="color:var(--primary);"></i> 專屬空調旅遊車（含油資、過路費與停車費）</span>
+                        <span class="id"><i class="fa-solid fa-check" style="color:var(--primary);"></i> Kendaraan pribadi ber-AC termasuk bahan bakar & tol</span>
+                    </li>
+                    <li>
+                        <span class="en"><i class="fa-solid fa-check" style="color:var(--primary);"></i> Licensed English / Indonesian-speaking guide</span>
+                        <span class="zh"><i class="fa-solid fa-check" style="color:var(--primary);"></i> 執業英語／印尼語導遊隨行解說</span>
+                        <span class="id"><i class="fa-solid fa-check" style="color:var(--primary);"></i> Pemandu berlisensi berbahasa Inggris / Indonesia</span>
+                    </li>
+                    <li>
+                        <span class="en"><i class="fa-solid fa-check" style="color:var(--primary);"></i> Boat cruise & ropeway tickets (customizable)</span>
+                        <span class="zh"><i class="fa-solid fa-check" style="color:var(--primary);"></i> 遊湖船票、纜車票（可依需求選配）</span>
+                        <span class="id"><i class="fa-solid fa-check" style="color:var(--primary);"></i> Tiket kapal danau & kereta gantung (dapat disesuaikan)</span>
+                    </li>
+                    <li>
+                        <span class="en"><i class="fa-solid fa-check" style="color:var(--primary);"></i> Optional 2-Day extension with Cingjing Farm</span>
+                        <span class="zh"><i class="fa-solid fa-check" style="color:var(--primary);"></i> 可升級兩日遊，順遊清境農場與合歡山</span>
+                        <span class="id"><i class="fa-solid fa-check" style="color:var(--primary);"></i> Opsi perpanjangan 2 hari ke Peternakan Cingjing</span>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <!-- Call to Action -->
+    <section class="cta-section" id="inquiry">
+        <h2>
+            <span class="en">Plan Your Sun Moon Lake Halal Trip Today</span>
+            <span class="zh">立即規劃您的日月潭穆斯林友善旅程</span>
+            <span class="id">Rencanakan Perjalanan Halal Danau Sun Moon Anda Hari Ini</span>
+        </h2>
+        <p>
+            <span class="en">Tell us your travel dates, group size, and pickup city. We will reply with a tailored itinerary and transparent quote.</span>
+            <span class="zh">告訴我們您的出發日期、人數與出發城市，我們將為您提供專屬行程規劃與透明報價。</span>
+            <span class="id">Beri tahu kami tanggal perjalanan, jumlah peserta, dan kota penjemputan Anda. Kami akan membalas dengan itinerary khusus dan penawaran harga transparan.</span>
+        </p>
+        <a href="mailto:info@taiwanhalaltrip.com?subject=Sun%20Moon%20Lake%20Muslim-Friendly%20Tour%20Inquiry" class="btn-cta">
+            <i class="fa-solid fa-envelope"></i>
+            <span class="en"> Send Inquiry</span>
+            <span class="zh"> 寄信預約洽詢</span>
+            <span class="id"> Kirim Pertanyaan</span>
+        </a>
+    </section>
+
+    <footer>
+        <p>© 2026 <a href="https://taiwanhalaltrip.com">Taiwan Halal Trip (taiwanhalaltrip.com)</a>.
+            <span class="en">All Rights Reserved.</span>
+            <span class="zh">版權所有。</span>
+            <span class="id">Hak Cipta Dilindungi.</span>
+        </p>
+    </footer>
+
+    <script>
+        function setLanguage(lang) {
+            const body = document.body;
+            body.classList.remove('lang-en', 'lang-zh', 'lang-id');
+            body.classList.add('lang-' + lang);
+
+            if (lang === 'zh') {
+                document.documentElement.lang = 'zh-Hant';
+            } else if (lang === 'id') {
+                document.documentElement.lang = 'id';
+            } else {
+                document.documentElement.lang = 'en';
+            }
+
+            document.querySelectorAll('.lang-btn').forEach(btn => {
+                btn.classList.remove('active');
+            });
+            const activeBtn = document.getElementById('btn-' + lang);
+            if (activeBtn) activeBtn.classList.add('active');
+        }
+    </script>
+</body>
+</html>
