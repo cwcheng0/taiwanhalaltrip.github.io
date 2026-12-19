@@ -1,1929 +1,1021 @@
 <!DOCTYPE html>
-<html lang="en" class="scroll-smooth">
+<html lang="zh-Hant">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Taiwan Halal Trip | Discover Taiwan with Peace of Mind (GMTI Ranked #2)</title>
-  <meta name="description" content="Official Muslim-friendly travel agency for Taiwan. Certified Halal dining, verified hotels with Qibla and bidet washlets, prayer-friendly itineraries, and private Muslim tours.">
-  
-  <!-- Tailwind CSS -->
-  <script src="https://www.gstatic.com/antigravity/web/dev/tailwindcss.min.js"></script>
-  
-  <style>
-    :root {
-      --primary: #0284C7;        /* Sky 600 */
-      --primary-dark: #0369A1;   /* Sky 700 */
-      --primary-light: #38BDF8;  /* Sky 400 */
-      --accent: #F59E0B;         /* Warm Gold / Amber */
-      --accent-light: #FDE047;
-      --sand: #F0F9FF;           /* Very light sky tint */
-      --slate-text: #1E293B;
-    }
-    .bg-islamic-pattern {
-      background-color: #0369A1;
-      background-image: radial-gradient(rgba(245, 158, 11, 0.18) 1px, transparent 0);
-      background-size: 24px 24px;
-    }
-    .badge-halal {
-      background: linear-gradient(135deg, #0284C7 0%, #0369A1 100%);
-    }
-    .badge-gold {
-      background: linear-gradient(135deg, #F59E0B 0%, #D97706 100%);
-    }
-    /* Hide scrollbar for tabs */
-    .no-scrollbar::-webkit-scrollbar {
-      display: none;
-    }
-    .no-scrollbar {
-      -ms-overflow-style: none;
-      scrollbar-width: none;
-    }
-  </style>
+  <title>Taiwan Halal Trip 台灣清真旅遊 | 安心暢遊台灣（GMTI 全球第 2 名）</title>
+  <meta name="description" content="台灣專業穆斯林友善旅遊服務。CMA 與 THIDA 認證清真餐飲、具備朝拜方向與免治馬桶飯店、清真寺禮拜行程規劃、私人包車導覽。">
+  <link rel="icon" type="image/png" href="images/favicon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700;800&family=Playfair+Display:wght@700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
 </head>
-<body class="bg-[#F8FAFC] text-slate-800 font-sans antialiased selection:bg-sky-500 selection:text-white">
+<body>
 
-  <!-- TOP ANNOUNCEMENT BAR (Deep Marine Navy with Soft Sky Blue Text) -->
-  <div class="bg-[#082F49] text-sky-100 text-xs py-2 px-4 border-b border-sky-800">
-    <div class="max-w-7xl mx-auto flex flex-col sm:flex-row items-center justify-between gap-2 text-center sm:text-left">
-      <div class="flex items-center gap-2">
-        <span class="inline-flex items-center justify-center bg-amber-400 text-slate-900 font-bold px-2 py-0.5 rounded text-[11px] tracking-wide uppercase">
-          ★ GMTI #2 Destination
-        </span>
-        <span class="text-sky-200">
-          Ranked World's #2 Muslim-Friendly Non-OIC Travel Destination by Mastercard-CrescentRating
-        </span>
+  <!-- TOP ANNOUNCEMENT BAR -->
+  <div class="topbar">
+    <div class="container topbar-inner">
+      <div class="topbar-badge-wrap">
+        <span class="topbar-badge" data-i18n="topbarBadge">★ GMTI 全球第 2</span>
+        <span class="topbar-text" data-i18n="topbarText">榮獲 Mastercard-CrescentRating 評選全球非伊斯蘭合作組織國家第 2 名穆斯林友善旅遊目的地</span>
       </div>
-      <div class="flex items-center gap-4 text-xs font-medium">
-        <!-- Currency Selector -->
-        <div class="flex items-center gap-1">
-          <span class="text-sky-300">Currency:</span>
-          <select id="currency-select" class="bg-sky-950 text-white rounded px-2 py-0.5 border border-sky-700 text-xs focus:outline-none focus:border-sky-400" onchange="updateCurrency(this.value)">
+      <div class="topbar-controls">
+        <label class="currency-wrap" for="currency-select">
+          <span data-i18n="currencyLabel">幣別：</span>
+          <select id="currency-select" class="currency-select" aria-label="Currency">
             <option value="USD" selected>USD ($)</option>
             <option value="TWD">TWD (NT$)</option>
             <option value="MYR">MYR (RM)</option>
             <option value="SGD">SGD (S$)</option>
             <option value="IDR">IDR (Rp)</option>
           </select>
-        </div>
-        <!-- WhatsApp Quick Connect -->
-        <a href="https://wa.me/886912345678?text=Hello%20Taiwan%20Halal%20Trip!%20I%20would%20like%20to%20plan%20a%20Muslim-friendly%20trip%20to%20Taiwan." target="_blank" class="inline-flex items-center gap-1.5 text-amber-300 hover:text-white transition">
-          <svg class="w-3.5 h-3.5 fill-current text-green-400" viewBox="0 0 24 24">
-            <path d="M.057 24l1.687-6.163c-1.041-1.804-1.588-3.849-1.587-5.946.003-6.556 5.338-11.891 11.893-11.891 3.181.001 6.167 1.24 8.413 3.488 2.245 2.248 3.481 5.236 3.48 8.414-.003 6.557-5.338 11.892-11.893 11.892-1.99-.001-3.951-.5-5.688-1.448l-6.305 1.654zm6.597-3.807c1.676.995 3.276 1.591 5.392 1.592 5.448 0 9.886-4.434 9.889-9.885.002-5.462-4.415-9.89-9.881-9.892-5.452 0-9.887 4.434-9.889 9.884-.001 2.225.651 3.891 1.746 5.634l-.999 3.648 3.742-.981z"/>
-          </svg>
-          <span>WhatsApp Us</span>
+        </label>
+        <a class="topbar-wa" href="https://wa.me/886926466715?text=Hello%20Taiwan%20Halal%20Trip!%20I%20would%20like%20to%20plan%20a%20Muslim-friendly%20trip%20to%20Taiwan." target="_blank" rel="noopener noreferrer">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M.057 24l1.687-6.163c-1.041-1.804-1.588-3.849-1.587-5.946.003-6.556 5.338-11.891 11.893-11.891 3.181.001 6.167 1.24 8.413 3.488 2.245 2.248 3.481 5.236 3.48 8.414-.003 6.557-5.338 11.892-11.893 11.892-1.99-.001-3.951-.5-5.688-1.448l-6.305 1.654zm6.597-3.807c1.676.995 3.276 1.591 5.392 1.592 5.448 0 9.886-4.434 9.889-9.885.002-5.462-4.415-9.89-9.881-9.892-5.452 0-9.887 4.434-9.889 9.884-.001 2.225.651 3.891 1.746 5.634l-.999 3.648 3.742-.981z"/></svg>
+          <span data-i18n="waUs">WhatsApp 聯繫</span>
         </a>
       </div>
     </div>
   </div>
 
-  <!-- NAVIGATION BAR (Crisp White + Sky Accents) -->
-  <header class="sticky top-0 z-50 bg-white/95 backdrop-blur-md border-b border-sky-100 shadow-sm transition-all duration-300">
-    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-      <div class="flex items-center justify-between h-20">
-        <!-- Logo -->
-        <a href="#" class="flex items-center gap-3 group">
-          <div class="w-11 h-11 rounded-xl bg-gradient-to-tr from-sky-600 to-cyan-500 flex items-center justify-center text-white shadow-md shadow-sky-900/20 group-hover:scale-105 transition-transform">
-            <svg class="w-6 h-6 text-amber-300" viewBox="0 0 24 24" fill="currentColor">
-              <path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10c0-.85-.11-1.67-.31-2.46-.86 1.78-2.69 3.01-4.81 3.01-2.95 0-5.35-2.4-5.35-5.35 0-2.12 1.23-3.95 3.01-4.81C13.67 2.11 12.85 2 12 2z"/>
-            </svg>
-          </div>
-          <div>
-            <div class="flex items-center gap-1.5">
-              <span class="text-xl font-extrabold tracking-tight text-sky-950 font-serif">TAIWAN</span>
-              <span class="text-xl font-extrabold tracking-tight text-amber-600">HALAL TRIP</span>
-            </div>
-            <p class="text-[11px] font-semibold text-sky-600 tracking-wider uppercase">Official Muslim-Friendly Travel</p>
-          </div>
-        </a>
+  <!-- HEADER & NAVIGATION -->
+  <header class="site-header" id="site-header">
+    <div class="container header-inner">
+      <a href="#top" class="brand">
+        <span class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="currentColor">
+            <path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10c0-.85-.11-1.67-.31-2.46-.86 1.78-2.69 3.01-4.81 3.01-2.95 0-5.35-2.4-5.35-5.35 0-2.12 1.23-3.95 3.01-4.81C13.67 2.11 12.85 2 12 2z"/>
+          </svg>
+        </span>
+        <span>
+          <span class="brand-title">
+            <span class="brand-taiwan">TAIWAN</span>
+            <span class="brand-halal">HALAL TRIP</span>
+          </span>
+          <span class="brand-sub" data-i18n="brandSub">官方穆斯林友善旅遊</span>
+        </span>
+      </a>
 
-        <!-- Desktop Navigation Links -->
-        <nav class="hidden md:flex items-center gap-8 text-sm font-semibold text-slate-700">
-          <a href="#destinations" class="hover:text-sky-600 transition">Destinations</a>
-          <a href="#packages" class="hover:text-sky-600 transition">Tour Packages</a>
-          <a href="#directory" class="hover:text-sky-600 transition">Mosques & Halal Food</a>
-          <a href="#why-taiwan" class="hover:text-sky-600 transition">Why Taiwan</a>
-          <a href="#estimator" class="hover:text-sky-600 transition">Price Calculator</a>
-          <a href="#faqs" class="hover:text-sky-600 transition">FAQs</a>
-        </nav>
+      <nav class="nav-desktop" aria-label="Primary Navigation">
+        <a href="#destinations" data-i18n="navDest">精選目的地</a>
+        <a href="#packages" data-i18n="navPackages">旅遊套裝</a>
+        <a href="#directory" data-i18n="navDirectory">清真寺與美食</a>
+        <a href="#gallery" data-i18n="navGallery">實景相簿</a>
+        <a href="#estimator" data-i18n="navEstimator">費用試算</a>
+        <a href="#faqs" data-i18n="navFaqs">常見問題</a>
+      </nav>
 
-        <!-- CTA Action -->
-        <div class="hidden lg:flex items-center gap-3">
-          <button onclick="openBookingModal('General Inquiry')" class="bg-sky-600 hover:bg-sky-700 text-white font-medium text-sm px-5 py-2.5 rounded-lg shadow-sm hover:shadow transition flex items-center gap-2">
-            <span>Custom Trip Inquiry</span>
-            <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7m0 0l-7 7m7-7H3"/></svg>
-          </button>
+      <div class="header-actions">
+        <!-- 3-Language Switcher -->
+        <div class="lang-switcher" role="group" aria-label="Language switcher">
+          <button type="button" class="lang-btn active" data-lang="zh" aria-pressed="true">繁中</button>
+          <button type="button" class="lang-btn" data-lang="en" aria-pressed="false">EN</button>
+          <button type="button" class="lang-btn" data-lang="id" aria-pressed="false">ID</button>
         </div>
 
-        <!-- Mobile Menu Toggle Button -->
-        <div class="flex md:hidden">
-          <button id="mobile-menu-btn" onclick="toggleMobileMenu()" class="p-2 rounded-lg text-slate-600 hover:bg-slate-100 focus:outline-none">
-            <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16m-7 6h7"/></svg>
-          </button>
-        </div>
+        <button type="button" class="btn btn-primary btn-sm btn-header-cta" data-open-booking="">
+          <span data-i18n="headerCta">客製行程諮詢</span>
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M14 5l7 7m0 0l-7 7m7-7H3"/></svg>
+        </button>
+
+        <button type="button" class="mobile-menu-toggle" id="mobile-menu-btn" aria-label="Toggle Menu" aria-expanded="false" aria-controls="mobile-menu">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path stroke-linecap="round" d="M4 6h16M4 12h16M4 18h16"/></svg>
+        </button>
       </div>
     </div>
 
-    <!-- Mobile Dropdown Menu -->
-    <div id="mobile-menu" class="hidden md:hidden bg-white border-b border-slate-200 px-4 pt-3 pb-6 space-y-3">
-      <a href="#destinations" onclick="toggleMobileMenu()" class="block font-medium text-slate-800 hover:text-sky-600">Destinations</a>
-      <a href="#packages" onclick="toggleMobileMenu()" class="block font-medium text-slate-800 hover:text-sky-600">Tour Packages</a>
-      <a href="#directory" onclick="toggleMobileMenu()" class="block font-medium text-slate-800 hover:text-sky-600">Mosques & Halal Food</a>
-      <a href="#why-taiwan" onclick="toggleMobileMenu()" class="block font-medium text-slate-800 hover:text-sky-600">Why Taiwan</a>
-      <a href="#estimator" onclick="toggleMobileMenu()" class="block font-medium text-slate-800 hover:text-sky-600">Price Calculator</a>
-      <a href="#faqs" onclick="toggleMobileMenu()" class="block font-medium text-slate-800 hover:text-sky-600">FAQs</a>
-      <button onclick="openBookingModal('Mobile Menu Inquiry'); toggleMobileMenu();" class="w-full bg-sky-600 text-white font-semibold py-2.5 rounded-lg text-center mt-2">
-        Custom Trip Inquiry
-      </button>
+    <!-- Mobile Menu -->
+    <div class="mobile-menu" id="mobile-menu">
+      <div class="mobile-menu-links">
+        <a href="#destinations" data-i18n="navDest">精選目的地</a>
+        <a href="#packages" data-i18n="navPackages">旅遊套裝</a>
+        <a href="#directory" data-i18n="navDirectory">清真寺與美食</a>
+        <a href="#gallery" data-i18n="navGallery">實景相簿</a>
+        <a href="#estimator" data-i18n="navEstimator">費用試算</a>
+        <a href="#faqs" data-i18n="navFaqs">常見問題</a>
+        <button type="button" class="btn btn-primary" data-open-booking="">
+          <span data-i18n="headerCta">客製行程諮詢</span>
+        </button>
+      </div>
     </div>
   </header>
 
-  <!-- HERO SECTION (Oceanic Sky Blue & Deep Azure with Radiant Accents) -->
-  <section class="relative bg-sky-950 text-white overflow-hidden">
-    <!-- Background Image with Overlay -->
-    <div class="absolute inset-0 z-0">
-      <img src="https://images.unsplash.com/photo-1508247967583-7d982ea01526?auto=format&fit=crop&w=2000&q=80" alt="Taipei 101 Skyline" class="w-full h-full object-cover object-center opacity-30 mix-blend-overlay">
-      <div class="absolute inset-0 bg-gradient-to-r from-sky-950 via-sky-900/90 to-sky-950/70"></div>
-    </div>
+  <main id="top">
+    <!-- HERO SECTION -->
+    <section class="hero">
+      <div class="hero-bg">
+        <img src="images/banner1.jpg" alt="Misty Taiwan Mountains">
+        <div class="hero-overlay lattice-pattern"></div>
+      </div>
 
-    <div class="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-20 lg:py-28">
-      <div class="grid lg:grid-cols-12 gap-12 items-center">
-        <!-- Left: Value Proposition -->
-        <div class="lg:col-span-7 space-y-6">
-          <div class="inline-flex items-center gap-2 bg-sky-800/80 border border-sky-600/50 rounded-full px-4 py-1.5 backdrop-blur-sm text-xs font-semibold text-sky-200">
-            <span class="w-2 h-2 rounded-full bg-amber-400 animate-pulse"></span>
-            100% Certified Muslim-Friendly Travel in Taiwan
-          </div>
+      <div class="container hero-grid">
+        <!-- Left Content -->
+        <div>
+          <span class="hero-pill">
+            <span class="pulse-dot" aria-hidden="true"></span>
+            <span data-i18n="heroPill">台灣 100% 認證穆斯林友善旅遊</span>
+          </span>
 
-          <h1 class="text-4xl sm:text-5xl lg:text-6xl font-extrabold tracking-tight text-white leading-tight">
-            Discover Taiwan, <br>
-            <span class="text-transparent bg-clip-text bg-gradient-to-r from-amber-300 via-sky-200 to-cyan-200">
-              Wonderfully Halal.
-            </span>
+          <h1 class="hero-title">
+            <span data-i18n="heroTitle1">探索福爾摩沙，</span>
+            <span class="hero-title-accent" data-i18n="heroTitle2">自在又安心的清真之旅。</span>
           </h1>
 
-          <p class="text-base sm:text-lg text-sky-100 max-w-2xl leading-relaxed">
-            Experience Taiwan with absolute peace of mind. Indulge in certified Halal gastronomy, relax in hotels equipped with Qibla directions & bidet washlets, pray comfortably at historic mosques, and travel with dedicated private Muslim drivers.
+          <p class="hero-desc" data-i18n="heroDesc">
+            以最安心的方式體驗台灣。品嚐經認證的清真美食、入住配備朝拜方向指示與免治馬桶的友善飯店、走訪歷史清真寺，並享受專屬私人包車與友善導遊服務。
           </p>
 
-          <!-- Halal Assurance Pills -->
-          <div class="grid grid-cols-2 sm:grid-cols-3 gap-3 pt-2 text-xs font-medium">
-            <div class="flex items-center gap-2 bg-sky-900/60 border border-sky-700/50 px-3 py-2 rounded-lg">
-              <svg class="w-4 h-4 text-amber-400 shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"/></svg>
-              <span>CMA & THIDA Certified</span>
+          <div class="hero-assurances">
+            <div class="hero-assurance">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"/></svg>
+              <span data-i18n="heroAssure1">CMA / THIDA 認證</span>
             </div>
-            <div class="flex items-center gap-2 bg-sky-900/60 border border-sky-700/50 px-3 py-2 rounded-lg">
-              <svg class="w-4 h-4 text-amber-400 shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"/></svg>
-              <span>Washlet / Bidet Rooms</span>
+            <div class="hero-assurance">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"/></svg>
+              <span data-i18n="heroAssure2">免治馬桶 / 淨下設備</span>
             </div>
-            <div class="flex items-center gap-2 bg-sky-900/60 border border-sky-700/50 px-3 py-2 rounded-lg">
-              <svg class="w-4 h-4 text-amber-400 shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"/></svg>
-              <span>Daily Salah Stops</span>
+            <div class="hero-assurance">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"/></svg>
+              <span data-i18n="heroAssure3">每日禮拜行程銜接</span>
             </div>
           </div>
 
-          <!-- CTAs -->
-          <div class="flex flex-wrap gap-4 pt-4">
-            <a href="#packages" class="bg-amber-500 hover:bg-amber-600 text-slate-950 font-bold px-6 py-3.5 rounded-xl shadow-lg hover:shadow-xl transition flex items-center gap-2">
-              <span>Explore Halal Packages</span>
-              <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"/></svg>
+          <div class="hero-ctas">
+            <a href="#packages" class="btn btn-gold btn-lg">
+              <span data-i18n="heroCtaPrimary">瀏覽清真行程</span>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7"/></svg>
             </a>
-            <a href="#estimator" class="bg-white/10 hover:bg-white/20 text-white border border-white/20 font-semibold px-6 py-3.5 rounded-xl backdrop-blur-sm transition flex items-center gap-2">
-              <span>Calculate Custom Trip</span>
-              <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 7h6m0 10v-3m-3 3h.01M9 17h.01M9 14h.01M12 14h.01M15 11h.01M12 11h.01M9 11h.01M7 21h10a2 2 0 002-2V5a2 2 0 00-2-2H7a2 2 0 00-2 2v14a2 2 0 002 2z"/></svg>
+            <a href="#estimator" class="btn btn-glass btn-lg">
+              <span data-i18n="heroCtaSecondary">線上費用試算</span>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M9 7h6m0 10v-3m-3 3h.01M9 17h.01M9 14h.01M12 14h.01M15 11h.01M12 11h.01M9 11h.01M7 21h10a2 2 0 002-2V5a2 2 0 00-2-2H7a2 2 0 00-2 2v14a2 2 0 002 2z"/></svg>
             </a>
           </div>
         </div>
 
-        <!-- Right: Modern Halal Experience Showcase & Interactive Discovery Card -->
-        <div class="lg:col-span-5 relative mt-6 lg:mt-0">
-          <!-- Ambient Glowing Accents for Visual Depth -->
-          <div class="absolute -top-12 -right-10 w-64 h-64 bg-amber-400/20 rounded-full blur-3xl pointer-events-none"></div>
-          <div class="absolute -bottom-10 -left-10 w-64 h-64 bg-sky-400/20 rounded-full blur-3xl pointer-events-none"></div>
-
-          <!-- Floating Social Proof Badge (Top Left) -->
-          <div class="absolute -top-5 sm:-top-6 -left-3 sm:-left-6 z-20 bg-slate-900/90 backdrop-blur-md border border-white/20 text-white rounded-2xl px-4 py-2.5 shadow-2xl flex items-center gap-3">
-            <div class="flex -space-x-2 overflow-hidden">
-              <span class="inline-block h-8 w-8 rounded-full ring-2 ring-slate-900 bg-sky-600 text-xs font-bold text-white flex items-center justify-center shadow">🇲🇾</span>
-              <span class="inline-block h-8 w-8 rounded-full ring-2 ring-slate-900 bg-amber-600 text-xs font-bold text-white flex items-center justify-center shadow">🇮🇩</span>
-              <span class="inline-block h-8 w-8 rounded-full ring-2 ring-slate-900 bg-emerald-600 text-xs font-bold text-white flex items-center justify-center shadow">🇸🇬</span>
-              <span class="inline-block h-8 w-8 rounded-full ring-2 ring-slate-900 bg-purple-600 text-xs font-bold text-white flex items-center justify-center shadow">🇦🇪</span>
+        <!-- Right Interactive Showcase Card (Real Taiwan Photos) -->
+        <div class="showcase-wrap">
+          <div class="showcase-floating-top">
+            <div class="flag-stack" aria-label="Malaysia, Indonesia, Singapore, UAE">
+              <span class="iso-pill iso-my">MY</span>
+              <span class="iso-pill iso-id">ID</span>
+              <span class="iso-pill iso-sg">SG</span>
+              <span class="iso-pill iso-ae">AE</span>
             </div>
             <div>
-              <div class="flex items-center gap-1 text-amber-400 text-xs font-bold">
-                <span>★★★★★</span>
-                <span class="text-white ml-0.5 font-extrabold">4.98</span>
-              </div>
-              <p class="text-[10px] text-sky-200 font-medium">1,450+ Muslim Families Welcomed</p>
+              <div class="rating-line">★★★★★ <strong>4.98</strong></div>
+              <div class="rating-sub" data-i18n="heroRatingSub">已服務超過 1,450+ 穆斯林家庭</div>
             </div>
           </div>
 
-          <!-- Main Interactive Glass Card Container -->
-          <div class="relative z-10 bg-gradient-to-b from-white/15 via-white/10 to-white/5 backdrop-blur-xl border border-white/20 rounded-3xl p-5 sm:p-6 shadow-2xl overflow-hidden group">
-            <!-- Header: Experience Category Switcher Tabs -->
-            <div class="flex items-center justify-between mb-4 pb-3 border-b border-white/10">
-              <div class="flex items-center gap-2">
-                <span class="w-2.5 h-2.5 rounded-full bg-emerald-400 animate-pulse"></span>
-                <span class="text-xs font-bold uppercase tracking-wider text-amber-300">Curated Taiwan Highlights</span>
+          <div class="showcase-card">
+            <div class="showcase-head">
+              <div class="showcase-kicker">
+                <span class="pulse-dot" aria-hidden="true"></span>
+                <span data-i18n="showcaseKicker">精選台灣亮點</span>
               </div>
-              <span class="text-[11px] text-sky-200 bg-sky-900/60 px-2.5 py-0.5 rounded-full border border-sky-700/50">
-                Interactive Showcase
-              </span>
+              <span class="showcase-tag" data-i18n="showcaseTag">互動導覽</span>
             </div>
 
-            <!-- Interactive Tab Pills -->
-            <div class="grid grid-cols-4 gap-1.5 mb-4 p-1 bg-black/30 rounded-xl border border-white/10 text-center text-xs font-medium">
-              <button type="button" onclick="setHeroTab(0)" id="hero-tab-btn-0" class="hero-tab-btn py-1.5 px-2 rounded-lg transition-all text-xs font-semibold bg-amber-400 text-slate-950 shadow-sm flex items-center justify-center gap-1">
-                <span>🕌</span>
-                <span class="hidden sm:inline">Mosques</span>
+            <div class="showcase-tabs" role="tablist" aria-label="Taiwan highlights">
+              <button type="button" class="showcase-tab active" role="tab" aria-selected="true">
+                <span aria-hidden="true">🏙️</span><span class="tab-label" data-i18n="showcaseTab0">地標</span>
               </button>
-              <button type="button" onclick="setHeroTab(1)" id="hero-tab-btn-1" class="hero-tab-btn py-1.5 px-2 rounded-lg transition-all text-xs font-semibold text-sky-100 hover:text-white hover:bg-white/10 flex items-center justify-center gap-1">
-                <span>🍜</span>
-                <span class="hidden sm:inline">Food</span>
+              <button type="button" class="showcase-tab" role="tab" aria-selected="false">
+                <span aria-hidden="true">🥙</span><span class="tab-label" data-i18n="showcaseTab1">清真美食</span>
               </button>
-              <button type="button" onclick="setHeroTab(2)" id="hero-tab-btn-2" class="hero-tab-btn py-1.5 px-2 rounded-lg transition-all text-xs font-semibold text-sky-100 hover:text-white hover:bg-white/10 flex items-center justify-center gap-1">
-                <span>🏞️</span>
-                <span class="hidden sm:inline">Scenic</span>
+              <button type="button" class="showcase-tab" role="tab" aria-selected="false">
+                <span aria-hidden="true">🌊</span><span class="tab-label" data-i18n="showcaseTab2">海岸風光</span>
               </button>
-              <button type="button" onclick="setHeroTab(3)" id="hero-tab-btn-3" class="hero-tab-btn py-1.5 px-2 rounded-lg transition-all text-xs font-semibold text-sky-100 hover:text-white hover:bg-white/10 flex items-center justify-center gap-1">
-                <span>🚐</span>
-                <span class="hidden sm:inline">VIP Van</span>
+              <button type="button" class="showcase-tab" role="tab" aria-selected="false">
+                <span aria-hidden="true">🚆</span><span class="tab-label" data-i18n="showcaseTab3">便利交通</span>
               </button>
             </div>
 
-            <!-- Dynamic Image Showcase Box with Transitions -->
-            <div class="relative h-64 sm:h-72 rounded-2xl overflow-hidden border border-white/15 shadow-inner">
-              <!-- Slide 0: Mosques -->
-              <div id="hero-slide-0" class="hero-slide absolute inset-0 transition-opacity duration-500 opacity-100">
-                <img src="https://images.unsplash.com/photo-1543158266-0066955047b1?auto=format&fit=crop&w=800&q=80" alt="Taipei Grand Mosque" class="w-full h-full object-cover">
-                <div class="absolute inset-0 bg-gradient-to-t from-slate-950 via-slate-950/40 to-transparent"></div>
-                <div class="absolute top-3 left-3 flex flex-wrap gap-1.5">
-                  <span class="bg-sky-950/85 backdrop-blur-md text-amber-300 text-[11px] font-bold px-2.5 py-1 rounded-full border border-amber-400/30 flex items-center gap-1">
-                    <svg class="w-3 h-3 text-amber-400" fill="currentColor" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/></svg>
-                    11 Historic Mosques
-                  </span>
-                  <span class="bg-emerald-950/80 backdrop-blur-md text-emerald-300 text-[11px] font-semibold px-2 py-0.5 rounded-full border border-emerald-500/30">
-                    Jumu'ah Friday Prayer Stops
-                  </span>
+            <div class="showcase-stage">
+              <div class="showcase-slide active" id="hero-slide-0">
+                <img src="images/Taipei101.jpg" alt="Taipei 101">
+                <div class="showcase-slide-scrim"></div>
+                <div class="showcase-badges">
+                  <span class="s-badge s-badge-gold">★ 台北必訪地標</span>
+                  <span class="s-badge s-badge-jade">89 樓設有穆斯林祈禱室</span>
                 </div>
-                <div class="absolute bottom-3 left-4 right-4 text-white">
-                  <h4 class="text-base sm:text-lg font-bold tracking-tight text-white flex items-center justify-between">
-                    <span>Taipei Grand Mosque & Wudu Halls</span>
-                    <span class="text-xs text-amber-300 font-normal">Taipei & West Coast</span>
-                  </h4>
-                  <p class="text-xs text-slate-200 mt-1 line-clamp-2 leading-relaxed">
-                    Tranquil prayer halls with dedicated ablution facilities. Our itineraries seamlessly coordinate with Zuhr, Asr, and Maghrib prayer times.
-                  </p>
+                <div class="showcase-caption">
+                  <h3>台北 101 與歷史清真大寺</h3>
+                  <p>登高俯瞰台北盆地，並於全台最高穆斯林祈禱室安心禮拜。</p>
                 </div>
               </div>
 
-              <!-- Slide 1: Halal Food -->
-              <div id="hero-slide-1" class="hero-slide absolute inset-0 transition-opacity duration-500 opacity-0 pointer-events-none">
-                <img src="https://images.unsplash.com/photo-1541696432-82c6da8ce7bf?auto=format&fit=crop&w=800&q=80" alt="Halal Gastronomy" class="w-full h-full object-cover">
-                <div class="absolute inset-0 bg-gradient-to-t from-slate-950 via-slate-950/40 to-transparent"></div>
-                <div class="absolute top-3 left-3 flex flex-wrap gap-1.5">
-                  <span class="bg-sky-950/85 backdrop-blur-md text-amber-300 text-[11px] font-bold px-2.5 py-1 rounded-full border border-amber-400/30 flex items-center gap-1">
-                    🍜 350+ Certified Eateries
-                  </span>
-                  <span class="bg-amber-950/80 backdrop-blur-md text-amber-300 text-[11px] font-semibold px-2 py-0.5 rounded-full border border-amber-500/30">
-                    Michelin Bib Gourmand
-                  </span>
+              <div class="showcase-slide" id="hero-slide-1">
+                <img src="images/ana-2.jpg" alt="Anatolia Turkish Restaurant in Taichung">
+                <div class="showcase-slide-scrim"></div>
+                <div class="showcase-badges">
+                  <span class="s-badge s-badge-gold">350+ 認證餐飲</span>
+                  <span class="s-badge s-badge-jade">無豬肉・無酒精安心享用</span>
                 </div>
-                <div class="absolute bottom-3 left-4 right-4 text-white">
-                  <h4 class="text-base sm:text-lg font-bold tracking-tight text-white flex items-center justify-between">
-                    <span>Halal Beef Noodles & Night Markets</span>
-                    <span class="text-xs text-emerald-300 font-normal">100% Pork & Alcohol Free</span>
-                  </h4>
-                  <p class="text-xs text-slate-200 mt-1 line-clamp-2 leading-relaxed">
-                    Savor Taiwan's iconic culinary delights with complete confidence. Strictly segregated kitchens with official CMA Halal certifications.
-                  </p>
+                <div class="showcase-caption">
+                  <h3>台中安拿朵利亞土耳其清真餐廳</h3>
+                  <p>實地拍攝自台中土耳其清真料理名店。</p>
                 </div>
               </div>
 
-              <!-- Slide 2: Scenic Nature -->
-              <div id="hero-slide-2" class="hero-slide absolute inset-0 transition-opacity duration-500 opacity-0 pointer-events-none">
-                <img src="https://images.unsplash.com/photo-1506744038136-46273834b3fb?auto=format&fit=crop&w=800&q=80" alt="Sun Moon Lake" class="w-full h-full object-cover">
-                <div class="absolute inset-0 bg-gradient-to-t from-slate-950 via-slate-950/40 to-transparent"></div>
-                <div class="absolute top-3 left-3 flex flex-wrap gap-1.5">
-                  <span class="bg-sky-950/85 backdrop-blur-md text-amber-300 text-[11px] font-bold px-2.5 py-1 rounded-full border border-amber-400/30 flex items-center gap-1">
-                    🏞️ Alpine Lakes & Misty Forests
-                  </span>
-                  <span class="bg-cyan-950/80 backdrop-blur-md text-cyan-300 text-[11px] font-semibold px-2 py-0.5 rounded-full border border-cyan-500/30">
-                    Private Yacht Cruise
-                  </span>
+              <div class="showcase-slide" id="hero-slide-2">
+                <img src="images/yeliew-2.jpg" alt="Yehliu Geopark Queen's Head">
+                <div class="showcase-slide-scrim"></div>
+                <div class="showcase-badges">
+                  <span class="s-badge s-badge-gold">北海岸奇景</span>
+                  <span class="s-badge s-badge-jade">遊客中心附設祈禱空間</span>
                 </div>
-                <div class="absolute bottom-3 left-4 right-4 text-white">
-                  <h4 class="text-base sm:text-lg font-bold tracking-tight text-white flex items-center justify-between">
-                    <span>Sun Moon Lake & Alishan Cloud Ocean</span>
-                    <span class="text-xs text-sky-300 font-normal">Central Mountain Range</span>
-                  </h4>
-                  <p class="text-xs text-slate-200 mt-1 line-clamp-2 leading-relaxed">
-                    Breathtaking alpine vistas, fresh mountain air, electric lake cruises, and premier resorts featuring Qibla compasses and bidet washlets.
-                  </p>
+                <div class="showcase-caption">
+                  <h3>野柳地質公園・女王頭</h3>
+                  <p>欣賞世界級海蝕地形奇觀，貼心銜接每日禮拜時間。</p>
                 </div>
               </div>
 
-              <!-- Slide 3: VIP Private -->
-              <div id="hero-slide-3" class="hero-slide absolute inset-0 transition-opacity duration-500 opacity-0 pointer-events-none">
-                <img src="https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?auto=format&fit=crop&w=800&q=80" alt="Alishan Private Tour" class="w-full h-full object-cover">
-                <div class="absolute inset-0 bg-gradient-to-t from-slate-950 via-slate-950/40 to-transparent"></div>
-                <div class="absolute top-3 left-3 flex flex-wrap gap-1.5">
-                  <span class="bg-sky-950/85 backdrop-blur-md text-amber-300 text-[11px] font-bold px-2.5 py-1 rounded-full border border-amber-400/30 flex items-center gap-1">
-                    🚐 Private VIP Van & Driver
-                  </span>
-                  <span class="bg-purple-950/80 backdrop-blur-md text-purple-300 text-[11px] font-semibold px-2 py-0.5 rounded-full border border-purple-500/30">
-                    Malay & English Speaking
-                  </span>
+              <div class="showcase-slide" id="hero-slide-3">
+                <img src="images/TaipeiLightRail_201910-2.jpg" alt="Danhai Light Rail">
+                <div class="showcase-slide-scrim"></div>
+                <div class="showcase-badges">
+                  <span class="s-badge s-badge-gold">現代化軌道與包車</span>
+                  <span class="s-badge s-badge-jade">中文 / 英文 / 印尼語導覽</span>
                 </div>
-                <div class="absolute bottom-3 left-4 right-4 text-white">
-                  <h4 class="text-base sm:text-lg font-bold tracking-tight text-white flex items-center justify-between">
-                    <span>Tailored Luxury for Families & Seniors</span>
-                    <span class="text-xs text-amber-300 font-normal">Toyota Alphard / Sprinter</span>
-                  </h4>
-                  <p class="text-xs text-slate-200 mt-1 line-clamp-2 leading-relaxed">
-                    Travel at your own pace with private chauffeur service. Seamless luggage transfers, prayer stop flexibility, and kid-friendly attractions.
-                  </p>
+                <div class="showcase-caption">
+                  <h3>淡海輕軌與私人商務專車</h3>
+                  <p>從高鐵、輕軌到舒適商務車，輕鬆慢遊台灣。</p>
                 </div>
               </div>
             </div>
 
-            <!-- Slide Dots & Quick Interactive Features Bar -->
-            <div class="flex items-center justify-between mt-3 text-xs text-sky-200">
-              <div class="flex items-center gap-1.5">
-                <button type="button" onclick="setHeroTab(0)" class="hero-dot w-4 h-2 rounded-full bg-amber-400 transition-all"></button>
-                <button type="button" onclick="setHeroTab(1)" class="hero-dot w-2 h-2 rounded-full bg-white/30 transition-all"></button>
-                <button type="button" onclick="setHeroTab(2)" class="hero-dot w-2 h-2 rounded-full bg-white/30 transition-all"></button>
-                <button type="button" onclick="setHeroTab(3)" class="hero-dot w-2 h-2 rounded-full bg-white/30 transition-all"></button>
-                <span class="text-[11px] text-sky-300 ml-1.5" id="hero-slide-counter">1 / 4</span>
-              </div>
-              <div class="flex items-center gap-2.5 text-[11px] text-sky-100 font-medium">
-                <span class="flex items-center gap-1">
-                  <svg class="w-3.5 h-3.5 text-amber-400" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"/></svg>
-                  Washlet Bidets
-                </span>
-                <span class="flex items-center gap-1">
-                  <svg class="w-3.5 h-3.5 text-amber-400" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"/></svg>
-                  Qibla Rooms
-                </span>
-                <span class="flex items-center gap-1">
-                  <svg class="w-3.5 h-3.5 text-amber-400" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"/></svg>
-                  100% Halal
-                </span>
+            <div class="showcase-footer">
+              <div class="showcase-dots">
+                <button type="button" class="s-dot active" aria-label="Slide 1"></button>
+                <button type="button" class="s-dot" aria-label="Slide 2"></button>
+                <button type="button" class="s-dot" aria-label="Slide 3"></button>
+                <button type="button" class="s-dot" aria-label="Slide 4"></button>
+                <span class="showcase-counter" id="hero-slide-counter">1 / 4</span>
               </div>
             </div>
 
-            <!-- Call to Actions Inside the Card -->
-            <div class="grid grid-cols-2 gap-2.5 mt-4 pt-3 border-t border-white/10">
-              <a href="#packages" class="bg-amber-400 hover:bg-amber-300 text-slate-950 font-bold py-2.5 px-3 rounded-xl text-center text-xs transition shadow-md flex items-center justify-center gap-1.5">
-                <span>View Itineraries</span>
-                <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7m0 0l-7 7m7-7H3"/></svg>
-              </a>
-              <button type="button" onclick="openBookingModal('Hero Custom Consultation')" class="bg-white/15 hover:bg-white/25 text-white font-semibold py-2.5 px-3 rounded-xl text-center text-xs border border-white/20 transition flex items-center justify-center gap-1.5">
-                <span class="w-2 h-2 rounded-full bg-emerald-400 animate-pulse"></span>
-                <span>Custom Trip Plan</span>
-              </button>
+            <div class="showcase-actions">
+              <a href="#packages" class="btn btn-gold btn-sm" data-i18n="showcaseAct1">查看推薦行程</a>
+              <button type="button" class="btn btn-glass btn-sm" data-open-booking="" data-i18n="showcaseAct2">客製旅遊規劃</button>
             </div>
           </div>
+        </div>
+      </div>
+    </section>
 
-          <!-- Floating Halal Trust Badge (Bottom Right) -->
-          <div class="hidden sm:flex absolute -bottom-5 -right-3 z-20 bg-slate-900/90 backdrop-blur-md border border-amber-400/40 text-white rounded-2xl px-3.5 py-2 shadow-2xl items-center gap-2.5">
-            <div class="w-7 h-7 rounded-lg bg-amber-400/20 text-amber-400 flex items-center justify-center font-bold text-xs">
-              🛡️
-            </div>
-            <div>
-              <div class="text-[11px] font-bold text-white flex items-center gap-1">
-                Official CMA Partner
-                <span class="w-1.5 h-1.5 rounded-full bg-emerald-400 inline-block"></span>
-              </div>
-              <div class="text-[10px] text-amber-300 font-medium">100% Certified Muslim-Friendly</div>
-            </div>
-          </div>
+    <!-- STATS RIBBON -->
+    <div class="container stats-ribbon-wrap">
+      <div class="stats-ribbon">
+        <div class="stat-item">
+          <div class="stat-num gold" data-i18n="stat1Num">全球第 2</div>
+          <div class="stat-label" data-i18n="stat1Label">GMTI 非 OIC 國家排名</div>
+        </div>
+        <div class="stat-item">
+          <div class="stat-num" data-i18n="stat2Num">350+</div>
+          <div class="stat-label" data-i18n="stat2Label">清真認證餐廳與友善飯店</div>
+        </div>
+        <div class="stat-item">
+          <div class="stat-num" data-i18n="stat3Num">11 座清真寺</div>
+          <div class="stat-label" data-i18n="stat3Label">機場、高鐵與景區皆設祈禱室</div>
+        </div>
+        <div class="stat-item">
+          <div class="stat-num gold" data-i18n="stat4Num">100%</div>
+          <div class="stat-label" data-i18n="stat4Label">嚴格把關無豬肉與酒精料理</div>
         </div>
       </div>
     </div>
 
-    <!-- STATS COUNTER STRIP -->
-    <div class="relative z-10 border-t border-sky-800/80 bg-sky-950/80 backdrop-blur-md">
-      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-5">
-        <div class="grid grid-cols-2 md:grid-cols-4 gap-4 text-center divide-y md:divide-y-0 md:divide-x divide-sky-800/60">
-          <div class="pt-2 md:pt-0">
-            <div class="text-2xl sm:text-3xl font-extrabold text-amber-400">#2 Non-OIC</div>
-            <div class="text-xs text-sky-200 font-medium">World GMTI Ranking</div>
+    <!-- TRUST PILLARS -->
+    <section class="section">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="eyebrow" data-i18n="pillarsEyebrow">品質與信仰保障</span>
+          <h2 class="section-title" data-i18n="pillarsTitle">為什麼穆斯林旅客信賴我們</h2>
+          <p class="section-desc" data-i18n="pillarsDesc">我們確保旅程中的每一個細節皆符合伊斯蘭規範，並參考中國回教協會（CMA）與相關認證機構標準。</p>
+        </div>
+
+        <div class="pillars-grid reveal">
+          <article class="pillar-card">
+            <div class="pillar-icon gold">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z"/></svg>
+            </div>
+            <h3 data-i18n="pillar1Title">認證清真餐飲</h3>
+            <p data-i18n="pillar1Desc">行程精選持有 CMA 清真餐廳或穆斯林友善餐飲認證之店家，確保食材來源與烹飪器具安心分區。</p>
+          </article>
+
+          <article class="pillar-card">
+            <div class="pillar-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M19 21V5a2 2 0 00-2-2H7a2 2 0 00-2 2v16m14 0h2m-2 0h-5m-9 0H3m2 0h5M9 7h1m-1 4h1m4-4h1m-1 4h1m-5 10v-5a1 1 0 011-1h2a1 1 0 011 1v5m-4 0h4"/></svg>
+            </div>
+            <h3 data-i18n="pillar2Title">朝拜方向與淨下設施</h3>
+            <p data-i18n="pillar2Desc">安排確認具備朝拜（Qibla）標示、免治馬桶或洗淨設備、禮拜毯與無酒精迷你吧的友善旅宿。</p>
+          </article>
+
+          <article class="pillar-card">
+            <div class="pillar-icon gold">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>
+            </div>
+            <h3 data-i18n="pillar3Title">配合禮拜時間規劃</h3>
+            <p data-i18n="pillar3Desc">每日路線貼心搭配晌禮、晡禮與昏禮時段，週五更可安排前往當地歷史清真寺參與聚禮（Jumu'ah）。</p>
+          </article>
+
+          <article class="pillar-card">
+            <div class="pillar-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M17 20h5v-2a3 3 0 00-5.356-1.857M17 20H7m10 0v-2c0-.656-.126-1.283-.356-1.857M7 20H2v-2a3 3 0 015.356-1.857M7 20v-2c0-.656.126-1.283.356-1.857m0 0a5.002 5.002 0 019.288 0M15 7a3 3 0 11-6 0 3 3 0 016 0z"/></svg>
+            </div>
+            <h3 data-i18n="pillar4Title">多語友善專業導遊</h3>
+            <p data-i18n="pillar4Desc">提供英語、印尼語與繁體中文溝通協助，熟悉穆斯林飲食與文化禮儀，讓您與家人無憂暢遊。</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- DESTINATIONS SECTION (6 Regional Cards using real Taiwan photos) -->
+    <section id="destinations" class="section section-tint">
+      <div class="container">
+        <div class="section-head-left reveal">
+          <div>
+            <span class="eyebrow" data-i18n="destEyebrow">探索台灣各地</span>
+            <h2 class="section-title" data-i18n="destTitle">熱門穆斯林友善目的地</h2>
+            <p class="section-desc" data-i18n="destDesc">從台北都會、北海岸地質奇觀、日月潭與台中綠道，到高雄港灣、宜蘭農場與花蓮太魯閣峽谷。</p>
           </div>
-          <div class="pt-2 md:pt-0">
-            <div class="text-2xl sm:text-3xl font-extrabold text-white">350+</div>
-            <div class="text-xs text-sky-200 font-medium">Halal Certified Eateries & Hotels</div>
+          <span style="font-size:0.82rem;color:var(--text-500);font-weight:600" data-i18n="destHint">點擊查看對應行程或獨立專頁</span>
+        </div>
+
+        <div class="dest-grid reveal">
+          <!-- 1. Taipei & North Coast -->
+          <article class="dest-card">
+            <div class="dest-media">
+              <img src="images/yeliew-2.jpg" alt="Yehliu Geopark North Coast" loading="lazy">
+              <div class="dest-scrim"></div>
+              <div class="dest-tags"><span class="tag tag-jade"></span><span class="tag tag-gold"></span></div>
+              <div class="dest-overlay-text"><h3></h3><p></p></div>
+            </div>
+            <div class="dest-body">
+              <p></p>
+              <div class="dest-foot">
+                <span style="color:var(--text-400);font-weight:600">Taipei • New Taipei</span>
+                <button type="button" class="dest-filter-btn" data-dest="north"></button>
+              </div>
+            </div>
+          </article>
+
+          <!-- 2. Taichung & Sun Moon Lake -->
+          <article class="dest-card">
+            <div class="dest-media">
+              <img src="images/Taichung-3.jpg" alt="Taichung scenic bikeway" loading="lazy">
+              <div class="dest-scrim"></div>
+              <div class="dest-tags"><span class="tag tag-jade"></span><span class="tag tag-gold"></span></div>
+              <div class="dest-overlay-text"><h3></h3><p></p></div>
+            </div>
+            <div class="dest-body">
+              <p></p>
+              <div class="dest-foot">
+                <a class="dest-link-sub" href="sunmoonlake.html"></a>
+                <button type="button" class="dest-filter-btn" data-dest="central"></button>
+              </div>
+            </div>
+          </article>
+
+          <!-- 3. Kaohsiung & Tainan -->
+          <article class="dest-card">
+            <div class="dest-media">
+              <img src="images/KaohsiungHarbour_201805.jpg" alt="Kaohsiung Harbour" loading="lazy">
+              <div class="dest-scrim"></div>
+              <div class="dest-tags"><span class="tag tag-jade"></span><span class="tag tag-gold"></span></div>
+              <div class="dest-overlay-text"><h3></h3><p></p></div>
+            </div>
+            <div class="dest-body">
+              <p></p>
+              <div class="dest-foot">
+                <span style="color:var(--text-400);font-weight:600">Tainan • Kaohsiung</span>
+                <button type="button" class="dest-filter-btn" data-dest="south"></button>
+              </div>
+            </div>
+          </article>
+
+          <!-- 4. Yilan Farms -->
+          <article class="dest-card">
+            <div class="dest-media">
+              <img src="images/i-lan-1.jpg" alt="Yilan Sanxing scallion farm" loading="lazy">
+              <div class="dest-scrim"></div>
+              <div class="dest-tags"><span class="tag tag-jade"></span><span class="tag tag-gold"></span></div>
+              <div class="dest-overlay-text"><h3></h3><p></p></div>
+            </div>
+            <div class="dest-body">
+              <p></p>
+              <div class="dest-foot">
+                <a class="dest-link-sub" href="yilan.html"></a>
+                <button type="button" class="dest-filter-btn" data-dest="family"></button>
+              </div>
+            </div>
+          </article>
+
+          <!-- 5. Hualien & Taroko -->
+          <article class="dest-card">
+            <div class="dest-media">
+              <img src="images/Taroko-1.jpg" alt="Taroko Gorge Hualien" loading="lazy">
+              <div class="dest-scrim"></div>
+              <div class="dest-tags"><span class="tag tag-jade"></span><span class="tag tag-gold"></span></div>
+              <div class="dest-overlay-text"><h3></h3><p></p></div>
+            </div>
+            <div class="dest-body">
+              <p></p>
+              <div class="dest-foot">
+                <a class="dest-link-sub" href="hualien.html"></a>
+                <button type="button" class="dest-filter-btn" data-dest="east"></button>
+              </div>
+            </div>
+          </article>
+
+          <!-- 6. Culture & Heritage -->
+          <article class="dest-card">
+            <div class="dest-media">
+              <img src="images/b3.jpg" alt="Taiwan Lantern Festival" loading="lazy">
+              <div class="dest-scrim"></div>
+              <div class="dest-tags"><span class="tag tag-jade"></span><span class="tag tag-gold"></span></div>
+              <div class="dest-overlay-text"><h3></h3><p></p></div>
+            </div>
+            <div class="dest-body">
+              <p></p>
+              <div class="dest-foot">
+                <a class="dest-link-sub" href="farm.html"></a>
+                <button type="button" class="dest-filter-btn" data-dest="all"></button>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- TOUR PACKAGES -->
+    <section id="packages" class="section section-white">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="eyebrow" data-i18n="pkgEyebrow">精選行程</span>
+          <h2 class="section-title" data-i18n="pkgTitle">量身打造的清真旅遊套裝</h2>
+          <p class="section-desc" data-i18n="pkgDesc">由在地穆斯林友善旅遊團隊規劃，包含認證清真餐食、友善星級飯店、私人接送與景點門票安排。</p>
+
+          <div class="filter-bar" role="group" aria-label="Package filters">
+            <button type="button" class="filter-pill pkg-filter-btn active" data-filter="all" aria-pressed="true" data-i18n="filterAll">全部行程</button>
+            <button type="button" class="filter-pill pkg-filter-btn" data-filter="4d3n" aria-pressed="false" data-i18n="filter4d">4 天 3 夜精華</button>
+            <button type="button" class="filter-pill pkg-filter-btn" data-filter="5d6d" aria-pressed="false" data-i18n="filter5d">5-6 天山水深度</button>
+            <button type="button" class="filter-pill pkg-filter-btn" data-filter="7d6n" aria-pressed="false" data-i18n="filter7d">7 天 6 夜環島</button>
+            <button type="button" class="filter-pill pkg-filter-btn" data-filter="family" aria-pressed="false" data-i18n="filterFamily">親子與農場</button>
           </div>
-          <div class="pt-2 md:pt-0">
-            <div class="text-2xl sm:text-3xl font-extrabold text-white">11 Mosques</div>
-            <div class="text-xs text-sky-200 font-medium">+ Prayer Rooms in All HSR & Airports</div>
+        </div>
+
+        <div class="pkg-grid reveal">
+          <!-- Pkg 0: 4D3N Taipei -->
+          <article class="pkg-card" data-pkg-idx="0" data-category="4d3n north">
+            <div class="pkg-media">
+              <img src="images/Taipei101.jpg" alt="Taipei 101" loading="lazy">
+              <span class="pkg-badge pkg-badge-gold"></span>
+              <span class="pkg-duration"></span>
+            </div>
+            <div class="pkg-body">
+              <div>
+                <div class="pkg-head">
+                  <h3></h3>
+                  <div class="pkg-price-box">
+                    <span class="pkg-from"></span>
+                    <span class="pkg-price" data-usd="599">$599</span>
+                    <span class="pkg-pax"></span>
+                  </div>
+                </div>
+                <p class="pkg-summary"></p>
+                <ul class="pkg-features">
+                  <li><svg viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/></svg><span></span></li>
+                  <li><svg viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/></svg><span></span></li>
+                  <li><svg viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/></svg><span></span></li>
+                </ul>
+              </div>
+              <div class="pkg-actions">
+                <button type="button" class="btn btn-primary btn-sm btn-book-pkg"></button>
+                <button type="button" class="btn btn-outline btn-sm btn-itin-pkg" data-itin="taipei4d"></button>
+              </div>
+            </div>
+          </article>
+
+          <!-- Pkg 1: 5D4N Central -->
+          <article class="pkg-card" data-pkg-idx="1" data-category="5d6d central family">
+            <div class="pkg-media">
+              <img src="images/g2.jpg" alt="Sun Moon Lake & Alpine mountains" loading="lazy">
+              <span class="pkg-badge pkg-badge-jade"></span>
+              <span class="pkg-duration"></span>
+            </div>
+            <div class="pkg-body">
+              <div>
+                <div class="pkg-head">
+                  <h3></h3>
+                  <div class="pkg-price-box">
+                    <span class="pkg-from"></span>
+                    <span class="pkg-price" data-usd="789">$789</span>
+                    <span class="pkg-pax"></span>
+                  </div>
+                </div>
+                <p class="pkg-summary"></p>
+                <ul class="pkg-features">
+                  <li><svg viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/></svg><span></span></li>
+                  <li><svg viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/></svg><span></span></li>
+                  <li><svg viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/></svg><span></span></li>
+                </ul>
+              </div>
+              <div class="pkg-actions">
+                <button type="button" class="btn btn-primary btn-sm btn-book-pkg"></button>
+                <button type="button" class="btn btn-outline btn-sm btn-itin-pkg" data-itin="central5d"></button>
+              </div>
+            </div>
+          </article>
+
+          <!-- Pkg 2: 7D6N Grand Circuit -->
+          <article class="pkg-card" data-pkg-idx="2" data-category="7d6n south central north">
+            <div class="pkg-media">
+              <img src="images/KaohsiungHarbour_201805.jpg" alt="Kaohsiung Harbour" loading="lazy">
+              <span class="pkg-badge pkg-badge-pine"></span>
+              <span class="pkg-duration"></span>
+            </div>
+            <div class="pkg-body">
+              <div>
+                <div class="pkg-head">
+                  <h3></h3>
+                  <div class="pkg-price-box">
+                    <span class="pkg-from"></span>
+                    <span class="pkg-price" data-usd="1199">$1,199</span>
+                    <span class="pkg-pax"></span>
+                  </div>
+                </div>
+                <p class="pkg-summary"></p>
+                <ul class="pkg-features">
+                  <li><svg viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/></svg><span></span></li>
+                  <li><svg viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/></svg><span></span></li>
+                  <li><svg viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/></svg><span></span></li>
+                </ul>
+              </div>
+              <div class="pkg-actions">
+                <button type="button" class="btn btn-primary btn-sm btn-book-pkg"></button>
+                <button type="button" class="btn btn-outline btn-sm btn-itin-pkg" data-itin="grand7d"></button>
+              </div>
+            </div>
+          </article>
+
+          <!-- Pkg 3: 4D3N Yilan Family -->
+          <article class="pkg-card" data-pkg-idx="3" data-category="4d3n family east north">
+            <div class="pkg-media">
+              <img src="images/Yilan-2.jpg" alt="Yilan Sika Deer Farm" loading="lazy">
+              <span class="pkg-badge pkg-badge-gold"></span>
+              <span class="pkg-duration"></span>
+            </div>
+            <div class="pkg-body">
+              <div>
+                <div class="pkg-head">
+                  <h3></h3>
+                  <div class="pkg-price-box">
+                    <span class="pkg-from"></span>
+                    <span class="pkg-price" data-usd="649">$649</span>
+                    <span class="pkg-pax"></span>
+                  </div>
+                </div>
+                <p class="pkg-summary"></p>
+                <ul class="pkg-features">
+                  <li><svg viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/></svg><span></span></li>
+                  <li><svg viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/></svg><span></span></li>
+                  <li><svg viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/></svg><span></span></li>
+                </ul>
+              </div>
+              <div class="pkg-actions">
+                <button type="button" class="btn btn-primary btn-sm btn-book-pkg"></button>
+                <button type="button" class="btn btn-outline btn-sm btn-itin-pkg" data-itin="family4d"></button>
+              </div>
+            </div>
+          </article>
+
+          <!-- Pkg 4: 6D5N Hualien & East -->
+          <article class="pkg-card" data-pkg-idx="4" data-category="5d6d east">
+            <div class="pkg-media">
+              <img src="images/Taroko-1.jpg" alt="Hualien Taroko Gorge" loading="lazy">
+              <span class="pkg-badge pkg-badge-jade"></span>
+              <span class="pkg-duration"></span>
+            </div>
+            <div class="pkg-body">
+              <div>
+                <div class="pkg-head">
+                  <h3></h3>
+                  <div class="pkg-price-box">
+                    <span class="pkg-from"></span>
+                    <span class="pkg-price" data-usd="949">$949</span>
+                    <span class="pkg-pax"></span>
+                  </div>
+                </div>
+                <p class="pkg-summary"></p>
+                <ul class="pkg-features">
+                  <li><svg viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/></svg><span></span></li>
+                  <li><svg viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/></svg><span></span></li>
+                  <li><svg viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/></svg><span></span></li>
+                </ul>
+              </div>
+              <div class="pkg-actions">
+                <button type="button" class="btn btn-primary btn-sm btn-book-pkg"></button>
+                <button type="button" class="btn btn-outline btn-sm btn-itin-pkg" data-itin="east6d"></button>
+              </div>
+            </div>
+          </article>
+
+          <!-- VIP Custom Charter Card -->
+          <article class="pkg-card pkg-vip" data-category="vip">
+            <img src="images/offer1.jpg" alt="" class="pkg-vip-bg" aria-hidden="true" loading="lazy">
+            <div class="pkg-vip-overlay"></div>
+            <div class="pkg-vip-inner">
+              <div>
+                <span class="eyebrow eyebrow-gold" data-i18n="vipBadge">100% 彈性客製</span>
+                <h3 data-i18n="vipTitle">需要專屬私人清真包車？</h3>
+                <p data-i18n="vipDesc">自由安排路線、出發日期與 3★ 至 5★ 飯店等級，搭配舒適商務休旅或賓士／Alphard 專車與友善司機導遊。</p>
+                <ul class="vip-list">
+                  <li><svg viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/></svg><span data-i18n="vip1">依每日禮拜時間彈性停靠</span></li>
+                  <li><svg viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/></svg><span data-i18n="vip2">隨時停靠咖啡館、清真美食與購物</span></li>
+                  <li><svg viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/></svg><span data-i18n="vip3">可協助輪椅與長輩無障礙乘車安排</span></li>
+                  <li><svg viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/></svg><span data-i18n="vip4">機場與飯店點對點專車接送</span></li>
+                </ul>
+              </div>
+              <button type="button" class="btn btn-gold" data-open-booking="Custom VIP Private Charter" data-i18n="vipCta">免費索取專屬報價</button>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- HALAL DIRECTORY & MOSQUE FINDER -->
+    <section id="directory" class="section section-tint">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="eyebrow" data-i18n="dirEyebrow">清真旅遊指南</span>
+          <h2 class="section-title" data-i18n="dirTitle">清真寺、認證美食與祈禱設施</h2>
+          <p class="section-desc" data-i18n="dirDesc">掌握台灣指標性清真寺、實地精選清真餐廳、交通樞紐祈禱室與官方認證標章指南。</p>
+
+          <div class="dir-tabs" role="tablist" aria-label="Halal directory tabs">
+            <button type="button" class="dir-tab active" role="tab" aria-selected="true" data-tab="mosques" data-i18n="dirTabMosques">歷史清真寺</button>
+            <button type="button" class="dir-tab" role="tab" aria-selected="false" data-tab="food" data-i18n="dirTabFood">清真認證美食</button>
+            <button type="button" class="dir-tab" role="tab" aria-selected="false" data-tab="prayer" data-i18n="dirTabPrayer">機場與車站祈禱室</button>
+            <button type="button" class="dir-tab" role="tab" aria-selected="false" data-tab="cert" data-i18n="dirTabCert">認證標章說明</button>
           </div>
-          <div class="pt-2 md:pt-0">
-            <div class="text-2xl sm:text-3xl font-extrabold text-amber-400">100%</div>
-            <div class="text-xs text-sky-200 font-medium">Pork & Alcohol-Free Kitchen Assurance</div>
+        </div>
+
+        <div class="dir-panel active" id="panel-mosques" role="tabpanel">
+          <div class="dir-grid" id="grid-mosques"></div>
+        </div>
+        <div class="dir-panel" id="panel-food" role="tabpanel">
+          <div class="dir-grid" id="grid-food"></div>
+        </div>
+        <div class="dir-panel" id="panel-prayer" role="tabpanel">
+          <div class="dir-grid" id="grid-prayer"></div>
+        </div>
+        <div class="dir-panel" id="panel-cert" role="tabpanel">
+          <div class="cert-box">
+            <h4 data-i18n="certTitle">認識台灣官方清真認證制度</h4>
+            <p data-i18n="certIntro">台灣觀光署與中國回教協會（CMA）及台灣清真產業品質保證推廣協會（THIDA）密切合作，建立清楚可靠的認證分級：</p>
+            <div class="cert-grid">
+              <div class="cert-tier">
+                <h5 data-i18n="cert1Title">1. 清真餐廳 (HR)</h5>
+                <div class="cert-sub" data-i18n="cert1Sub">由穆斯林經營管理</div>
+                <p data-i18n="cert1Desc">全店與廚房 100% 遵循清真規範，絕不使用或存放任何豬肉及其衍生物與酒精飲品。</p>
+              </div>
+              <div class="cert-tier gold">
+                <h5 data-i18n="cert2Title">2. 穆斯林友善餐廳 (MFR)</h5>
+                <div class="cert-sub" data-i18n="cert2Sub">非穆斯林經營・獨立分區廚房</div>
+                <p data-i18n="cert2Desc">具備認證專用烹飪器具、獨立餐具與清真肉品來源，認證餐點完全不含豬肉與酒精。</p>
+              </div>
+              <div class="cert-tier">
+                <h5 data-i18n="cert3Title">3. 穆斯林友善旅宿 (MFT)</h5>
+                <div class="cert-sub" data-i18n="cert3Sub">飯店與度假村認證</div>
+                <p data-i18n="cert3Desc">客房設有朝拜方向指示、禮拜毯、免治馬桶或洗淨設備，提供無酒精迷你吧與友善早餐選擇。</p>
+              </div>
+            </div>
           </div>
         </div>
       </div>
-    </div>
-  </section>
+    </section>
 
-  <!-- HALAL TRUST ARCHITECTURE SECTION -->
-  <section class="py-16 bg-white border-b border-slate-100">
-    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-      <div class="text-center max-w-3xl mx-auto mb-12">
-        <span class="text-xs font-bold uppercase tracking-wider text-sky-700 bg-sky-50 px-3 py-1 rounded-full border border-sky-100">
-          Guaranteed Halal Hospitality
-        </span>
-        <h2 class="text-3xl font-extrabold text-slate-900 mt-3">Why Muslim Travelers Trust Us in Taiwan</h2>
-        <p class="text-sm sm:text-base text-slate-600 mt-2">
-          We ensure every single touchpoint of your journey complies with strict Islamic principles, backed by official Chinese Muslim Association (CMA) accreditations.
-        </p>
+    <!-- AUTHENTIC TAIWAN PHOTO GALLERY (ALL 22 REAL PHOTOS) -->
+    <section id="gallery" class="section section-white">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="eyebrow eyebrow-gold" data-i18n="galleryEyebrow">實景攝影紀錄</span>
+          <h2 class="section-title" data-i18n="galleryTitle">台灣各地真實風光相簿</h2>
+          <p class="section-desc" data-i18n="galleryDesc">嚴選自您的真實台灣拍攝照片，點擊任一張照片可放大瀏覽完整畫面。</p>
+
+          <div class="filter-bar" role="group" aria-label="Photo gallery filters">
+            <button type="button" class="filter-pill gallery-filter-btn active" data-filter="all" aria-pressed="true" data-i18n="gFilterAll">全部照片</button>
+            <button type="button" class="filter-pill gallery-filter-btn" data-filter="north" aria-pressed="false" data-i18n="gFilterNorth">台北與北海岸</button>
+            <button type="button" class="filter-pill gallery-filter-btn" data-filter="central" aria-pressed="false" data-i18n="gFilterCentral">台中與清真餐飲</button>
+            <button type="button" class="filter-pill gallery-filter-btn" data-filter="south" aria-pressed="false" data-i18n="gFilterSouth">台南與高雄</button>
+            <button type="button" class="filter-pill gallery-filter-btn" data-filter="east" aria-pressed="false" data-i18n="gFilterEast">宜蘭・花蓮與文化</button>
+          </div>
+        </div>
+
+        <div class="gallery-grid reveal" id="gallery-grid"></div>
       </div>
+    </section>
 
-      <div class="grid md:grid-cols-4 gap-6">
-        <!-- Feature 1 -->
-        <div class="p-6 rounded-2xl bg-sky-50/40 border border-sky-100 hover:shadow-lg transition">
-          <div class="w-12 h-12 rounded-xl bg-amber-500/10 text-amber-600 flex items-center justify-center mb-4">
-            <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z"/></svg>
-          </div>
-          <h3 class="font-bold text-slate-900 text-lg mb-2">100% Certified Meals</h3>
-          <p class="text-xs text-slate-600 leading-relaxed">
-            All restaurants on our itinerary hold official CMA Halal Restaurant or Muslim-Friendly Restaurant certificates with segregated kitchens.
-          </p>
-        </div>
+    <!-- INTERACTIVE PRICE ESTIMATOR -->
+    <section id="estimator" class="section section-tint">
+      <div class="container">
+        <div class="estimator-card lattice-pattern reveal">
+          <div class="estimator-inner">
+            <div class="estimator-head">
+              <span class="eyebrow eyebrow-gold" data-i18n="estBadge">即時線上試算</span>
+              <h2 data-i18n="estTitle">客製行程費用試算器</h2>
+              <p data-i18n="estDesc">調整同行人數、天數與住宿等級，立即掌握參考預算並透過 WhatsApp 諮詢。</p>
+            </div>
 
-        <!-- Feature 2 -->
-        <div class="p-6 rounded-2xl bg-sky-50/70 border border-sky-100 hover:shadow-lg transition">
-          <div class="w-12 h-12 rounded-xl bg-sky-600/10 text-sky-700 flex items-center justify-center mb-4">
-            <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 21V5a2 2 0 00-2-2H7a2 2 0 00-2 2v16m14 0h2m-2 0h-5m-9 0H3m2 0h5M9 7h1m-1 4h1m4-4h1m-1 4h1m-5 10v-5a1 1 0 011-1h2a1 1 0 011 1v5m-4 0h4"/></svg>
-          </div>
-          <h3 class="font-bold text-slate-900 text-lg mb-2">Qibla & Bidet Guarantee</h3>
-          <p class="text-xs text-slate-600 leading-relaxed">
-            Every hotel room has verified Qibla direction, sanitary washlet or bidet spray in the bathroom, prayer mats, and alcohol-free minibars.
-          </p>
-        </div>
+            <div class="estimator-grid">
+              <div>
+                <div class="field-label">
+                  <label for="est-adults" data-i18n="estAdults">成人（12 歲以上）</label>
+                  <span class="field-value" id="est-adults-val">4</span>
+                </div>
+                <input type="range" id="est-adults" class="range-input" min="1" max="15" value="4">
+              </div>
 
-        <!-- Feature 3 -->
-        <div class="p-6 rounded-2xl bg-sky-50/40 border border-sky-100 hover:shadow-lg transition">
-          <div class="w-12 h-12 rounded-xl bg-amber-500/10 text-amber-600 flex items-center justify-center mb-4">
-            <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>
-          </div>
-          <h3 class="font-bold text-slate-900 text-lg mb-2">Salah Timetable Synced</h3>
-          <p class="text-xs text-slate-600 leading-relaxed">
-            Itineraries are thoughtfully timed with daily prayer hours (Zuhr, Asr, Maghrib), including Friday Jumu'ah prayer stops at historic local mosques.
-          </p>
-        </div>
+              <div>
+                <div class="field-label">
+                  <label for="est-children" data-i18n="estChildren">兒童（2-11 歲）</label>
+                  <span class="field-value" id="est-children-val">1</span>
+                </div>
+                <input type="range" id="est-children" class="range-input" min="0" max="10" value="1">
+              </div>
 
-        <!-- Feature 4 -->
-        <div class="p-6 rounded-2xl bg-sky-50/70 border border-sky-100 hover:shadow-lg transition">
-          <div class="w-12 h-12 rounded-xl bg-sky-600/10 text-sky-700 flex items-center justify-center mb-4">
-            <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 20h5v-2a3 3 0 00-5.356-1.857M17 20H7m10 0v-2c0-.656-.126-1.283-.356-1.857M7 20H2v-2a3 3 0 015.356-1.857M7 20v-2c0-.656.126-1.283.356-1.857m0 0a5.002 5.002 0 019.288 0M15 7a3 3 0 11-6 0 3 3 0 016 0zm6 3a2 2 0 11-4 0 2 2 0 014 0zM7 10a2 2 0 11-4 0 2 2 0 014 0z"/></svg>
+              <div>
+                <div class="field-label">
+                  <label for="est-days" data-i18n="estDays">旅遊天數</label>
+                  <span class="field-value" id="est-days-val">5 天</span>
+                </div>
+                <input type="range" id="est-days" class="range-input" min="3" max="12" value="5">
+              </div>
+
+              <div>
+                <div class="field-label">
+                  <label for="est-hotel" data-i18n="estHotel">住宿飯店等級</label>
+                </div>
+                <select id="est-hotel" class="est-select">
+                  <option value="3star" data-i18n="estHotel3">3★ 精品穆斯林友善飯店</option>
+                  <option value="4star" selected data-i18n="estHotel4">4★ 精選清真認證星級飯店</option>
+                  <option value="5star" data-i18n="estHotel5">5★ 頂級湖景／都會度假村</option>
+                </select>
+              </div>
+
+              <div class="vehicle-col">
+                <div class="field-label"><span data-i18n="estVehicle">私人包車車型偏好</span></div>
+                <div class="vehicle-grid">
+                  <button type="button" class="vehicle-btn" data-vehicle="sedan">
+                    <strong data-i18n="vehSedan">舒適轎車（1-3 人）</strong>
+                    <span data-i18n="vehSedanSub">輕旅行首選</span>
+                  </button>
+                  <button type="button" class="vehicle-btn active" data-vehicle="van">
+                    <strong data-i18n="vehVan">9 人座商務車（4-8 人）</strong>
+                    <span data-i18n="vehVanSub">最受歡迎</span>
+                  </button>
+                  <button type="button" class="vehicle-btn" data-vehicle="vip">
+                    <strong data-i18n="vehVip">VIP Alphard / 豪華中巴</strong>
+                    <span data-i18n="vehVipSub">尊榮旅程</span>
+                  </button>
+                </div>
+              </div>
+            </div>
+
+            <div class="estimator-result">
+              <div>
+                <div class="est-caption" data-i18n="estTotalLabel">預估總費用（含食宿交通參考）：</div>
+                <div class="est-total" id="est-total-price">$3,495 USD</div>
+                <div class="est-sub" id="est-per-pax-price"></div>
+              </div>
+              <button type="button" class="btn btn-gold btn-lg" id="est-wa-btn">
+                <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M.057 24l1.687-6.163c-1.041-1.804-1.588-3.849-1.587-5.946.003-6.556 5.338-11.891 11.893-11.891 3.181.001 6.167 1.24 8.413 3.488 2.245 2.248 3.481 5.236 3.48 8.414-.003 6.557-5.338 11.892-11.893 11.892-1.99-.001-3.951-.5-5.688-1.448l-6.305 1.654zm6.597-3.807c1.676.995 3.276 1.591 5.392 1.592 5.448 0 9.886-4.434 9.889-9.885.002-5.462-4.415-9.89-9.881-9.892-5.452 0-9.887 4.434-9.889 9.884-.001 2.225.651 3.891 1.746 5.634l-.999 3.648 3.742-.981z"/></svg>
+                <span data-i18n="estWaBtn">透過 WhatsApp 詢問此方案</span>
+              </button>
+            </div>
           </div>
-          <h3 class="font-bold text-slate-900 text-lg mb-2">Muslim Tour Guides</h3>
-          <p class="text-xs text-slate-600 leading-relaxed">
-            Professional English, Malay, Indonesian, and Arabic-friendly tour guides who understand Islamic dietary boundaries and customs intimately.
-          </p>
         </div>
       </div>
-    </div>
-  </section>
+    </section>
 
-  <!-- POPULAR DESTINATIONS SHOWCASE -->
-  <section id="destinations" class="py-16 bg-slate-50">
-    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-      <div class="flex flex-col md:flex-row md:items-end justify-between mb-10">
+    <!-- WHY TAIWAN -->
+    <section id="why-taiwan" class="section section-white">
+      <div class="container why-grid reveal">
         <div>
-          <span class="text-xs font-bold uppercase tracking-wider text-sky-700 bg-sky-100/70 px-3 py-1 rounded-full">
-            Explore Taiwan
-          </span>
-          <h2 class="text-3xl font-extrabold text-slate-900 mt-2">Top Muslim-Friendly Destinations</h2>
-          <p class="text-sm text-slate-600 mt-1">From mountain tea retreats to vibrant Halal night markets.</p>
-        </div>
-        <div class="mt-4 md:mt-0 flex gap-2">
-          <span class="text-xs text-slate-500 font-medium">Click on any destination to view details</span>
-        </div>
-      </div>
+          <span class="eyebrow" data-i18n="whyEyebrow">國際肯定</span>
+          <h2 class="section-title" data-i18n="whyTitle">台灣榮獲全球第 2 名穆斯林友善目的地</h2>
+          <p class="section-desc" data-i18n="whyDesc">在 Mastercard-CrescentRating 全球穆斯林旅遊指數（GMTI）中，台灣與新加坡、英國齊名，成為最受歡迎的非伊斯蘭國家旅遊首選。</p>
 
-      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
-        <!-- Card 1: Taipei -->
-        <div class="group bg-white rounded-2xl overflow-hidden shadow-sm hover:shadow-xl transition border border-slate-200">
-          <div class="relative h-56 overflow-hidden">
-            <img src="https://images.unsplash.com/photo-1543158266-0066955047b1?auto=format&fit=crop&w=800&q=80" alt="Taipei" class="w-full h-full object-cover group-hover:scale-105 transition duration-500">
-            <div class="absolute inset-0 bg-gradient-to-t from-slate-950/80 via-transparent to-transparent"></div>
-            <div class="absolute top-3 left-3 flex gap-2">
-              <span class="bg-sky-700/90 text-white text-[11px] font-bold px-2.5 py-1 rounded-full backdrop-blur-sm">
-                2 Historic Mosques
-              </span>
-              <span class="bg-amber-500/90 text-slate-950 text-[11px] font-bold px-2.5 py-1 rounded-full backdrop-blur-sm">
-                120+ Halal Spots
-              </span>
-            </div>
-            <div class="absolute bottom-3 left-4 text-white">
-              <h3 class="text-2xl font-bold">Taipei & Northern Coast</h3>
-              <p class="text-xs text-slate-200">Taipei 101, Taipei Grand Mosque, Jiufen & Shifen</p>
-            </div>
-          </div>
-          <div class="p-5 space-y-3">
-            <p class="text-xs text-slate-600 leading-relaxed">
-              Taiwan's cosmopolitan capital boasts the historic Taipei Grand Mosque, Michelin Bib Gourmand Halal beef noodles, and prayer rooms in Taipei 101 and Main Station.
-            </p>
-            <div class="flex items-center justify-between pt-2 border-t border-slate-100 text-xs">
-              <span class="text-sky-700 font-semibold">Tours: 4 Packages Available</span>
-              <button onclick="filterPackagesByDest('taipei')" class="text-amber-600 font-bold hover:underline">View Tours →</button>
-            </div>
-          </div>
-        </div>
-
-        <!-- Card 2: Taichung & Sun Moon Lake -->
-        <div class="group bg-white rounded-2xl overflow-hidden shadow-sm hover:shadow-xl transition border border-slate-200">
-          <div class="relative h-56 overflow-hidden">
-            <img src="https://images.unsplash.com/photo-1506744038136-46273834b3fb?auto=format&fit=crop&w=800&q=80" alt="Sun Moon Lake" class="w-full h-full object-cover group-hover:scale-105 transition duration-500">
-            <div class="absolute inset-0 bg-gradient-to-t from-slate-950/80 via-transparent to-transparent"></div>
-            <div class="absolute top-3 left-3 flex gap-2">
-              <span class="bg-sky-700/90 text-white text-[11px] font-bold px-2.5 py-1 rounded-full backdrop-blur-sm">
-                Taichung Mosque
-              </span>
-              <span class="bg-amber-500/90 text-slate-950 text-[11px] font-bold px-2.5 py-1 rounded-full backdrop-blur-sm">
-                Scenic Lake Cruise
-              </span>
-            </div>
-            <div class="absolute bottom-3 left-4 text-white">
-              <h3 class="text-2xl font-bold">Taichung & Sun Moon Lake</h3>
-              <p class="text-xs text-slate-200">Emerald alpine lakes, Cingjing Sheep Farm & Floral gardens</p>
-            </div>
-          </div>
-          <div class="p-5 space-y-3">
-            <p class="text-xs text-slate-600 leading-relaxed">
-              Cruise the tranquil waters of Sun Moon Lake with certified Muslim-friendly lakeside dining, visit Cingjing Alpine Sheep Farm, and pray at Taichung Mosque.
-            </p>
-            <div class="flex items-center justify-between pt-2 border-t border-slate-100 text-xs">
-              <span class="text-sky-700 font-semibold">Tours: 3 Packages Available</span>
-              <button onclick="filterPackagesByDest('central')" class="text-amber-600 font-bold hover:underline">View Tours →</button>
-            </div>
-          </div>
-        </div>
-
-        <!-- Card 3: Kaohsiung & Tainan -->
-        <div class="group bg-white rounded-2xl overflow-hidden shadow-sm hover:shadow-xl transition border border-slate-200">
-          <div class="relative h-56 overflow-hidden">
-            <img src="https://images.unsplash.com/photo-1518709268805-4e9042af9f23?auto=format&fit=crop&w=800&q=80" alt="Kaohsiung Harbor" class="w-full h-full object-cover group-hover:scale-105 transition duration-500">
-            <div class="absolute inset-0 bg-gradient-to-t from-slate-950/80 via-transparent to-transparent"></div>
-            <div class="absolute top-3 left-3 flex gap-2">
-              <span class="bg-sky-700/90 text-white text-[11px] font-bold px-2.5 py-1 rounded-full backdrop-blur-sm">
-                Kaohsiung Mosque
-              </span>
-              <span class="bg-amber-500/90 text-slate-950 text-[11px] font-bold px-2.5 py-1 rounded-full backdrop-blur-sm">
-                Tainan Mosque
-              </span>
-            </div>
-            <div class="absolute bottom-3 left-4 text-white">
-              <h3 class="text-2xl font-bold">Kaohsiung & Tainan</h3>
-              <p class="text-xs text-slate-200">Pier 2 Art Center, Great Harbor Bridge & Tainan Heritage</p>
-            </div>
-          </div>
-          <div class="p-5 space-y-3">
-            <p class="text-xs text-slate-600 leading-relaxed">
-              Explore southern Taiwan's maritime charm, historic mosques, world-class Pier 2 Art district, and vibrant halal seafood banquets in Kaohsiung port.
-            </p>
-            <div class="flex items-center justify-between pt-2 border-t border-slate-100 text-xs">
-              <span class="text-sky-700 font-semibold">Tours: 2 Packages Available</span>
-              <button onclick="filterPackagesByDest('south')" class="text-amber-600 font-bold hover:underline">View Tours →</button>
-            </div>
-          </div>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- CURATED TOUR PACKAGES SECTION -->
-  <section id="packages" class="py-20 bg-white">
-    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-      <div class="text-center max-w-3xl mx-auto mb-12">
-        <span class="text-xs font-bold uppercase tracking-wider text-sky-700 bg-sky-50 px-3 py-1 rounded-full border border-sky-100">
-          Featured Itineraries
-        </span>
-        <h2 class="text-3xl sm:text-4xl font-extrabold text-slate-900 mt-3">Tailored Muslim Tour Packages</h2>
-        <p class="text-sm sm:text-base text-slate-600 mt-2">
-          Handcrafted by local Muslim travel specialists. Includes verified Halal meals, 4-5 star Muslim-friendly accommodations, private transport, and entrance tickets.
-        </p>
-
-        <!-- Package Filter Pills -->
-        <div class="flex flex-wrap justify-center gap-2 mt-6">
-          <button onclick="filterPackageList('all')" class="pkg-filter-btn px-4 py-2 rounded-full text-xs font-bold transition bg-sky-600 text-white shadow-sm" data-filter="all">All Packages</button>
-          <button onclick="filterPackageList('4d3n')" class="pkg-filter-btn px-4 py-2 rounded-full text-xs font-bold transition bg-slate-100 text-slate-700 hover:bg-slate-200" data-filter="4d3n">4D3N Quick Getaways</button>
-          <button onclick="filterPackageList('5d4n')" class="pkg-filter-btn px-4 py-2 rounded-full text-xs font-bold transition bg-slate-100 text-slate-700 hover:bg-slate-200" data-filter="5d4n">5D4N Scenic Highlights</button>
-          <button onclick="filterPackageList('7d6n')" class="pkg-filter-btn px-4 py-2 rounded-full text-xs font-bold transition bg-slate-100 text-slate-700 hover:bg-slate-200" data-filter="7d6n">7D6N Grand Island Tour</button>
-          <button onclick="filterPackageList('family')" class="pkg-filter-btn px-4 py-2 rounded-full text-xs font-bold transition bg-slate-100 text-slate-700 hover:bg-slate-200" data-filter="family">Family & Kids</button>
-        </div>
-      </div>
-
-      <!-- Packages Grid -->
-      <div id="packages-grid" class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
-        
-        <!-- Package 1: 4D3N Taipei Northern Charm -->
-        <div class="pkg-card bg-white rounded-2xl border border-slate-200 shadow-sm hover:shadow-xl transition flex flex-col overflow-hidden" data-category="4d3n taipei">
-          <div class="relative h-52">
-            <img src="https://images.unsplash.com/photo-1543158266-0066955047b1?auto=format&fit=crop&w=800&q=80" alt="Taipei Package" class="w-full h-full object-cover">
-            <div class="absolute top-3 right-3 bg-amber-400 text-slate-950 font-extrabold text-xs px-2.5 py-1 rounded-full shadow">
-              Most Popular
-            </div>
-            <div class="absolute bottom-3 left-3 bg-black/60 backdrop-blur-sm text-white text-xs px-2.5 py-1 rounded-md">
-              4 Days / 3 Nights
-            </div>
-          </div>
-          <div class="p-6 flex-1 flex flex-col justify-between">
-            <div class="space-y-3">
-              <div class="flex items-baseline justify-between">
-                <h3 class="text-xl font-bold text-slate-900">Taipei & Northern Wonders</h3>
-                <div class="text-right">
-                  <span class="text-xs text-slate-400 block">from</span>
-                  <span class="text-xl font-black text-sky-700 pkg-price" data-usd="599">$599</span>
-                  <span class="text-xs text-slate-500">/pax</span>
-                </div>
-              </div>
-              <p class="text-xs text-slate-600 line-clamp-2">
-                Taipei 101 observatory, Taipei Grand Mosque, Jiufen Old Street lantern village, Shifen sky lantern, and Michelin Halal Beef Noodles.
-              </p>
-              <div class="space-y-1.5 pt-2 text-xs text-slate-700 border-t border-slate-100">
-                <div class="flex items-center gap-2">
-                  <svg class="w-4 h-4 text-sky-600" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/></svg>
-                  <span><strong>Mosque Stop:</strong> Taipei Grand Mosque for Friday Jumu'ah</span>
-                </div>
-                <div class="flex items-center gap-2">
-                  <svg class="w-4 h-4 text-sky-600" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/></svg>
-                  <span><strong>Meals:</strong> 100% Certified CMA Halal Restaurants</span>
-                </div>
-                <div class="flex items-center gap-2">
-                  <svg class="w-4 h-4 text-sky-600" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/></svg>
-                  <span><strong>Hotel:</strong> 4★ Hotel with Qibla & Bidet washlet</span>
-                </div>
-              </div>
-            </div>
-            <div class="pt-5 mt-4 border-t border-slate-100 flex gap-2">
-              <button onclick="openBookingModal('4D3N Taipei & Northern Wonders')" class="flex-1 bg-sky-600 hover:bg-sky-700 text-white font-bold py-2.5 rounded-xl text-xs transition text-center">
-                Book This Tour
-              </button>
-              <button onclick="showItineraryDetail('taipei4d')" class="px-3 py-2.5 border border-slate-200 hover:bg-slate-50 rounded-xl text-xs font-semibold text-slate-700">
-                Itinerary
-              </button>
-            </div>
-          </div>
-        </div>
-
-        <!-- Package 2: 5D4N Scenic Central & Sun Moon Lake -->
-        <div class="pkg-card bg-white rounded-2xl border border-slate-200 shadow-sm hover:shadow-xl transition flex flex-col overflow-hidden" data-category="5d4n central family">
-          <div class="relative h-52">
-            <img src="https://images.unsplash.com/photo-1506744038136-46273834b3fb?auto=format&fit=crop&w=800&q=80" alt="Sun Moon Lake Package" class="w-full h-full object-cover">
-            <div class="absolute top-3 right-3 bg-sky-600 text-white font-extrabold text-xs px-2.5 py-1 rounded-full shadow">
-              Nature & Scenic
-            </div>
-            <div class="absolute bottom-3 left-3 bg-black/60 backdrop-blur-sm text-white text-xs px-2.5 py-1 rounded-md">
-              5 Days / 4 Nights
-            </div>
-          </div>
-          <div class="p-6 flex-1 flex flex-col justify-between">
-            <div class="space-y-3">
-              <div class="flex items-baseline justify-between">
-                <h3 class="text-xl font-bold text-slate-900">Alpine Lakes & Floral Bliss</h3>
-                <div class="text-right">
-                  <span class="text-xs text-slate-400 block">from</span>
-                  <span class="text-xl font-black text-sky-700 pkg-price" data-usd="789">$789</span>
-                  <span class="text-xs text-slate-500">/pax</span>
-                </div>
-              </div>
-              <p class="text-xs text-slate-600 line-clamp-2">
-                Taipei + Sun Moon Lake electric yacht cruise, Cingjing Sheep Farm alpine pastures, Taichung Mosque, and Gaomei Wetland sunset.
-              </p>
-              <div class="space-y-1.5 pt-2 text-xs text-slate-700 border-t border-slate-100">
-                <div class="flex items-center gap-2">
-                  <svg class="w-4 h-4 text-sky-600" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/></svg>
-                  <span><strong>Mosque Stop:</strong> Taichung Mosque & Taipei Mosque</span>
-                </div>
-                <div class="flex items-center gap-2">
-                  <svg class="w-4 h-4 text-sky-600" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/></svg>
-                  <span><strong>Meals:</strong> Certified Halal Lakeside & Farm dining</span>
-                </div>
-                <div class="flex items-center gap-2">
-                  <svg class="w-4 h-4 text-sky-600" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/></svg>
-                  <span><strong>Transport:</strong> Private air-conditioned chartered MPV</span>
-                </div>
-              </div>
-            </div>
-            <div class="pt-5 mt-4 border-t border-slate-100 flex gap-2">
-              <button onclick="openBookingModal('5D4N Alpine Lakes & Floral Bliss')" class="flex-1 bg-sky-600 hover:bg-sky-700 text-white font-bold py-2.5 rounded-xl text-xs transition text-center">
-                Book This Tour
-              </button>
-              <button onclick="showItineraryDetail('central5d')" class="px-3 py-2.5 border border-slate-200 hover:bg-slate-50 rounded-xl text-xs font-semibold text-slate-700">
-                Itinerary
-              </button>
-            </div>
-          </div>
-        </div>
-
-        <!-- Package 3: 7D6N Grand Taiwan Halal Discovery -->
-        <div class="pkg-card bg-white rounded-2xl border border-slate-200 shadow-sm hover:shadow-xl transition flex flex-col overflow-hidden" data-category="7d6n all">
-          <div class="relative h-52">
-            <img src="https://images.unsplash.com/photo-1518709268805-4e9042af9f23?auto=format&fit=crop&w=800&q=80" alt="Grand Taiwan" class="w-full h-full object-cover">
-            <div class="absolute top-3 right-3 bg-purple-700 text-white font-extrabold text-xs px-2.5 py-1 rounded-full shadow">
-              Ultimate Experience
-            </div>
-            <div class="absolute bottom-3 left-3 bg-black/60 backdrop-blur-sm text-white text-xs px-2.5 py-1 rounded-md">
-              7 Days / 6 Nights
-            </div>
-          </div>
-          <div class="p-6 flex-1 flex flex-col justify-between">
-            <div class="space-y-3">
-              <div class="flex items-baseline justify-between">
-                <h3 class="text-xl font-bold text-slate-900">Grand Island Halal Circuit</h3>
-                <div class="text-right">
-                  <span class="text-xs text-slate-400 block">from</span>
-                  <span class="text-xl font-black text-sky-700 pkg-price" data-usd="1199">$1,199</span>
-                  <span class="text-xs text-slate-500">/pax</span>
-                </div>
-              </div>
-              <p class="text-xs text-slate-600 line-clamp-2">
-                Taipei → Taichung → Alishan cloud sunrise → Tainan ancient temples & mosque → Kaohsiung port & Halal seafood market.
-              </p>
-              <div class="space-y-1.5 pt-2 text-xs text-slate-700 border-t border-slate-100">
-                <div class="flex items-center gap-2">
-                  <svg class="w-4 h-4 text-sky-600" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/></svg>
-                  <span><strong>Mosque Tour:</strong> 4 Major Mosques included</span>
-                </div>
-                <div class="flex items-center gap-2">
-                  <svg class="w-4 h-4 text-sky-600" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/></svg>
-                  <span><strong>Train:</strong> High-Speed Bullet Rail Experience</span>
-                </div>
-                <div class="flex items-center gap-2">
-                  <svg class="w-4 h-4 text-sky-600" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/></svg>
-                  <span><strong>Hotels:</strong> 5★ Muslim-Friendly Resorts</span>
-                </div>
-              </div>
-            </div>
-            <div class="pt-5 mt-4 border-t border-slate-100 flex gap-2">
-              <button onclick="openBookingModal('7D6N Grand Island Halal Circuit')" class="flex-1 bg-sky-600 hover:bg-sky-700 text-white font-bold py-2.5 rounded-xl text-xs transition text-center">
-                Book This Tour
-              </button>
-              <button onclick="showItineraryDetail('grand7d')" class="px-3 py-2.5 border border-slate-200 hover:bg-slate-50 rounded-xl text-xs font-semibold text-slate-700">
-                Itinerary
-              </button>
-            </div>
-          </div>
-        </div>
-
-        <!-- Package 4: 4D3N Family & Theme Park Fun -->
-        <div class="pkg-card bg-white rounded-2xl border border-slate-200 shadow-sm hover:shadow-xl transition flex flex-col overflow-hidden" data-category="4d3n family">
-          <div class="relative h-52">
-            <img src="https://images.unsplash.com/photo-1513836279014-a89f7a76ae86?auto=format&fit=crop&w=800&q=80" alt="Family Package" class="w-full h-full object-cover">
-            <div class="absolute top-3 right-3 bg-amber-500 text-slate-900 font-extrabold text-xs px-2.5 py-1 rounded-full shadow">
-              Kid Friendly
-            </div>
-            <div class="absolute bottom-3 left-3 bg-black/60 backdrop-blur-sm text-white text-xs px-2.5 py-1 rounded-md">
-              4 Days / 3 Nights
-            </div>
-          </div>
-          <div class="p-6 flex-1 flex flex-col justify-between">
-            <div class="space-y-3">
-              <div class="flex items-baseline justify-between">
-                <h3 class="text-xl font-bold text-slate-900">Family Fun & Culture Trail</h3>
-                <div class="text-right">
-                  <span class="text-xs text-slate-400 block">from</span>
-                  <span class="text-xl font-black text-sky-700 pkg-price" data-usd="649">$649</span>
-                  <span class="text-xs text-slate-500">/pax</span>
-                </div>
-              </div>
-              <p class="text-xs text-slate-600 line-clamp-2">
-                Leofoo Village Theme Park & Safari, Taipei Zoo Panda Pavilion, DIY Halal Pineapple cake baking workshop, and Longgang Muslim village.
-              </p>
-              <div class="space-y-1.5 pt-2 text-xs text-slate-700 border-t border-slate-100">
-                <div class="flex items-center gap-2">
-                  <svg class="w-4 h-4 text-sky-600" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/></svg>
-                  <span><strong>Special:</strong> Certified Halal DIY Bakery Experience</span>
-                </div>
-                <div class="flex items-center gap-2">
-                  <svg class="w-4 h-4 text-sky-600" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/></svg>
-                  <span><strong>Mosque Stop:</strong> Longgang Mosque in Taoyuan</span>
-                </div>
-                <div class="flex items-center gap-2">
-                  <svg class="w-4 h-4 text-sky-600" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/></svg>
-                  <span><strong>Transport:</strong> Spacious Family Van with Child Seats</span>
-                </div>
-              </div>
-            </div>
-            <div class="pt-5 mt-4 border-t border-slate-100 flex gap-2">
-              <button onclick="openBookingModal('4D3N Family Fun & Culture Trail')" class="flex-1 bg-sky-600 hover:bg-sky-700 text-white font-bold py-2.5 rounded-xl text-xs transition text-center">
-                Book This Tour
-              </button>
-              <button onclick="showItineraryDetail('family4d')" class="px-3 py-2.5 border border-slate-200 hover:bg-slate-50 rounded-xl text-xs font-semibold text-slate-700">
-                Itinerary
-              </button>
-            </div>
-          </div>
-        </div>
-
-        <!-- Package 5: 6D5N Alishan Mountain & Tea Forest Retreat -->
-        <div class="pkg-card bg-white rounded-2xl border border-slate-200 shadow-sm hover:shadow-xl transition flex flex-col overflow-hidden" data-category="5d4n central">
-          <div class="relative h-52">
-            <img src="https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?auto=format&fit=crop&w=800&q=80" alt="Alishan Package" class="w-full h-full object-cover">
-            <div class="absolute top-3 right-3 bg-cyan-600 text-white font-extrabold text-xs px-2.5 py-1 rounded-full shadow">
-              Alpine Retreat
-            </div>
-            <div class="absolute bottom-3 left-3 bg-black/60 backdrop-blur-sm text-white text-xs px-2.5 py-1 rounded-md">
-              6 Days / 5 Nights
-            </div>
-          </div>
-          <div class="p-6 flex-1 flex flex-col justify-between">
-            <div class="space-y-3">
-              <div class="flex items-baseline justify-between">
-                <h3 class="text-xl font-bold text-slate-900">Alishan Mist & High Mountain Tea</h3>
-                <div class="text-right">
-                  <span class="text-xs text-slate-400 block">from</span>
-                  <span class="text-xl font-black text-sky-700 pkg-price" data-usd="949">$949</span>
-                  <span class="text-xs text-slate-500">/pax</span>
-                </div>
-              </div>
-              <p class="text-xs text-slate-600 line-clamp-2">
-                Ancient giant cypress forests, historic mountain forestry train, sacred Alishan sunrise over clouds, and Halal-certified Oolong tea tasting.
-              </p>
-              <div class="space-y-1.5 pt-2 text-xs text-slate-700 border-t border-slate-100">
-                <div class="flex items-center gap-2">
-                  <svg class="w-4 h-4 text-sky-600" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/></svg>
-                  <span><strong>Prayer Rooms:</strong> Alishan National Scenic Visitor Center</span>
-                </div>
-                <div class="flex items-center gap-2">
-                  <svg class="w-4 h-4 text-sky-600" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/></svg>
-                  <span><strong>Meals:</strong> High Mountain Halal certified seasonal cuisine</span>
-                </div>
-                <div class="flex items-center gap-2">
-                  <svg class="w-4 h-4 text-sky-600" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/></svg>
-                  <span><strong>Stays:</strong> Verified Muslim-friendly mountain lodge</span>
-                </div>
-              </div>
-            </div>
-            <div class="pt-5 mt-4 border-t border-slate-100 flex gap-2">
-              <button onclick="openBookingModal('6D5N Alishan Mist & Tea Retreat')" class="flex-1 bg-sky-600 hover:bg-sky-700 text-white font-bold py-2.5 rounded-xl text-xs transition text-center">
-                Book This Tour
-              </button>
-              <button onclick="showItineraryDetail('alishan6d')" class="px-3 py-2.5 border border-slate-200 hover:bg-slate-50 rounded-xl text-xs font-semibold text-slate-700">
-                Itinerary
-              </button>
-            </div>
-          </div>
-        </div>
-
-        <!-- Package 6: Custom VIP Charter (Oceanic Blue Glassmorphism) -->
-        <div class="pkg-card bg-gradient-to-br from-sky-900 to-sky-950 text-white rounded-2xl p-6 shadow-lg flex flex-col justify-between border border-sky-700">
-          <div class="space-y-4">
-            <span class="inline-block bg-amber-400 text-slate-950 text-xs font-black px-3 py-1 rounded-full uppercase tracking-wider">
-              100% Flexible
-            </span>
-            <h3 class="text-2xl font-extrabold text-white">Need a Tailored Halal Private Charter?</h3>
-            <p class="text-xs text-sky-100 leading-relaxed">
-              Design your own route, pick your preferred departure dates, choose 3★, 4★, or 5★ luxury hotels, and travel in a dedicated private Mercedes / Alphard van with a dedicated Muslim driver.
-            </p>
-            <ul class="text-xs space-y-2 text-sky-200">
-              <li class="flex items-center gap-2">✓ Custom daily prayer schedule</li>
-              <li class="flex items-center gap-2">✓ Stop anywhere for shopping or coffee</li>
-              <li class="flex items-center gap-2">✓ Wheelchair & elderly accessible vehicles</li>
-              <li class="flex items-center gap-2">✓ Direct hotel pick-up & drop-off</li>
-            </ul>
-          </div>
-
-          <div class="pt-6 mt-6 border-t border-sky-800/80">
-            <button onclick="openBookingModal('Custom Tailored VIP Charter')" class="w-full bg-amber-400 hover:bg-amber-300 text-slate-950 font-bold py-3 rounded-xl text-xs transition shadow-md">
-              Request Free Custom Quote
-            </button>
-          </div>
-        </div>
-
-      </div>
-    </div>
-  </section>
-
-  <!-- INTERACTIVE HALAL DIRECTORY & MOSQUE FINDER -->
-  <section id="directory" class="py-20 bg-sky-50/50 border-y border-sky-100">
-    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-      <div class="text-center max-w-3xl mx-auto mb-10">
-        <span class="text-xs font-bold uppercase tracking-wider text-sky-700 bg-sky-100/80 px-3 py-1 rounded-full">
-          Halal Travel Directory
-        </span>
-        <h2 class="text-3xl font-extrabold text-slate-900 mt-3">Mosques, Halal Gastronomy & Amenities</h2>
-        <p class="text-sm text-slate-600 mt-2">
-          Discover Taiwan’s thriving Muslim heritage, from landmark mosques to mouth-watering Halal certified beef noodles.
-        </p>
-
-        <!-- Directory Tab Nav -->
-        <div class="flex justify-center gap-2 mt-6 overflow-x-auto no-scrollbar py-1">
-          <button onclick="switchDirectoryTab('mosques')" id="tab-btn-mosques" class="dir-tab-btn px-4 py-2 rounded-xl text-xs font-bold transition bg-sky-600 text-white shadow-sm">
-            🕌 Historic Mosques (11)
-          </button>
-          <button onclick="switchDirectoryTab('food')" id="tab-btn-food" class="dir-tab-btn px-4 py-2 rounded-xl text-xs font-bold transition bg-white text-slate-700 border border-slate-200 hover:bg-slate-50">
-            🍜 Certified Halal Eateries
-          </button>
-          <button onclick="switchDirectoryTab('prayer-rooms')" id="tab-btn-prayer-rooms" class="dir-tab-btn px-4 py-2 rounded-xl text-xs font-bold transition bg-white text-slate-700 border border-slate-200 hover:bg-slate-50">
-            🧭 Airport & Station Mushollas
-          </button>
-          <button onclick="switchDirectoryTab('cert-guide')" id="tab-btn-cert-guide" class="dir-tab-btn px-4 py-2 rounded-xl text-xs font-bold transition bg-white text-slate-700 border border-slate-200 hover:bg-slate-50">
-            📜 Certification Symbols Guide
-          </button>
-        </div>
-      </div>
-
-      <!-- Tab Content Area -->
-      <div id="dir-content-area" class="mt-8">
-
-        <!-- TAB 1: MOSQUES -->
-        <div id="tab-content-mosques" class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
-          <!-- Mosque 1 -->
-          <div class="bg-white rounded-2xl p-6 shadow-sm border border-slate-200 hover:shadow-md transition">
-            <div class="flex items-start justify-between">
+          <div class="why-list">
+            <div class="why-item">
+              <div class="why-num">1</div>
               <div>
-                <span class="bg-sky-100 text-sky-800 text-[11px] font-bold px-2.5 py-0.5 rounded-full">Daan, Taipei</span>
-                <h4 class="text-lg font-bold text-slate-900 mt-2">Taipei Grand Mosque (台北清真大寺)</h4>
+                <h4 data-i18n="why1Title">治安優良、環境安全潔淨</h4>
+                <p data-i18n="why1Desc">台灣犯罪率極低、大眾運輸準點乾淨，無論親子家庭或女性穆斯林旅客皆能安心自由行。</p>
               </div>
-              <span class="text-2xl">🕌</span>
             </div>
-            <p class="text-xs text-slate-600 mt-2 leading-relaxed">
-              Taiwan's most historic and prestigious mosque, designed with Byzantine-Ottoman architecture and copper domes. Accommodates 1,000+ worshippers for Friday Jumu'ah prayer.
-            </p>
-            <div class="mt-4 pt-3 border-t border-slate-100 text-xs text-slate-500 space-y-1">
-              <p>📍 <strong>Address:</strong> No. 62, Sec. 2, Xinsheng S. Rd, Daan District, Taipei</p>
-              <p>🚇 <strong>Nearest MRT:</strong> Daan Park Station (Exit 2)</p>
-            </div>
-          </div>
-
-          <!-- Mosque 2 -->
-          <div class="bg-white rounded-2xl p-6 shadow-sm border border-slate-200 hover:shadow-md transition">
-            <div class="flex items-start justify-between">
+            <div class="why-item">
+              <div class="why-num">2</div>
               <div>
-                <span class="bg-sky-100 text-sky-800 text-[11px] font-bold px-2.5 py-0.5 rounded-full">Zhongzheng, Taipei</span>
-                <h4 class="text-lg font-bold text-slate-900 mt-2">Taipei Cultural Mosque (台北文化清真寺)</h4>
+                <h4 data-i18n="why2Title">免治馬桶與淨下設施普及</h4>
+                <p data-i18n="why2Desc">機場、高鐵站、百貨公司與星級飯店普遍配備免治馬桶或沖洗設備，讓日常清潔與小淨更便利。</p>
               </div>
-              <span class="text-2xl">🕌</span>
             </div>
-            <p class="text-xs text-slate-600 mt-2 leading-relaxed">
-              Founded in 1950, a five-story Islamic community center near National Taiwan University. Active daily prayers, library, and Halal information desk.
-            </p>
-            <div class="mt-4 pt-3 border-t border-slate-100 text-xs text-slate-500 space-y-1">
-              <p>📍 <strong>Address:</strong> No. 3, Ln. 25, Sec. 1, Xinhai Rd, Zhongzheng Dist, Taipei</p>
-              <p>🚇 <strong>Nearest MRT:</strong> Taipower Building Station</p>
-            </div>
-          </div>
-
-          <!-- Mosque 3 -->
-          <div class="bg-white rounded-2xl p-6 shadow-sm border border-slate-200 hover:shadow-md transition">
-            <div class="flex items-start justify-between">
+            <div class="why-item">
+              <div class="why-num">3</div>
               <div>
-                <span class="bg-sky-100 text-sky-800 text-[11px] font-bold px-2.5 py-0.5 rounded-full">Taichung</span>
-                <h4 class="text-lg font-bold text-slate-900 mt-2">Taichung Mosque (台中清真寺)</h4>
-              </div>
-              <span class="text-2xl">🕌</span>
-            </div>
-            <p class="text-xs text-slate-600 mt-2 leading-relaxed">
-              The heart of Islam in Central Taiwan, featuring a distinct minaret, spacious prayer halls, ablution facilities, and certified halal restaurant next door.
-            </p>
-            <div class="mt-4 pt-3 border-t border-slate-100 text-xs text-slate-500 space-y-1">
-              <p>📍 <strong>Address:</strong> No. 457, Dadun S. Rd, Nantun District, Taichung</p>
-              <p>🚌 <strong>Transport:</strong> 15 mins by taxi from Taichung HSR Station</p>
-            </div>
-          </div>
-
-          <!-- Mosque 4 -->
-          <div class="bg-white rounded-2xl p-6 shadow-sm border border-slate-200 hover:shadow-md transition">
-            <div class="flex items-start justify-between">
-              <div>
-                <span class="bg-sky-100 text-sky-800 text-[11px] font-bold px-2.5 py-0.5 rounded-full">Kaohsiung</span>
-                <h4 class="text-lg font-bold text-slate-900 mt-2">Kaohsiung Mosque (高雄清真寺)</h4>
-              </div>
-              <span class="text-2xl">🕌</span>
-            </div>
-            <p class="text-xs text-slate-600 mt-2 leading-relaxed">
-              A serene Middle Eastern-style mosque with a towering minaret and emerald green domes, serving Southern Taiwan’s Muslim community with Friday prayers.
-            </p>
-            <div class="mt-4 pt-3 border-t border-slate-100 text-xs text-slate-500 space-y-1">
-              <p>📍 <strong>Address:</strong> No. 11, Jianjun Rd, Lingya District, Kaohsiung</p>
-              <p>🚇 <strong>Nearest MRT:</strong> Weiwuying Station (Orange Line)</p>
-            </div>
-          </div>
-
-          <!-- Mosque 5 -->
-          <div class="bg-white rounded-2xl p-6 shadow-sm border border-slate-200 hover:shadow-md transition">
-            <div class="flex items-start justify-between">
-              <div>
-                <span class="bg-sky-100 text-sky-800 text-[11px] font-bold px-2.5 py-0.5 rounded-full">Taoyuan</span>
-                <h4 class="text-lg font-bold text-slate-900 mt-2">Longgang Mosque (中壢龍岡清真寺)</h4>
-              </div>
-              <span class="text-2xl">🕌</span>
-            </div>
-            <p class="text-xs text-slate-600 mt-2 leading-relaxed">
-              Surrounded by Taiwan’s famous Yunnan-Burmese Muslim culinary street, known for handmade Halal Yunnan flat rice noodles and samosas.
-            </p>
-            <div class="mt-4 pt-3 border-t border-slate-100 text-xs text-slate-500 space-y-1">
-              <p>📍 <strong>Address:</strong> No. 320, Longdong Rd, Zhongli District, Taoyuan</p>
-              <p>🍜 <strong>Must Try:</strong> Halal Yunnan MiGan (Rice Noodles)</p>
-            </div>
-          </div>
-
-          <!-- Mosque 6 -->
-          <div class="bg-white rounded-2xl p-6 shadow-sm border border-slate-200 hover:shadow-md transition">
-            <div class="flex items-start justify-between">
-              <div>
-                <span class="bg-sky-100 text-sky-800 text-[11px] font-bold px-2.5 py-0.5 rounded-full">Tainan</span>
-                <h4 class="text-lg font-bold text-slate-900 mt-2">Tainan Mosque (台南清真寺)</h4>
-              </div>
-              <span class="text-2xl">🕌</span>
-            </div>
-            <p class="text-xs text-slate-600 mt-2 leading-relaxed">
-              Serving the cultural capital of Taiwan with clean ablution facilities, prayer hall, and welcoming local community for visiting international travelers.
-            </p>
-            <div class="mt-4 pt-3 border-t border-slate-100 text-xs text-slate-500 space-y-1">
-              <p>📍 <strong>Address:</strong> No. 12, Ln. 77, Zhonghua E. Rd, East District, Tainan</p>
-              <p>🏛️ <strong>Nearby:</strong> 15 mins to Chimei Museum & Anping Old Fort</p>
-            </div>
-          </div>
-        </div>
-
-        <!-- TAB 2: HALAL FOOD -->
-        <div id="tab-content-food" class="hidden grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
-          <!-- Food 1 -->
-          <div class="bg-white rounded-2xl p-6 shadow-sm border border-slate-200">
-            <span class="bg-amber-100 text-amber-800 text-[11px] font-bold px-2.5 py-0.5 rounded-full">Michelin Bib Gourmand</span>
-            <h4 class="text-lg font-bold text-slate-900 mt-2">Halal Chinese Beef Noodles (清真中國牛肉麵食館)</h4>
-            <p class="text-xs text-slate-600 mt-2 leading-relaxed">
-              Famous for over 60 years! Slow-braised tender halal beef flank, hand-pulled noodles, and crispy scallion beef rolls. 100% Halal certified by CMA.
-            </p>
-            <p class="text-xs text-sky-700 font-semibold mt-3">📍 Yanji St, Daan Dist, Taipei (Near MRT Sun Yat-Sen Memorial Hall)</p>
-          </div>
-
-          <!-- Food 2 -->
-          <div class="bg-white rounded-2xl p-6 shadow-sm border border-slate-200">
-            <span class="bg-sky-100 text-sky-800 text-[11px] font-bold px-2.5 py-0.5 rounded-full">Iconic Taiwanese Street Food</span>
-            <h4 class="text-lg font-bold text-slate-900 mt-2">Chang's Halal Beef Noodles (張家清真牛肉麵)</h4>
-            <p class="text-xs text-slate-600 mt-2 leading-relaxed">
-              Beloved by Muslim locals and travelers alike for rich clear-broth beef soup, savory steamed beef dumplings, and spicy chili sauce.
-            </p>
-            <p class="text-xs text-sky-700 font-semibold mt-3">📍 Yanping S. Rd, Zhongzheng Dist, Taipei (Near Ximending)</p>
-          </div>
-
-          <!-- Food 3 -->
-          <div class="bg-white rounded-2xl p-6 shadow-sm border border-slate-200">
-            <span class="bg-amber-100 text-amber-800 text-[11px] font-bold px-2.5 py-0.5 rounded-full">Certified Halal Bakery</span>
-            <h4 class="text-lg font-bold text-slate-900 mt-2">Kuo Yuan Ye Halal Pineapple Cakes (郭元益)</h4>
-            <p class="text-xs text-slate-600 mt-2 leading-relaxed">
-              Taiwan's most legendary confectionery, offering official Halal-certified buttery golden pineapple pastries — the quintessential Taiwanese souvenir!
-            </p>
-            <p class="text-xs text-sky-700 font-semibold mt-3">📍 Shilin District, Taipei & Outlets Island-wide</p>
-          </div>
-
-          <!-- Food 4 -->
-          <div class="bg-white rounded-2xl p-6 shadow-sm border border-slate-200">
-            <span class="bg-sky-100 text-sky-800 text-[11px] font-bold px-2.5 py-0.5 rounded-full">Halal Night Market Stall</span>
-            <h4 class="text-lg font-bold text-slate-900 mt-2">Raohe Night Market Halal Beef & Chicken Stalls</h4>
-            <p class="text-xs text-slate-600 mt-2 leading-relaxed">
-              Enjoy Taiwan’s vibrant night market street atmosphere with certified Halal stalls serving Taiwanese fried chicken, barbecue beef skewers, and fruit smoothies.
-            </p>
-            <p class="text-xs text-sky-700 font-semibold mt-3">📍 Raohe Street, Songshan District, Taipei</p>
-          </div>
-
-          <!-- Food 5 -->
-          <div class="bg-white rounded-2xl p-6 shadow-sm border border-slate-200">
-            <span class="bg-amber-100 text-amber-800 text-[11px] font-bold px-2.5 py-0.5 rounded-full">Muslim-Friendly Seafood</span>
-            <h4 class="text-lg font-bold text-slate-900 mt-2">Keelung Miaokou & Yehliu Harbor Fresh Seafood</h4>
-            <p class="text-xs text-slate-600 mt-2 leading-relaxed">
-              Live wild-caught grouper, tiger prawns, and squid prepared in dedicated clean woks without pork lard or cooking wine upon request.
-            </p>
-            <p class="text-xs text-sky-700 font-semibold mt-3">📍 Northern Coastline Scenic Area</p>
-          </div>
-
-          <!-- Food 6 -->
-          <div class="bg-white rounded-2xl p-6 shadow-sm border border-slate-200">
-            <span class="bg-sky-100 text-sky-800 text-[11px] font-bold px-2.5 py-0.5 rounded-full">Dessert & Drinks</span>
-            <h4 class="text-lg font-bold text-slate-900 mt-2">Authentic Boba Milk Tea & Mango Shaved Ice</h4>
-            <p class="text-xs text-slate-600 mt-2 leading-relaxed">
-              Made with 100% plant-based tapioca pearls, fresh brown sugar, pure Taiwanese milk, and mountain-grown fresh mangoes. Naturally vegetarian/alcohol-free.
-            </p>
-            <p class="text-xs text-sky-700 font-semibold mt-3">📍 Available throughout all our tour routes</p>
-          </div>
-        </div>
-
-        <!-- TAB 3: PRAYER ROOMS -->
-        <div id="tab-content-prayer-rooms" class="hidden grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
-          <div class="bg-white rounded-2xl p-6 shadow-sm border border-slate-200">
-            <h4 class="text-lg font-bold text-slate-900">Taoyuan International Airport (TPE)</h4>
-            <p class="text-xs text-slate-600 mt-2">
-              Dedicated Muslim prayer rooms with separate male/female ablution spaces in Terminal 1 (Departure & Arrival) and Terminal 2 (Departure Level).
-            </p>
-          </div>
-          <div class="bg-white rounded-2xl p-6 shadow-sm border border-slate-200">
-            <h4 class="text-lg font-bold text-slate-900">Taipei Main Station (TRA & HSR)</h4>
-            <p class="text-xs text-slate-600 mt-2">
-              Located on the B1 level near the High-Speed Rail gates. Equipped with Qibla compass, prayer rugs, clean wudu sinks, and Quran copies.
-            </p>
-          </div>
-          <div class="bg-white rounded-2xl p-6 shadow-sm border border-slate-200">
-            <h4 class="text-lg font-bold text-slate-900">Taipei 101 Observatory (89th Floor)</h4>
-            <p class="text-xs text-slate-600 mt-2">
-              Taiwan's highest prayer facility! Pray overlooking the entire Taipei basin in a tranquil, climate-controlled designated room.
-            </p>
-          </div>
-          <div class="bg-white rounded-2xl p-6 shadow-sm border border-slate-200">
-            <h4 class="text-lg font-bold text-slate-900">High Speed Rail (HSR) Stations</h4>
-            <p class="text-xs text-slate-600 mt-2">
-              Taichung HSR Station, Chiayi HSR Station, and Zuoying (Kaohsiung) HSR Station all feature dedicated Muslim prayer facilities.
-            </p>
-          </div>
-          <div class="bg-white rounded-2xl p-6 shadow-sm border border-slate-200">
-            <h4 class="text-lg font-bold text-slate-900">National Scenic Area Visitor Centers</h4>
-            <p class="text-xs text-slate-600 mt-2">
-              Sun Moon Lake Xiangshan Visitor Center, Alishan Visitor Center, and Yehliu Geopark have prayer rooms with wudu amenities.
-            </p>
-          </div>
-          <div class="bg-white rounded-2xl p-6 shadow-sm border border-slate-200">
-            <h4 class="text-lg font-bold text-slate-900">National Palace Museum</h4>
-            <p class="text-xs text-slate-600 mt-2">
-              Visitor service center provides a dedicated quiet prayer room and Muslim-friendly certified cafe on-site.
-            </p>
-          </div>
-        </div>
-
-        <!-- TAB 4: CERTIFICATION GUIDE -->
-        <div id="tab-content-cert-guide" class="hidden">
-          <div class="bg-white rounded-2xl p-8 border border-slate-200 shadow-sm max-w-4xl mx-auto space-y-6">
-            <h4 class="text-xl font-bold text-slate-900">Understanding Taiwan's Official Halal Certification System</h4>
-            <p class="text-xs text-slate-600 leading-relaxed">
-              Taiwan's Tourism Administration collaborates closely with the <strong>Chinese Muslim Association (CMA)</strong> and the <strong>Taiwan Halal Integrity Development Association (THIDA)</strong> to establish clear, trustworthy certification tiers.
-            </p>
-
-            <div class="grid sm:grid-cols-3 gap-6 pt-4">
-              <div class="p-5 rounded-xl border border-sky-200 bg-sky-50/50">
-                <div class="font-extrabold text-sm text-sky-900 mb-1">1. Halal Restaurant (HR)</div>
-                <div class="text-[11px] text-sky-700 font-semibold mb-2">Owned & Operated by Muslims</div>
-                <p class="text-xs text-slate-600">
-                  Entire premises and kitchen are strictly 100% Halal. No pork, pork derivatives, or alcoholic beverages on the premises.
-                </p>
-              </div>
-
-              <div class="p-5 rounded-xl border border-amber-200 bg-amber-50/50">
-                <div class="font-extrabold text-sm text-amber-900 mb-1">2. Muslim-Friendly Restaurant (MFR)</div>
-                <div class="text-[11px] text-amber-700 font-semibold mb-2">Non-Muslim Owned, Segregated Kitchen</div>
-                <p class="text-xs text-slate-600">
-                  Certified dedicated Halal cooking equipment, separate tableware, certified halal meat suppliers, and no pork or alcohol in certified dishes.
-                </p>
-              </div>
-
-              <div class="p-5 rounded-xl border border-cyan-200 bg-cyan-50/50">
-                <div class="font-extrabold text-sm text-cyan-900 mb-1">3. Muslim-Friendly Tourism (MFT)</div>
-                <div class="text-[11px] text-cyan-700 font-semibold mb-2">Hotels & Resorts</div>
-                <p class="text-xs text-slate-600">
-                  Rooms feature Qibla compasses, prayer rugs, bidet sprays or washlets, no alcohol in minibar, and certified Halal breakfast buffet or set meals.
-                </p>
+                <h4 data-i18n="why3Title">多元包容與濃厚人情味</h4>
+                <p data-i18n="why3Desc">台灣人民熱情有禮，尊重宗教服飾與飲食禁忌，積極配合清真餐飲需求。</p>
               </div>
             </div>
           </div>
         </div>
 
-      </div>
-    </div>
-  </section>
-
-  <!-- INTERACTIVE CUSTOM TOUR PRICE ESTIMATOR -->
-  <section id="estimator" class="py-20 bg-white">
-    <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
-      <div class="bg-gradient-to-br from-sky-900 via-sky-950 to-slate-900 rounded-3xl p-6 sm:p-10 text-white shadow-2xl border border-sky-700/50">
-        
-        <div class="text-center max-w-xl mx-auto mb-8">
-          <span class="bg-amber-400 text-slate-950 text-[11px] font-extrabold px-3 py-1 rounded-full uppercase tracking-wider">
-            Interactive Calculator
-          </span>
-          <h2 class="text-2xl sm:text-3xl font-extrabold text-white mt-3">Custom Tour Price Estimator</h2>
-          <p class="text-xs text-sky-200 mt-1">Configure your group details and get an instant cost estimate.</p>
-        </div>
-
-        <div class="grid sm:grid-cols-2 gap-6 bg-sky-950/60 p-6 rounded-2xl border border-sky-800/80">
-          
-          <!-- Number of Adults -->
-          <div>
-            <label class="block text-xs font-semibold text-sky-200 mb-2">Adults (Age 12+)</label>
-            <div class="flex items-center gap-3">
-              <input type="range" id="est-adults" min="1" max="15" value="4" class="w-full accent-amber-400" oninput="calculateEstimate()">
-              <span id="est-adults-val" class="font-bold text-amber-300 w-8 text-center text-sm">4</span>
-            </div>
+        <div class="why-collage">
+          <div class="collage-img">
+            <img src="images/TaipeiPresidentialHall_201903.jpg" alt="Taipei Presidential Office Building" loading="lazy">
           </div>
-
-          <!-- Number of Children -->
-          <div>
-            <label class="block text-xs font-semibold text-sky-200 mb-2">Children (Age 2-11)</label>
-            <div class="flex items-center gap-3">
-              <input type="range" id="est-children" min="0" max="10" value="1" class="w-full accent-amber-400" oninput="calculateEstimate()">
-              <span id="est-children-val" class="font-bold text-amber-300 w-8 text-center text-sm">1</span>
-            </div>
+          <div class="collage-img offset">
+            <img src="images/b2.jpg" alt="Muslim-friendly traveler in Taiwan" loading="lazy">
           </div>
-
-          <!-- Number of Days -->
-          <div>
-            <label class="block text-xs font-semibold text-sky-200 mb-2">Trip Duration (Days)</label>
-            <div class="flex items-center gap-3">
-              <input type="range" id="est-days" min="3" max="12" value="5" class="w-full accent-amber-400" oninput="calculateEstimate()">
-              <span id="est-days-val" class="font-bold text-amber-300 w-8 text-center text-sm">5 Days</span>
-            </div>
-          </div>
-
-          <!-- Hotel Tier -->
-          <div>
-            <label class="block text-xs font-semibold text-sky-200 mb-2">Accommodation Level</label>
-            <select id="est-hotel" class="w-full bg-sky-900 border border-sky-700 text-white rounded-lg px-3 py-2 text-xs focus:outline-none" onchange="calculateEstimate()">
-              <option value="3star">3★ Boutique Muslim-Friendly Hotel</option>
-              <option value="4star" selected>4★ Premium Halal Certified Hotel</option>
-              <option value="5star">5★ Luxury Lakeside / City Resort</option>
-            </select>
-          </div>
-
-          <!-- Vehicle Choice -->
-          <div class="sm:col-span-2">
-            <label class="block text-xs font-semibold text-sky-200 mb-2">Private Vehicle Preference</label>
-            <div class="grid grid-cols-3 gap-2 text-xs">
-              <button type="button" onclick="setEstVehicle('sedan', this)" class="vehicle-btn p-2 rounded-lg border border-sky-700 bg-sky-900/40 text-center hover:border-amber-400 transition">
-                <span class="block font-bold">Sedan (1-3 Pax)</span>
-                <span class="text-[10px] text-sky-300">Comfort Car</span>
-              </button>
-              <button type="button" onclick="setEstVehicle('van', this)" class="vehicle-btn p-2 rounded-lg border border-amber-400 bg-amber-400/20 text-center hover:border-amber-400 transition">
-                <span class="block font-bold text-amber-300">9-Seater Van (4-8 Pax)</span>
-                <span class="text-[10px] text-sky-300">Most Popular</span>
-              </button>
-              <button type="button" onclick="setEstVehicle('vip', this)" class="vehicle-btn p-2 rounded-lg border border-sky-700 bg-sky-900/40 text-center hover:border-amber-400 transition">
-                <span class="block font-bold">VIP Alphard / Mini Coach</span>
-                <span class="text-[10px] text-sky-300">Luxury Travel</span>
-              </button>
-            </div>
-          </div>
-        </div>
-
-        <!-- Result Box -->
-        <div class="mt-8 pt-6 border-t border-sky-800 flex flex-col sm:flex-row items-center justify-between gap-4">
-          <div class="text-center sm:text-left">
-            <span class="text-xs text-sky-300 uppercase tracking-wider font-semibold">Estimated Total Package (All Inclusive):</span>
-            <div class="text-3xl sm:text-4xl font-black text-amber-400 mt-1" id="est-total-price">$3,495 USD</div>
-            <span class="text-xs text-sky-200" id="est-per-pax-price">Approx. $699 per person</span>
-          </div>
-
-          <button onclick="dispatchEstimatedWhatsApp()" class="w-full sm:w-auto bg-amber-400 hover:bg-amber-300 text-slate-950 font-extrabold px-6 py-3.5 rounded-xl transition shadow-lg flex items-center justify-center gap-2">
-            <span>Inquire This Plan via WhatsApp</span>
-            <svg class="w-4 h-4 fill-current" viewBox="0 0 24 24"><path d="M.057 24l1.687-6.163c-1.041-1.804-1.588-3.849-1.587-5.946.003-6.556 5.338-11.891 11.893-11.891 3.181.001 6.167 1.24 8.413 3.488 2.245 2.248 3.481 5.236 3.48 8.414-.003 6.557-5.338 11.892-11.893 11.892-1.99-.001-3.951-.5-5.688-1.448l-6.305 1.654zm6.597-3.807c1.676.995 3.276 1.591 5.392 1.592 5.448 0 9.886-4.434 9.889-9.885.002-5.462-4.415-9.89-9.881-9.892-5.452 0-9.887 4.434-9.889 9.884-.001 2.225.651 3.891 1.746 5.634l-.999 3.648 3.742-.981z"/></svg>
-          </button>
-        </div>
-
-      </div>
-    </div>
-  </section>
-
-  <!-- WHY TAIWAN: GMTI & SAFETY HIGHLIGHTS -->
-  <section id="why-taiwan" class="py-20 bg-slate-50 border-t border-slate-200">
-    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-      <div class="grid lg:grid-cols-12 gap-12 items-center">
-        <div class="lg:col-span-6 space-y-6">
-          <span class="text-xs font-bold uppercase tracking-wider text-sky-700 bg-sky-100/70 px-3 py-1 rounded-full">
-            Global Recognition
-          </span>
-          <h2 class="text-3xl sm:text-4xl font-extrabold text-slate-900">
-            Taiwan is Ranked the World's #2 Muslim-Friendly Destination
-          </h2>
-          <p class="text-sm sm:text-base text-slate-600 leading-relaxed">
-            In the global Mastercard-CrescentRating index, Taiwan consistently ranks side-by-side with the United Kingdom and Singapore as the premier non-OIC destination for Muslim tourists. Here's why travelers fall in love with Taiwan:
-          </p>
-
-          <div class="space-y-4 pt-2">
-            <div class="flex items-start gap-4">
-              <div class="w-10 h-10 rounded-xl bg-sky-100 text-sky-800 flex items-center justify-center shrink-0 font-bold">1</div>
-              <div>
-                <h4 class="font-bold text-slate-900 text-sm">Exceptionally Safe & Peaceful</h4>
-                <p class="text-xs text-slate-600 mt-1">Taiwan has one of the world's lowest crime rates. Solo female Muslim travelers and families travel anytime with absolute comfort.</p>
-              </div>
-            </div>
-
-            <div class="flex items-start gap-4">
-              <div class="w-10 h-10 rounded-xl bg-sky-100 text-sky-800 flex items-center justify-center shrink-0 font-bold">2</div>
-              <div>
-                <h4 class="font-bold text-slate-900 text-sm">Hygienic Water Washlets & Bidets Everywhere</h4>
-                <p class="text-xs text-slate-600 mt-1">Nearly every train station, airport, department store, and hotel is equipped with Japanese-style bidet washlets or hand sprays, making Taharah effortless.</p>
-              </div>
-            </div>
-
-            <div class="flex items-start gap-4">
-              <div class="w-10 h-10 rounded-xl bg-sky-100 text-sky-800 flex items-center justify-center shrink-0 font-bold">3</div>
-              <div>
-                <h4 class="font-bold text-slate-900 text-sm">Genuinely Welcoming to Hijab & Islamic Culture</h4>
-                <p class="text-xs text-slate-600 mt-1">Taiwanese hospitality is world-famous. Locals are exceptionally courteous, respectful of modesty, and eager to accommodate Halal dietary needs.</p>
-              </div>
-            </div>
-          </div>
-        </div>
-
-        <div class="lg:col-span-6">
-          <div class="grid grid-cols-2 gap-4">
-            <img src="https://images.unsplash.com/photo-1543158266-0066955047b1?auto=format&fit=crop&w=600&q=80" alt="Taipei Mosque" class="rounded-2xl shadow-md w-full h-64 object-cover">
-            <img src="https://images.unsplash.com/photo-1506744038136-46273834b3fb?auto=format&fit=crop&w=600&q=80" alt="Sun Moon Lake" class="rounded-2xl shadow-md w-full h-64 object-cover mt-8">
+          <div class="collage-img span-2">
+            <img src="images/offer1.jpg" alt="Traditional ornate octagonal coffered ceiling in Taiwan" loading="lazy">
           </div>
         </div>
       </div>
-    </div>
-  </section>
+    </section>
 
-  <!-- VERIFIED TRAVELER REVIEWS -->
-  <section class="py-20 bg-white">
-    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-      <div class="text-center max-w-3xl mx-auto mb-12">
-        <span class="text-xs font-bold uppercase tracking-wider text-sky-700 bg-sky-50 px-3 py-1 rounded-full border border-sky-100">
-          Traveler Stories
-        </span>
-        <h2 class="text-3xl font-extrabold text-slate-900 mt-3">Loved by Muslim Families Across the Globe</h2>
-        <p class="text-sm text-slate-600 mt-2">Read real feedback from our Muslim guests from Malaysia, Indonesia, Singapore, and UAE.</p>
+    <!-- TRAVELER REVIEWS -->
+    <section class="section section-tint">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="eyebrow" data-i18n="revEyebrow">旅客真實回饋</span>
+          <h2 class="section-title" data-i18n="revTitle">深受世界各地穆斯林家庭喜愛</h2>
+          <p class="section-desc" data-i18n="revDesc">來自馬來西亞、印尼與新加坡貴賓的真實旅遊心得。</p>
+        </div>
+        <div class="reviews-grid reveal" id="reviews-grid"></div>
       </div>
+    </section>
 
-      <div class="grid md:grid-cols-3 gap-6">
-        <!-- Review 1 -->
-        <div class="p-6 rounded-2xl bg-slate-50 border border-slate-200 space-y-4">
-          <div class="flex items-center gap-1 text-amber-400">
-            ★★★★★
-          </div>
-          <p class="text-xs text-slate-600 leading-relaxed italic">
-            "Alhamdulillah! Our 5D4N trip with Taiwan Halal Trip was seamless. As a family with 2 young children and my elderly mother, the bidet washlets and private MPV made all the difference. The Halal beef noodles were out of this world!"
-          </p>
-          <div class="flex items-center gap-3 pt-3 border-t border-slate-200">
-            <div class="w-9 h-9 rounded-full bg-sky-600 text-white font-bold flex items-center justify-center text-xs">FR</div>
-            <div>
-              <div class="font-bold text-slate-900 text-xs">Farah & Rizal</div>
-              <div class="text-[11px] text-slate-500">Kuala Lumpur, Malaysia • 5D4N Package</div>
-            </div>
-          </div>
+    <!-- FAQs -->
+    <section id="faqs" class="section section-white">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="eyebrow" data-i18n="faqEyebrow">行前必讀</span>
+          <h2 class="section-title" data-i18n="faqTitle">常見問題 FAQ</h2>
+          <p class="section-desc" data-i18n="faqDesc">關於台灣穆斯林友善旅遊的一切實用解答。</p>
         </div>
-
-        <!-- Review 2 -->
-        <div class="p-6 rounded-2xl bg-slate-50 border border-slate-200 space-y-4">
-          <div class="flex items-center gap-1 text-amber-400">
-            ★★★★★
-          </div>
-          <p class="text-xs text-slate-600 leading-relaxed italic">
-            "Sangat puas! We were worried about praying during day trips, but our driver Brother David timed every single stop with Zuhr and Asr at the visitor centers and Taipei Grand Mosque. Taiwan is so safe and clean."
-          </p>
-          <div class="flex items-center gap-3 pt-3 border-t border-slate-200">
-            <div class="w-9 h-9 rounded-full bg-sky-600 text-white font-bold flex items-center justify-center text-xs">AS</div>
-            <div>
-              <div class="font-bold text-slate-900 text-xs">Ahmad Santoso & Family</div>
-              <div class="text-[11px] text-slate-500">Jakarta, Indonesia • 7D6N Grand Tour</div>
-            </div>
-          </div>
-        </div>
-
-        <!-- Review 3 -->
-        <div class="p-6 rounded-2xl bg-slate-50 border border-slate-200 space-y-4">
-          <div class="flex items-center gap-1 text-amber-400">
-            ★★★★★
-          </div>
-          <p class="text-xs text-slate-600 leading-relaxed italic">
-            "Spectacular scenic landscapes at Sun Moon Lake and Alishan. Hotels strictly observed our halal breakfast requirements and our room had the Qibla arrow on the ceiling. Highly recommend Taiwan Halal Trip!"
-          </p>
-          <div class="flex items-center gap-3 pt-3 border-t border-slate-200">
-            <div class="w-9 h-9 rounded-full bg-sky-600 text-white font-bold flex items-center justify-center text-xs">ZN</div>
-            <div>
-              <div class="font-bold text-slate-900 text-xs">Zain & Nabila</div>
-              <div class="text-[11px] text-slate-500">Singapore • Honeymoon Tour</div>
-            </div>
-          </div>
-        </div>
+        <div class="faq-list reveal" id="faq-list"></div>
       </div>
-    </div>
-  </section>
-
-  <!-- FREQUENTLY ASKED QUESTIONS (ACCORDION) -->
-  <section id="faqs" class="py-20 bg-sky-50/50 border-t border-sky-100">
-    <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
-      <div class="text-center mb-12">
-        <span class="text-xs font-bold uppercase tracking-wider text-sky-700 bg-sky-100/80 px-3 py-1 rounded-full">
-          Travel Essentials
-        </span>
-        <h2 class="text-3xl font-extrabold text-slate-900 mt-3">Frequently Asked Questions</h2>
-        <p class="text-sm text-slate-600 mt-1">Everything you need to know about Muslim travel in Taiwan.</p>
-      </div>
-
-      <div class="space-y-4" id="faq-list">
-        <!-- FAQ 1 -->
-        <div class="bg-white rounded-xl border border-slate-200 overflow-hidden">
-          <button onclick="toggleFaq(this)" class="w-full text-left px-6 py-4 font-bold text-sm text-slate-900 flex justify-between items-center hover:bg-slate-50 transition">
-            <span>Is Halal food easy to find across Taiwan?</span>
-            <span class="faq-icon text-slate-400 font-bold text-lg">+</span>
-          </button>
-          <div class="faq-content hidden px-6 pb-4 text-xs text-slate-600 leading-relaxed border-t border-slate-100 pt-3">
-            Yes! Taiwan has over 350+ certified Halal and Muslim-friendly restaurants accredited by the Chinese Muslim Association (CMA) and THIDA. Major cities like Taipei, Taichung, and Kaohsiung have numerous Halal beef noodle shops, Indonesian/Malaysian cafes, Indian restaurants, and vegetarian culinary spots.
-          </div>
-        </div>
-
-        <!-- FAQ 2 -->
-        <div class="bg-white rounded-xl border border-slate-200 overflow-hidden">
-          <button onclick="toggleFaq(this)" class="w-full text-left px-6 py-4 font-bold text-sm text-slate-900 flex justify-between items-center hover:bg-slate-50 transition">
-            <span>Where can we pray while traveling outside Taipei?</span>
-            <span class="faq-icon text-slate-400 font-bold text-lg">+</span>
-          </button>
-          <div class="faq-content hidden px-6 pb-4 text-xs text-slate-600 leading-relaxed border-t border-slate-100 pt-3">
-            Taiwan has 11 historic mosques located in Taipei, Taoyuan, Taichung, Tainan, and Kaohsiung. Additionally, high-speed rail stations, Taoyuan Airport, and national scenic visitor centers (such as Sun Moon Lake and Alishan) provide dedicated Muslim prayer rooms complete with wudu ablution stations and Qibla directions.
-          </div>
-        </div>
-
-        <!-- FAQ 3 -->
-        <div class="bg-white rounded-xl border border-slate-200 overflow-hidden">
-          <button onclick="toggleFaq(this)" class="w-full text-left px-6 py-4 font-bold text-sm text-slate-900 flex justify-between items-center hover:bg-slate-50 transition">
-            <span>Do hotels in Taiwan have water bidet sprays or washlets?</span>
-            <span class="faq-icon text-slate-400 font-bold text-lg">+</span>
-          </button>
-          <div class="faq-content hidden px-6 pb-4 text-xs text-slate-600 leading-relaxed border-t border-slate-100 pt-3">
-            Yes, electronic bidet washlets (Japanese style) are the standard in modern Taiwanese hotels and major public restrooms. For our Muslim-friendly tours, we specifically book hotels certified with MFT (Muslim Friendly Tourism) that guarantee clean bidet facilities and marked Qibla directions.
-          </div>
-        </div>
-
-        <!-- FAQ 4 -->
-        <div class="bg-white rounded-xl border border-slate-200 overflow-hidden">
-          <button onclick="toggleFaq(this)" class="w-full text-left px-6 py-4 font-bold text-sm text-slate-900 flex justify-between items-center hover:bg-slate-50 transition">
-            <span>Can we arrange Friday Jumu'ah prayer at a local mosque?</span>
-            <span class="faq-icon text-slate-400 font-bold text-lg">+</span>
-          </button>
-          <div class="faq-content hidden px-6 pb-4 text-xs text-slate-600 leading-relaxed border-t border-slate-100 pt-3">
-            Absolutely! Our Friday itineraries are specifically structured to arrive at the Taipei Grand Mosque, Taichung Mosque, or Kaohsiung Mosque prior to the Friday sermon and prayer.
-          </div>
-        </div>
-      </div>
-    </div>
-  </section>
+    </section>
+  </main>
 
   <!-- FOOTER -->
-  <footer class="bg-slate-950 text-slate-400 text-xs pt-16 pb-12 border-t border-slate-800">
-    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-10 mb-12">
-        <!-- Col 1: About & Trust -->
-        <div class="space-y-4">
-          <div class="flex items-center gap-2">
-            <span class="text-xl font-bold tracking-tight text-white font-serif">TAIWAN</span>
-            <span class="text-xl font-bold tracking-tight text-sky-400">HALAL TRIP</span>
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <div class="footer-brand">
+            <span class="brand-taiwan">TAIWAN</span>
+            <span class="brand-halal">HALAL TRIP</span>
           </div>
-          <p class="text-slate-400 leading-relaxed">
-            Taiwan PoPo Travel Service Ltd. Your trusted partner for Muslim-friendly travel, certified halal tours, private charters, and hotel bookings across Taiwan.
-          </p>
-          <div class="flex items-center gap-2 text-[11px] text-sky-300">
-            <span>✓ CMA & THIDA Partner</span>
-            <span>•</span>
-            <span>✓ Licensed Travel Agency</span>
+          <p data-i18n="footerAbout">台灣波波旅行社有限公司（Taiwan PoPo Travel Service Ltd.）。您值得信賴的台灣清真旅遊、私人包車與友善飯店合作夥伴。</p>
+          <div class="footer-trust">
+            <span data-i18n="footerTrust1">✓ CMA / THIDA 友善標準</span>
+            <span data-i18n="footerTrust2">✓ 合法註冊旅行社</span>
           </div>
         </div>
 
-        <!-- Col 2: Quick Links -->
-        <div class="space-y-3">
-          <h4 class="font-bold text-white text-sm">Quick Links</h4>
-          <ul class="space-y-2">
-            <li><a href="#destinations" class="hover:text-sky-400 transition">Destinations in Taiwan</a></li>
-            <li><a href="#packages" class="hover:text-sky-400 transition">Halal Tour Packages</a></li>
-            <li><a href="#directory" class="hover:text-sky-400 transition">Taipei Grand Mosque & Prayer Rooms</a></li>
-            <li><a href="#estimator" class="hover:text-sky-400 transition">Interactive Price Calculator</a></li>
-            <li><a href="#faqs" class="hover:text-sky-400 transition">Muslim Traveler FAQs</a></li>
+        <div>
+          <h4 data-i18n="footerQuickTitle">快速導覽</h4>
+          <ul class="footer-links">
+            <li><a href="#destinations" data-i18n="navDest">精選目的地</a></li>
+            <li><a href="#packages" data-i18n="navPackages">旅遊套裝</a></li>
+            <li><a href="#directory" data-i18n="navDirectory">清真寺與美食</a></li>
+            <li><a href="#gallery" data-i18n="navGallery">實景相簿</a></li>
+            <li><a href="#estimator" data-i18n="navEstimator">費用試算</a></li>
+            <li><a href="#faqs" data-i18n="navFaqs">常見問題</a></li>
           </ul>
         </div>
 
-        <!-- Col 3: Popular Cities -->
-        <div class="space-y-3">
-          <h4 class="font-bold text-white text-sm">Destinations</h4>
-          <ul class="space-y-2">
-            <li><a href="#packages" class="hover:text-sky-400 transition">Taipei & Jiufen Lantern Village</a></li>
-            <li><a href="sunmoonlake.html" class="hover:text-sky-400 transition">Sun Moon Lake Cruise</a></li>
-            <li><a href="alisan.html" class="hover:text-sky-400 transition">Alishan Alpine Tea & Sunrise</a></li>
-            <li><a href="qingjing.html" class="hover:text-sky-400 transition">Qingjing Farm</a></li>			
-            <li><a href="yilan.html" class="hover:text-sky-400 transition">Yilan Farm</a></li>
-            <li><a href="hualien.html" class="hover:text-sky-400 transition">Hualien</a></li>
+        <div>
+          <h4 data-i18n="footerDestTitle">主題專頁</h4>
+          <ul class="footer-links">
+            <li><a href="sunmoonlake.html" data-i18n="footerSubSML">日月潭穆斯林友善遊程</a></li>
+            <li><a href="yilan.html" data-i18n="footerSubYilan">宜蘭穆斯林友善二日遊</a></li>
+            <li><a href="hualien.html" data-i18n="footerSubHualien">花蓮縱谷穆斯林友善遊程</a></li>
+            <li><a href="farm.html" data-i18n="footerSubFarm">台灣特色農場與自然之旅</a></li>
+            <li><a href="about.html" data-i18n="footerSubAbout">關於我們</a></li>
+            <li><a href="contact.html" data-i18n="footerSubContact">聯絡資訊</a></li>
           </ul>
         </div>
 
-        <!-- Col 4: Contact & Hotlines -->
-        <div class="space-y-3">
-          <h4 class="font-bold text-white text-sm">Contact Us</h4>
-          <p class="text-slate-300"><strong>Email:</strong> <a href="mailto:muhammad@taiwanhalaltrip.com" class="hover:text-sky-400">muhammad@taiwanhalaltrip.com</a></p>
-          <p class="text-slate-300"><strong>WhatsApp:</strong> +886-926-466-715</p>
-          <p class="text-slate-300"><strong>Fax:</strong> +1-425-675-1568</p>
-          <p class="text-amber-300 pt-2 font-medium">
-            24/7 Taiwan Tourist Hotline: <br>
-            <span class="text-white font-bold text-sm">0800-011-765 (Toll-Free, Multilingual, Taiwan Tourism Bureau)</span>
-          </p>
+        <div class="footer-contact">
+          <h4 data-i18n="footerContactTitle">聯絡我們</h4>
+          <p><strong data-i18n="footerEmailLabel">電子信箱：</strong><a href="mailto:muhammad@taiwanhalaltrip.com">muhammad@taiwanhalaltrip.com</a></p>
+          <p><strong data-i18n="footerWaLabel">WhatsApp：</strong><a href="https://wa.me/886926466715" target="_blank" rel="noopener noreferrer">+886-926-466-715</a></p>
+          <p><strong data-i18n="footerFaxLabel">傳真：</strong>+1-425-675-1568</p>
+          <p><strong data-i18n="footerAddrLabel">地址：</strong><span data-i18n="footerAddr">台北市大安區和平東路二段 217 號 2 樓</span></p>
+          <div class="hotline-box">
+            <span data-i18n="footerHotlineTitle">24 小時台灣旅遊服務熱線（免付費・多語）：</span>
+            <strong>0800-011-765</strong>
+          </div>
         </div>
       </div>
 
-      <div class="border-t border-slate-800 pt-8 flex flex-col sm:flex-row items-center justify-between gap-4 text-[11px] text-slate-500">
-        <p>&copy; 2026 Taiwan Halal Trip (Taiwan PoPo Travel Service Ltd). All rights reserved.</p>
-        <div class="flex gap-4">
-          <a href="#" class="hover:text-slate-400">Privacy Policy</a>
-          <a href="#" class="hover:text-slate-400">Terms of Service</a>
-          <a href="#" class="hover:text-slate-400">Halal Verification Policy</a>
+      <div class="footer-bottom">
+        <p data-i18n="footerCopy">© 2026 Taiwan Halal Trip（台灣波波旅行社有限公司）. 版權所有。</p>
+        <div class="footer-bottom-links">
+          <a href="about.html" data-i18n="footerPolicy1">隱私權政策</a>
+          <a href="contact.html" data-i18n="footerPolicy2">服務條款</a>
+          <a href="#directory" data-i18n="footerPolicy3">清真查核原則</a>
         </div>
       </div>
     </div>
   </footer>
 
-  <!-- BOOKING & INQUIRY MODAL -->
-  <div id="booking-modal" class="fixed inset-0 z-50 hidden bg-black/60 backdrop-blur-sm flex items-center justify-center p-4">
-    <div class="bg-white rounded-3xl max-w-lg w-full p-6 sm:p-8 shadow-2xl relative border border-slate-100 max-h-[90vh] overflow-y-auto">
-      <button onclick="closeBookingModal()" class="absolute top-5 right-5 text-slate-400 hover:text-slate-700 p-1">
-        <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"/></svg>
-      </button>
+  <!-- BOOKING / INQUIRY MODAL -->
+  <div class="modal-backdrop" id="booking-modal" role="dialog" aria-modal="true" aria-labelledby="modal-pkg-title">
+    <div class="modal-card">
+      <button type="button" class="modal-close" id="booking-close-btn" aria-label="Close">✕</button>
+      <span class="eyebrow" data-i18n="modalBadge">即時專人諮詢</span>
+      <h3 id="modal-pkg-title">規劃您的台灣清真之旅</h3>
+      <p class="modal-sub" data-i18n="modalSub">填寫以下資訊後，可一鍵透過 WhatsApp 或電子信箱發送，旅遊顧問將於 2 小時內回覆客製方案。</p>
 
-      <div class="mb-5">
-        <span class="bg-sky-100 text-sky-800 text-[11px] font-bold px-2.5 py-1 rounded-full uppercase">Instant Consultation</span>
-        <h3 class="text-2xl font-extrabold text-slate-900 mt-2" id="modal-pkg-title">Book Your Halal Trip</h3>
-        <p class="text-xs text-slate-500 mt-1">Our Muslim travel specialist will reply within 2 hours with customized options.</p>
-      </div>
-
-      <form id="booking-form" onsubmit="submitBookingForm(event)" class="space-y-4 text-xs">
-        <div>
-          <label class="block font-semibold text-slate-700 mb-1">Your Full Name *</label>
-          <input type="text" id="cust-name" required placeholder="e.g., Mohd Farhan" class="w-full rounded-lg border border-slate-300 px-3 py-2 text-xs focus:ring-2 focus:ring-sky-500 focus:outline-none">
+      <form class="form-stack" id="booking-form">
+        <div class="form-group">
+          <label for="cust-name" data-i18n="lblName">您的姓名 *</label>
+          <input type="text" id="cust-name" class="form-control" required data-i18n-ph="phName" placeholder="例如：林大明 / Mohd Farhan">
         </div>
 
-        <div class="grid grid-cols-2 gap-3">
-          <div>
-            <label class="block font-semibold text-slate-700 mb-1">Email Address *</label>
-            <input type="email" id="cust-email" required placeholder="name@domain.com" class="w-full rounded-lg border border-slate-300 px-3 py-2 text-xs focus:ring-2 focus:ring-sky-500 focus:outline-none">
+        <div class="form-row">
+          <div class="form-group">
+            <label for="cust-email" data-i18n="lblEmail">電子信箱 *</label>
+            <input type="email" id="cust-email" class="form-control" required data-i18n-ph="phEmail" placeholder="name@example.com">
           </div>
-          <div>
-            <label class="block font-semibold text-slate-700 mb-1">WhatsApp / Phone *</label>
-            <input type="tel" id="cust-phone" required placeholder="+60 12-345 6789" class="w-full rounded-lg border border-slate-300 px-3 py-2 text-xs focus:ring-2 focus:ring-sky-500 focus:outline-none">
+          <div class="form-group">
+            <label for="cust-phone" data-i18n="lblPhone">WhatsApp / 聯絡電話 *</label>
+            <input type="tel" id="cust-phone" class="form-control" required data-i18n-ph="phPhone" placeholder="+886 926 466 715">
           </div>
         </div>
 
-        <div class="grid grid-cols-2 gap-3">
-          <div>
-            <label class="block font-semibold text-slate-700 mb-1">Estimated Travel Date</label>
-            <input type="date" id="cust-date" class="w-full rounded-lg border border-slate-300 px-3 py-2 text-xs focus:ring-2 focus:ring-sky-500 focus:outline-none">
+        <div class="form-row">
+          <div class="form-group">
+            <label for="cust-date" data-i18n="lblDate">預計出發日期</label>
+            <input type="date" id="cust-date" class="form-control">
           </div>
-          <div>
-            <label class="block font-semibold text-slate-700 mb-1">Group Size (Pax)</label>
-            <input type="number" id="cust-pax" min="1" max="50" value="4" class="w-full rounded-lg border border-slate-300 px-3 py-2 text-xs focus:ring-2 focus:ring-sky-500 focus:outline-none">
+          <div class="form-group">
+            <label for="cust-pax" data-i18n="lblPax">同行人數</label>
+            <input type="number" id="cust-pax" class="form-control" min="1" max="50" value="4">
           </div>
         </div>
 
-        <div>
-          <label class="block font-semibold text-slate-700 mb-1">Special Halal / Travel Requests</label>
-          <textarea id="cust-notes" rows="3" placeholder="e.g. Need Friday Jumu'ah prayer in Taipei, child safety seats, elderly wheelchair accessibility..." class="w-full rounded-lg border border-slate-300 px-3 py-2 text-xs focus:ring-2 focus:ring-sky-500 focus:outline-none"></textarea>
+        <div class="form-group">
+          <label for="cust-notes" data-i18n="lblNotes">特殊清真或旅遊需求</label>
+          <textarea id="cust-notes" class="form-control" rows="3" data-i18n-ph="phNotes" placeholder="例如：需要週五台北聚禮、兒童安全座椅、長輩輪椅協助…"></textarea>
         </div>
 
-        <div class="pt-2">
-          <button type="submit" class="w-full bg-sky-600 hover:bg-sky-700 text-white font-bold py-3 rounded-xl transition shadow text-sm flex items-center justify-center gap-2">
-            <span>Send Trip Inquiry</span>
-            <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7m0 0l-7 7m7-7H3"/></svg>
-          </button>
+        <div class="modal-form-actions">
+          <button type="submit" class="btn btn-gold" data-i18n="btnSendWa">透過 WhatsApp 發送</button>
+          <button type="button" class="btn btn-primary" id="btn-booking-email" data-i18n="btnSendEmail">透過 Email 發送</button>
         </div>
       </form>
     </div>
   </div>
 
   <!-- ITINERARY DETAIL MODAL -->
-  <div id="itinerary-modal" class="fixed inset-0 z-50 hidden bg-black/60 backdrop-blur-sm flex items-center justify-center p-4">
-    <div class="bg-white rounded-3xl max-w-2xl w-full p-6 sm:p-8 shadow-2xl relative border border-slate-100 max-h-[90vh] overflow-y-auto">
-      <button onclick="closeItineraryModal()" class="absolute top-5 right-5 text-slate-400 hover:text-slate-700 p-1">
-        <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"/></svg>
-      </button>
-
-      <div id="itinerary-modal-body">
-        <!-- Injected dynamically -->
-      </div>
+  <div class="modal-backdrop" id="itinerary-modal" role="dialog" aria-modal="true">
+    <div class="modal-card wide">
+      <button type="button" class="modal-close" id="itin-modal-close" aria-label="Close">✕</button>
+      <div id="itinerary-modal-body"></div>
     </div>
   </div>
 
+  <!-- PHOTO LIGHTBOX -->
+  <div class="lightbox-backdrop" id="lightbox-modal" role="dialog" aria-modal="true" aria-label="Photo viewer">
+    <button type="button" class="lightbox-close" id="lightbox-close" aria-label="Close">✕</button>
+    <button type="button" class="lightbox-nav lightbox-prev" id="lightbox-prev" aria-label="Previous photo">‹</button>
+    <div class="lightbox-img-wrap">
+      <img id="lightbox-img" src="" alt="">
+    </div>
+    <button type="button" class="lightbox-nav lightbox-next" id="lightbox-next" aria-label="Next photo">›</button>
+    <div class="lightbox-caption">
+      <strong id="lightbox-title"></strong>
+      <span id="lightbox-region"></span>
+    </div>
+  </div>
 
+  <!-- FLOATING WHATSAPP -->
+  <a class="fab-wa" href="https://wa.me/886926466715?text=Hello%20Taiwan%20Halal%20Trip!" target="_blank" rel="noopener noreferrer" aria-label="Chat on WhatsApp">
+    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M.057 24l1.687-6.163c-1.041-1.804-1.588-3.849-1.587-5.946.003-6.556 5.338-11.891 11.893-11.891 3.181.001 6.167 1.24 8.413 3.488 2.245 2.248 3.481 5.236 3.48 8.414-.003 6.557-5.338 11.892-11.893 11.892-1.99-.001-3.951-.5-5.688-1.448l-6.305 1.654zm6.597-3.807c1.676.995 3.276 1.591 5.392 1.592 5.448 0 9.886-4.434 9.889-9.885.002-5.462-4.415-9.89-9.881-9.892-5.452 0-9.887 4.434-9.889 9.884-.001 2.225.651 3.891 1.746 5.634l-.999 3.648 3.742-.981z"/></svg>
+  </a>
 
-  <!-- SCRIPTS -->
-  <script>
-    // Currency Exchange Rates against USD
-    const currencyRates = {
-      USD: { rate: 1.0, symbol: '$', prefix: true },
-      TWD: { rate: 32.5, symbol: 'NT$', prefix: true },
-      MYR: { rate: 4.65, symbol: 'RM ', prefix: true },
-      SGD: { rate: 1.35, symbol: 'S$', prefix: true },
-      IDR: { rate: 15800, symbol: 'Rp ', prefix: true }
-    };
-    let currentCurrency = 'USD';
+  <!-- TOAST -->
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
 
-    function updateCurrency(code) {
-      currentCurrency = code;
-      const c = currencyRates[code];
-      
-      // Update package prices
-      document.querySelectorAll('.pkg-price').forEach(el => {
-        const usd = parseFloat(el.getAttribute('data-usd'));
-        const converted = Math.round(usd * c.rate);
-        el.innerText = `${c.symbol}${converted.toLocaleString()}`;
-      });
-
-      calculateEstimate();
-    }
-
-    // Interactive Custom Estimator State
-    let selectedVehicle = 'van';
-
-    function setEstVehicle(type, btn) {
-      selectedVehicle = type;
-      document.querySelectorAll('.vehicle-btn').forEach(b => {
-        b.classList.remove('border-amber-400', 'bg-amber-400/20');
-        b.classList.add('border-sky-700', 'bg-sky-900/40');
-      });
-      btn.classList.remove('border-sky-700', 'bg-sky-900/40');
-      btn.classList.add('border-amber-400', 'bg-amber-400/20');
-      calculateEstimate();
-    }
-
-    function calculateEstimate() {
-      const adults = parseInt(document.getElementById('est-adults').value);
-      const children = parseInt(document.getElementById('est-children').value);
-      const days = parseInt(document.getElementById('est-days').value);
-      const hotel = document.getElementById('est-hotel').value;
-
-      document.getElementById('est-adults-val').innerText = adults;
-      document.getElementById('est-children-val').innerText = children;
-      document.getElementById('est-days-val').innerText = `${days} Days`;
-
-      // Base daily costs per person
-      let hotelDailyRate = 60; // 3-star
-      if (hotel === '4star') hotelDailyRate = 95;
-      if (hotel === '5star') hotelDailyRate = 160;
-
-      const halalMealsDaily = 35; // breakfast included, lunch & dinner halal
-      const guideActivitiesDaily = 30;
-
-      // Vehicle daily cost
-      let vehicleDaily = 160; // sedan
-      if (selectedVehicle === 'van') vehicleDaily = 230;
-      if (selectedVehicle === 'vip') vehicleDaily = 340;
-
-      const totalPax = adults + children * 0.7; // children discounted
-      const personDailyCost = hotelDailyRate + halalMealsDaily + guideActivitiesDaily;
-      const totalUSD = Math.round((personDailyCost * totalPax * days) + (vehicleDaily * days));
-      const perPaxUSD = Math.round(totalUSD / (adults + children));
-
-      const c = currencyRates[currentCurrency];
-      const convertedTotal = Math.round(totalUSD * c.rate);
-      const convertedPerPax = Math.round(perPaxUSD * c.rate);
-
-      document.getElementById('est-total-price').innerText = `${c.symbol}${convertedTotal.toLocaleString()}`;
-      document.getElementById('est-per-pax-price').innerText = `Approx. ${c.symbol}${convertedPerPax.toLocaleString()} per person (${days} Days)`;
-    }
-
-    function dispatchEstimatedWhatsApp() {
-      const adults = document.getElementById('est-adults').value;
-      const children = document.getElementById('est-children').value;
-      const days = document.getElementById('est-days').value;
-      const hotel = document.getElementById('est-hotel').options[document.getElementById('est-hotel').selectedIndex].text;
-      const total = document.getElementById('est-total-price').innerText;
-
-      const message = `Hello Taiwan Halal Trip! I calculated a customized plan on your website:%0A- Group: ${adults} Adults, ${children} Children%0A- Duration: ${days} Days%0A- Hotel: ${hotel}%0A- Vehicle: ${selectedVehicle.toUpperCase()}%0A- Est. Total: ${total}%0ACan you provide an official customized itinerary and quotation? Thank you!`;
-      window.open(`https://wa.me/886912345678?text=${message}`, '_blank');
-    }
-
-    // Directory Tab Switcher
-    function switchDirectoryTab(tabId) {
-      ['mosques', 'food', 'prayer-rooms', 'cert-guide'].forEach(t => {
-        const content = document.getElementById(`tab-content-${t}`);
-        const btn = document.getElementById(`tab-btn-${t}`);
-        if (t === tabId) {
-          content.classList.remove('hidden');
-          btn.classList.add('bg-sky-600', 'text-white', 'shadow-sm');
-          btn.classList.remove('bg-white', 'text-slate-700', 'border');
-        } else {
-          content.classList.add('hidden');
-          btn.classList.remove('bg-sky-600', 'text-white', 'shadow-sm');
-          btn.classList.add('bg-white', 'text-slate-700', 'border');
-        }
-      });
-    }
-
-    // Package Filtering
-    function filterPackageList(category) {
-      document.querySelectorAll('.pkg-filter-btn').forEach(btn => {
-        if (btn.getAttribute('data-filter') === category) {
-          btn.classList.add('bg-sky-600', 'text-white', 'shadow-sm');
-          btn.classList.remove('bg-slate-100', 'text-slate-700');
-        } else {
-          btn.classList.remove('bg-sky-600', 'text-white', 'shadow-sm');
-          btn.classList.add('bg-slate-100', 'text-slate-700');
-        }
-      });
-
-      document.querySelectorAll('.pkg-card').forEach(card => {
-        const cat = card.getAttribute('data-category');
-        if (category === 'all' || cat.includes(category)) {
-          card.style.display = 'flex';
-        } else {
-          card.style.display = 'none';
-        }
-      });
-    }
-
-    function filterPackagesByDest(dest) {
-      const elem = document.getElementById('packages');
-      elem.scrollIntoView({ behavior: 'smooth' });
-      filterPackageList(dest);
-    }
-
-    // Hero Interactive Showcase Controller
-    let currentHeroTab = 0;
-    let heroAutoRotateTimer = null;
-
-    function setHeroTab(index) {
-      currentHeroTab = index;
-      for (let i = 0; i < 4; i++) {
-        const slide = document.getElementById(`hero-slide-${i}`);
-        const tabBtn = document.getElementById(`hero-tab-btn-${i}`);
-        if (slide) {
-          if (i === index) {
-            slide.classList.remove('opacity-0', 'pointer-events-none');
-            slide.classList.add('opacity-100');
-          } else {
-            slide.classList.remove('opacity-100');
-            slide.classList.add('opacity-0', 'pointer-events-none');
-          }
-        }
-        if (tabBtn) {
-          if (i === index) {
-            tabBtn.className = 'hero-tab-btn py-1.5 px-2 rounded-lg transition-all text-xs font-semibold bg-amber-400 text-slate-950 shadow-sm flex items-center justify-center gap-1';
-          } else {
-            tabBtn.className = 'hero-tab-btn py-1.5 px-2 rounded-lg transition-all text-xs font-semibold text-sky-100 hover:text-white hover:bg-white/10 flex items-center justify-center gap-1';
-          }
-        }
-      }
-      
-      const dots = document.querySelectorAll('.hero-dot');
-      dots.forEach((dot, i) => {
-        if (i === index) {
-          dot.className = 'hero-dot w-4 h-2 rounded-full bg-amber-400 transition-all';
-        } else {
-          dot.className = 'hero-dot w-2 h-2 rounded-full bg-white/30 transition-all';
-        }
-      });
-
-      const counter = document.getElementById('hero-slide-counter');
-      if (counter) {
-        counter.innerText = `${index + 1} / 4`;
-      }
-    }
-
-    function startHeroAutoRotate() {
-      if (heroAutoRotateTimer) clearInterval(heroAutoRotateTimer);
-      heroAutoRotateTimer = setInterval(() => {
-        const next = (currentHeroTab + 1) % 4;
-        setHeroTab(next);
-      }, 5000);
-    }
-
-    function stopHeroAutoRotate() {
-      if (heroAutoRotateTimer) clearInterval(heroAutoRotateTimer);
-    }
-
-    // Modal Handlers
-    function openBookingModal(pkgTitle) {
-      document.getElementById('modal-pkg-title').innerText = pkgTitle ? `Inquiry: ${pkgTitle}` : 'Plan Your Halal Trip';
-      document.getElementById('booking-modal').classList.remove('hidden');
-    }
-
-    function closeBookingModal() {
-      document.getElementById('booking-modal').classList.add('hidden');
-    }
-
-    function submitBookingForm(e) {
-      e.preventDefault();
-      const name = document.getElementById('cust-name').value;
-      const title = document.getElementById('modal-pkg-title').innerText;
-      alert(`Thank you, ${name}! Your inquiry for "${title}" has been received. Our Muslim travel consultant will contact you via WhatsApp / Email within 2 hours.`);
-      closeBookingModal();
-    }
-
-    // Itinerary Detail Modal
-    const itineraryData = {
-      taipei4d: {
-        title: "4D3N Taipei & Northern Wonders",
-        days: [
-          { day: "Day 1", title: "Arrival at Taoyuan Airport • Taipei Grand Mosque • Taipei 101", desc: "Private airport pick-up. Visit the landmark Taipei Grand Mosque for Zuhr/Asr prayer. Ascend the world-famous Taipei 101 Observatory (prayer room available). Welcome dinner at Michelin Bib Gourmand Halal Beef Noodle restaurant." },
-          { day: "Day 2", title: "Jiufen Old Street • Shifen Sky Lantern • Raohe Halal Stalls", desc: "Scenic mountain drive to Jiufen historic lantern tea village. Release an eco-friendly sky lantern in Shifen railway town with personalized prayer wishes. Evening exploration of Raohe Night Market certified Halal food stalls." },
-          { day: "Day 3", title: "National Palace Museum • Beitou Hot Spring • Ximending", desc: "Explore 5,000 years of imperial Chinese artifacts at National Palace Museum (prayer room on site). Relax in Beitou's thermal hot spring footbaths. Shopping in trendy Ximending district." },
-          { day: "Day 4", title: "Halal Bakery Souvenir Shopping • Airport Departure", desc: "Visit Kuo Yuan Ye certified Halal pineapple cake bakery for tax-free shopping. Private transfer to Taoyuan Airport." }
-        ]
-      },
-      central5d: {
-        title: "5D4N Alpine Lakes & Floral Bliss",
-        days: [
-          { day: "Day 1", title: "Taipei Arrival • Taoyuan Longgang Muslim Village", desc: "Arrival pick-up. Enjoy Halal Yunnan rice noodles at Longgang Mosque street. Transfer to Taichung for evening visit to Fengjia Night Market." },
-          { day: "Day 2", title: "Taichung Mosque • Sun Moon Lake Yacht Cruise", desc: "Pray at historic Taichung Mosque. Drive up to Sun Moon Lake for private electric boat cruise. Check-in to Muslim-friendly lakeside hotel with Qibla & bidet washlet." },
-          { day: "Day 3", title: "Cingjing Alpine Sheep Farm • High Mountain Grasslands", desc: "Explore Taiwan's 'Little Switzerland' at Cingjing Farm. Feed the sheep on rolling green hills and enjoy fresh Halal mountain cuisine." },
-          { day: "Day 4", title: "Gaomei Wetland Sunset • Taipei Return", desc: "Visit the boardwalk of Gaomei Wetland for Taiwan's most breathtaking wind turbine sunset. Return to Taipei for dinner." },
-          { day: "Day 5", title: "Taipei 101 • Souvenir Boutiques • Departure", desc: "Last-minute duty-free shopping and smooth airport drop-off." }
-        ]
-      },
-      grand7d: {
-        title: "7D6N Grand Island Halal Circuit",
-        days: [
-          { day: "Day 1", title: "Arrival Taipei • Taipei Grand Mosque", desc: "Warm welcome, check-in, orientation and welcome halal banquet." },
-          { day: "Day 2", title: "High Speed Rail to Taichung • Sun Moon Lake", desc: "Experience Taiwan 300km/h Bullet Train. Lake cruise and Halal Lakeside dinner." },
-          { day: "Day 3", title: "Alishan Sacred Forest • Ancient Cypress Trail", desc: "Ascend Alishan National Park. Walk amidst 1,000-year-old giant trees. Stay overnight in mountain lodge." },
-          { day: "Day 4", title: "Alishan Sunrise over Cloud Ocean • Tainan Mosque", desc: "Witness the legendary sunrise over misty cloud peaks. Descend to Tainan ancient capital for prayer at Tainan Mosque." },
-          { day: "Day 5", title: "Kaohsiung Harbor • Kaohsiung Mosque • Pier 2", desc: "Pray at Kaohsiung Mosque, cruise the harbor, and explore Pier 2 Art Center with Halal seafood dinner." },
-          { day: "Day 6", title: "Return to Taipei • Jiufen Lantern Village", desc: "Scenic coastal drive back north. Evening in Jiufen old village." },
-          { day: "Day 7", title: "Taipei Souvenirs • Airport Farewell", desc: "Private airport transfer with wonderful memories of Taiwan." }
-        ]
-      },
-      family4d: {
-        title: "4D3N Family Fun & Culture Trail",
-        days: [
-          { day: "Day 1", title: "Taipei Arrival • Taipei Zoo Panda Pavilion • Maokong Gondola", desc: "Fun arrival day with ride on crystal glass cable car and visit to Taipei Zoo." },
-          { day: "Day 2", title: "Leofoo Village Theme Park & Safari", desc: "Thrilling rollercoasters, wild animal safari bus, and family activities." },
-          { day: "Day 3", title: "Halal DIY Pineapple Cake Baking • Shifen Waterfalls", desc: "Hands-on pastry baking class with Halal ingredients where kids bake their own cookies. Visit Niagara-style Shifen Waterfall." },
-          { day: "Day 4", title: "Taipei Grand Mosque & Airport Transfer", desc: "Morning visit to Taipei Grand Mosque and departure transfer." }
-        ]
-      },
-      alishan6d: {
-        title: "6D5N Alishan Mist & High Mountain Tea",
-        days: [
-          { day: "Day 1", title: "Arrival Taipei • Taipei 101", desc: "Arrive in Taipei and prepare for alpine mountain retreat." },
-          { day: "Day 2", title: "Taichung Mosque • High-Speed Train to Chiayi", desc: "Mosque prayer and scenic railway transition." },
-          { day: "Day 3-4", title: "Alishan Mountain Immersion • Forest Railway", desc: "Historic wooden steam train, sunrise viewing, and organic Halal Oolong tea farm tour." },
-          { day: "Day 5", title: "Sun Moon Lake Relaxation", desc: "Relaxing lakeside thermal spa and cycling route." },
-          { day: "Day 6", title: "Return to Taipei • Airport Departure", desc: "Final day departure transfer." }
-        ]
-      }
-    };
-
-    function showItineraryDetail(id) {
-      const data = itineraryData[id];
-      if (!data) return;
-
-      let html = `
-        <div class="mb-5 pb-3 border-b border-slate-100">
-          <span class="bg-sky-100 text-sky-800 text-[11px] font-bold px-2.5 py-0.5 rounded-full uppercase">Full Tour Program</span>
-          <h3 class="text-2xl font-extrabold text-slate-900 mt-2">${data.title}</h3>
-        </div>
-        <div class="space-y-4">
-      `;
-
-      data.days.forEach(d => {
-        html += `
-          <div class="p-4 rounded-xl bg-slate-50 border border-slate-200">
-            <div class="flex items-center gap-2 mb-1">
-              <span class="bg-sky-600 text-white font-black text-[11px] px-2 py-0.5 rounded">${d.day}</span>
-              <h5 class="font-bold text-slate-900 text-sm">${d.title}</h5>
-            </div>
-            <p class="text-xs text-slate-600 leading-relaxed mt-1">${d.desc}</p>
-          </div>
-        `;
-      });
-
-      html += `
-        </div>
-        <div class="pt-5 mt-5 border-t border-slate-100 flex gap-3">
-          <button onclick="closeItineraryModal(); openBookingModal('${data.title}');" class="flex-1 bg-sky-600 text-white font-bold py-3 rounded-xl text-xs hover:bg-sky-700 transition">
-            Book This Itinerary
-          </button>
-          <button onclick="closeItineraryModal()" class="px-5 py-3 border border-slate-200 rounded-xl text-xs font-semibold hover:bg-slate-50">
-            Close
-          </button>
-        </div>
-      `;
-
-      document.getElementById('itinerary-modal-body').innerHTML = html;
-      document.getElementById('itinerary-modal').classList.remove('hidden');
-    }
-
-    function closeItineraryModal() {
-      document.getElementById('itinerary-modal').classList.add('hidden');
-    }
-
-    // FAQ Accordion
-    function toggleFaq(btn) {
-      const content = btn.nextElementSibling;
-      const icon = btn.querySelector('.faq-icon');
-      if (content.classList.contains('hidden')) {
-        content.classList.remove('hidden');
-        icon.innerText = '−';
-        icon.classList.add('text-sky-600');
-      } else {
-        content.classList.add('hidden');
-        icon.innerText = '+';
-        icon.classList.remove('text-sky-600');
-      }
-    }
-
-    // Mobile Menu Toggle
-    function toggleMobileMenu() {
-      const m = document.getElementById('mobile-menu');
-      m.classList.toggle('hidden');
-    }
-
-    // Initialize Calculator & Hero Showcase on load
-    window.addEventListener('DOMContentLoaded', () => {
-      calculateEstimate();
-      startHeroAutoRotate();
-      const heroGroup = document.querySelector('.hero-slide')?.closest('.group');
-      if (heroGroup) {
-        heroGroup.addEventListener('mouseenter', stopHeroAutoRotate);
-        heroGroup.addEventListener('mouseleave', startHeroAutoRotate);
-      }
-    });
-  </script>
+  <script src="js/i18n.js"></script>
+  <script src="js/main.js"></script>
 </body>
 </html>
