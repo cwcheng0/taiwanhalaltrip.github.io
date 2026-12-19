@@ -66,7 +66,21 @@
         .nav-actions {
             display: flex;
             align-items: center;
-            gap: 6px;
+            gap: 12px;
+        }
+
+        .nav-link {
+            color: var(--primary);
+            text-decoration: none;
+            font-weight: 600;
+            font-size: 0.9rem;
+            padding: 6px 12px;
+            border-radius: 20px;
+            transition: background 0.2s, color 0.2s;
+        }
+
+        .nav-link:hover {
+            background: rgba(15, 92, 77, 0.08);
         }
 
         .lang-group {
@@ -410,6 +424,11 @@
             <span>Taiwan Halal Trip</span>
         </a>
         <div class="nav-actions">
+            <a href="contact.html" class="nav-link">
+                <span class="en">Contact Us</span>
+                <span class="zh">聯絡我們</span>
+                <span class="id">Hubungi Kami</span>
+            </a>
             <div class="lang-group" role="group" aria-label="Language switcher">
                 <button class="lang-btn" id="btn-zh" onclick="setLanguage('zh')">繁中</button>
                 <button class="lang-btn active" id="btn-en" onclick="setLanguage('en')">EN</button>
@@ -982,6 +1001,12 @@
             <span class="en">All Rights Reserved.</span>
             <span class="zh">版權所有。</span>
             <span class="id">Hak Cipta Dilindungi.</span>
+            &nbsp;|&nbsp;
+            <a href="contact.html">
+                <span class="en">Contact Us</span>
+                <span class="zh">聯絡我們</span>
+                <span class="id">Hubungi Kami</span>
+            </a>
         </p>
     </footer>
 
